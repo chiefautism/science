@@ -1,0 +1,129 @@
+{
+  "drug": "SEMAGLUTIDE",
+  "term": "PRODUCTIVE COUGH",
+  "total_faers_cases": 143,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2016": 1,
+    "2018": 1,
+    "2019": 2,
+    "2020": 12,
+    "2021": 33,
+    "2022": 9,
+    "2023": 16,
+    "2024": 25,
+    "2025": 22,
+    "2026": 22
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 98,
+    "Concomitant": 68
+  },
+  "sole_primary_suspect_cases": 2,
+  "sole_primary_suspect_pct": 2.0,
+  "seriousness": {
+    "serious_total": 100,
+    "seriousnessother": 89,
+    "seriousnesshospitalization": 46,
+    "seriousnessdeath": 1
+  },
+  "reporter_qualification": {
+    "Other_HCP": 66,
+    "Consumer": 21,
+    "Physician": 12,
+    "Unknown": 1
+  },
+  "countries_top5": {
+    "CA": 92,
+    "Unknown": 5,
+    "US": 2,
+    "CN": 1
+  },
+  "sex_distribution": {
+    "Female": 80,
+    "Unknown": 15,
+    "Male": 5
+  },
+  "age_years": {
+    "n_with_age": 87,
+    "median": 51.0,
+    "min": 18.0,
+    "max": 80.0
+  },
+  "action_taken_with_drug": {
+    "Drug_withdrawn": 1,
+    "Unknown": 114,
+    "Not_applicable": 2
+  },
+  "reaction_outcome": {
+    "Unknown": 38,
+    "Not_recovered": 54,
+    "Recovering": 2,
+    "Recovered": 6
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 81,
+    "BLOOD GLUCOSE FLUCTUATION": 9,
+    "WEIGHT INCREASED": 7,
+    "WEIGHT DECREASED": 3,
+    "OBESITY": 1,
+    "WEIGHT CONTROL": 1,
+    "HYPERGLYCAEMIA": 1,
+    "DIABETES MELLITUS": 1
+  },
+  "top_co_suspect_drugs": {
+    "OMALIZUMAB": 514,
+    "PREDNISONE": 179,
+    "ACETAMINOPHEN": 126,
+    "PREDNISOLONE SODIUM PHOSPHATE": 108,
+    "MEPOLIZUMAB": 106,
+    "ALBUTEROL SULFATE": 97,
+    "PEDIAPRED": 88,
+    "FLUOXETINE HYDROCHLORIDE": 85,
+    "MONTELUKAST SODIUM": 82,
+    "REPLAGAL": 80
+  },
+  "top_concomitant_drugs": {
+    "ALBUTEROL SULFATE": 61,
+    "FLUTICASONE PROPIONATE AND SALMETEROL XINAFOATE": 51,
+    "MONTELUKAST SODIUM": 47,
+    "EPINEPHRINE": 35,
+    "METFORMIN": 35,
+    "CETIRIZINE": 29,
+    "BEVACIZUMAB": 28,
+    "AMLODIPINE": 23,
+    "CICLESONIDE": 22,
+    "FLUTICASONE FUROATE AND VILANTEROL TRIFENATATE": 21
+  },
+  "top_co_reported_reactions": {
+    "Dyspnoea": 79,
+    "Asthma": 74,
+    "Cough": 74,
+    "Malaise": 71,
+    "Nasopharyngitis": 56,
+    "Weight decreased": 56,
+    "Nasal congestion": 52,
+    "Rhinorrhoea": 50,
+    "Pyrexia": 49,
+    "Stress": 49,
+    "Oropharyngeal pain": 48,
+    "Wheezing": 48
+  },
+  "sample_safetyreportids": [
+    "27266057",
+    "27168185",
+    "26973331",
+    "26929144",
+    "26930276",
+    "26798403",
+    "26797975",
+    "26530993",
+    "26522892",
+    "26461214",
+    "26450214",
+    "26386580",
+    "26346248",
+    "26340283",
+    "26331656"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "THERAPEUTIC RESPONSE CHANGED",
+  "total_faers_cases": 2265,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2024": 1,
+    "2025": 1204,
+    "2026": 1060
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 2,
+    "Primary_Suspect": 98
+  },
+  "sole_primary_suspect_cases": 98,
+  "sole_primary_suspect_pct": 98.0,
+  "seriousness": {
+    "serious_total": 1,
+    "seriousnesshospitalization": 1,
+    "seriousnessother": 1
+  },
+  "reporter_qualification": {
+    "Physician": 1,
+    "Consumer": 99
+  },
+  "countries_top5": {
+    "Unknown": 98,
+    "US": 2
+  },
+  "sex_distribution": {
+    "Unknown": 100
+  },
+  "age_years": {
+    "n_with_age": 1,
+    "median": 65.0,
+    "min": 65.0,
+    "max": 65.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 100
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 1
+  },
+  "top_co_suspect_drugs": {
+    "RITUXIMAB-ABBS": 5,
+    "ACETAMINOPHEN\\OXYCODONE HYDROCHLORIDE": 1
+  },
+  "top_concomitant_drugs": {
+    "AVACOPAN": 1,
+    "PREVENOL": 1,
+    "KEFLEX": 1,
+    "SOTALOL HYDROCHLORIDE": 1,
+    "APIXABAN": 1,
+    "METOPROLOL TARTRATE": 1,
+    "POTASSIUM CHLORIDE": 1,
+    "ROSUVASTATIN": 1,
+    "INSULIN ASPART": 1,
+    "NORTRIPTYLINE": 1
+  },
+  "top_co_reported_reactions": {
+    "Malaise": 2,
+    "Femur fracture": 1,
+    "White blood cell count abnormal": 1,
+    "Atrial fibrillation": 1,
+    "Septic shock": 1,
+    "Dyspnoea": 1,
+    "Loss of employment": 1,
+    "Therapy interrupted": 1,
+    "Headache": 1,
+    "Nausea": 1,
+    "Drug intolerance": 1,
+    "Product substitution issue": 1
+  },
+  "sample_safetyreportids": [
+    "27141296",
+    "27054850",
+    "27012246",
+    "27003437",
+    "27003438",
+    "27003439",
+    "26999153",
+    "26999155",
+    "26982946",
+    "26982947",
+    "26987047",
+    "26988354",
+    "26982726",
+    "26982729",
+    "26975101"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "drug": "EMPAGLIFLOZIN",
+  "term": "LACTIC ACIDOSIS",
+  "total_faers_cases": 736,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2015": 2,
+    "2016": 7,
+    "2017": 9,
+    "2018": 14,
+    "2019": 17,
+    "2020": 61,
+    "2021": 70,
+    "2022": 44,
+    "2023": 124,
+    "2024": 120,
+    "2025": 175,
+    "2026": 93
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 44,
+    "Primary_Suspect": 16
+  },
+  "sole_primary_suspect_cases": 2,
+  "sole_primary_suspect_pct": 4.0,
+  "seriousness": {
+    "serious_total": 50,
+    "seriousnesshospitalization": 34,
+    "seriousnessother": 24,
+    "seriousnesslifethreatening": 24,
+    "seriousnessdeath": 4,
+    "seriousnessdisabling": 2
+  },
+  "reporter_qualification": {
+    "Other_HCP": 13,
+    "Pharmacist": 28,
+    "Physician": 9
+  },
+  "countries_top5": {
+    "EU": 43,
+    "JP": 2,
+    "Unknown": 2,
+    "KR": 1,
+    "US": 1
+  },
+  "sex_distribution": {
+    "Male": 28,
+    "Female": 16,
+    "Unknown": 6
+  },
+  "age_years": {
+    "n_with_age": 49,
+    "median": 65.0,
+    "min": 47.0,
+    "max": 84.0
+  },
+  "action_taken_with_drug": {
+    "Not_applicable": 28,
+    "Drug_withdrawn": 15,
+    "Unknown": 5,
+    "Dose_not_changed": 1
+  },
+  "reaction_outcome": {
+    "Recovered": 38,
+    "Fatal": 4,
+    "Recovering": 2,
+    "Unknown": 6
+  },
+  "top_indications": {
+    "TYPE 2 DIABETES MELLITUS": 40,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 3,
+    "DIABETES MELLITUS": 1,
+    "INSULIN-REQUIRING TYPE 2 DIABETES MELLITUS": 1,
+    "HYPERTENSION": 1
+  },
+  "top_co_suspect_drugs": {
+    "METFORMIN": 34,
+    "EZETIMIBE": 23,
+    "METFORMIN HYDROCHLORIDE": 22,
+    "SPIRONOLACTONE": 13,
+    "OLMESARTAN": 13,
+    "ROSUVASTATIN": 13,
+    "HYDROCHLOROTHIAZIDE": 13,
+    "REPAGLINIDE": 11,
+    "ALLOPURINOL": 10,
+    "RAMIPRIL": 10
+  },
+  "top_concomitant_drugs": {
+    "SITAGLIPTIN": 22,
+    "ATORVASTATIN": 20,
+    "EZETIMIBE": 17,
+    "ALLOPURINOL": 13,
+    "ASPIRIN": 13,
+    "OZEMPIC": 12,
+    "INSULIN NOS": 11,
+    "LERCANIDIPINE HYDROCHLORIDE": 10,
+    "RABEPRAZOLE SODIUM": 10,
+    "ROSUVASTATIN": 9
+  },
+  "top_co_reported_reactions": {
+    "Acute kidney injury": 39,
+    "Shock": 16,
+    "Accidental overdose": 14,
+    "Posterior reversible encephalopathy syndrome": 11,
+    "Pyelonephritis": 10,
+    "Rhabdomyolysis": 9,
+    "Pulseless electrical activity": 9,
+    "Toxicity to various agents": 8,
+    "Acute respiratory failure": 7,
+    "Treatment noncompliance": 5,
+    "Pulmonary hypertension": 4,
+    "Circulatory collapse": 3
+  },
+  "sample_safetyreportids": [
+    "27321817",
+    "27259660",
+    "27220225",
+    "27149232",
+    "27131442",
+    "27128573",
+    "27103378",
+    "27097637",
+    "27096937",
+    "27090067",
+    "27076937",
+    "27079616",
+    "27071498",
+    "27071805",
+    "27073225"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "drug": "DUPILUMAB",
+  "term": "SKIN FISSURES",
+  "total_faers_cases": 7949,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2017": 12,
+    "2018": 61,
+    "2019": 130,
+    "2020": 275,
+    "2021": 604,
+    "2022": 537,
+    "2023": 944,
+    "2024": 2125,
+    "2025": 1438,
+    "2026": 1823
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 109,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 98,
+  "sole_primary_suspect_pct": 98.0,
+  "seriousness": {
+    "serious_total": 4,
+    "seriousnessother": 3,
+    "seriousnesshospitalization": 1,
+    "seriousnesslifethreatening": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 98,
+    "Other_HCP": 1,
+    "Physician": 1
+  },
+  "countries_top5": {
+    "US": 99,
+    "CN": 1
+  },
+  "sex_distribution": {
+    "Female": 62,
+    "Male": 38
+  },
+  "age_years": {
+    "n_with_age": 89,
+    "median": 31.0,
+    "min": 1.0,
+    "max": 81.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 105,
+    "Drug_withdrawn": 3,
+    "Not_applicable": 1
+  },
+  "reaction_outcome": {
+    "Not_recovered": 18,
+    "Unknown": 70,
+    "Recovered": 7,
+    "Recovering": 5
+  },
+  "top_indications": {
+    "DERMATITIS ATOPIC": 84,
+    "DERMATITIS ALLERGIC": 5,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 4,
+    "NEURODERMATITIS": 2,
+    "PSORIATIC ARTHROPATHY": 1,
+    "CHRONIC SPONTANEOUS URTICARIA": 1,
+    "DERMATITIS ACNEIFORM": 1,
+    "ASTHMA": 1
+  },
+  "top_co_suspect_drugs": {
+    "FLUOROURACIL CREAM, 0.5%": 4,
+    "CETUXIMAB": 2,
+    "ROSUVASTATIN": 1,
+    "NEMOLIZUMAB-ILTO": 1,
+    "OXALIPLATIN": 1,
+    "PANITUMUMAB": 1,
+    "IRINOTECAN": 1,
+    "DEFACTINIB": 1,
+    "BEVACIZUMAB": 1,
+    "AVUTOMETINIB": 1
+  },
+  "top_concomitant_drugs": {
+    "CETIRIZINE HYDROCHLORIDE": 5,
+    "ALBUTEROL SULFATE": 4,
+    "TACROLIMUS": 3,
+    "FISH OIL": 3,
+    "ESCITALOPRAM OXALATE": 3,
+    "CLOBETASOL PROPIONATE": 2,
+    "VITAMINS": 2,
+    "TRIAMCINOLONE ACETONIDE": 2,
+    "VITAMIN E": 2,
+    "LOSARTAN POTASSIUM": 2
+  },
+  "top_co_reported_reactions": {
+    "Dry skin": 81,
+    "Pruritus": 79,
+    "Skin exfoliation": 54,
+    "Skin haemorrhage": 31,
+    "Skin weeping": 25,
+    "Eczema": 17,
+    "Sleep disorder due to a general medical condition": 13,
+    "Sleep disorder": 11,
+    "Dermatitis atopic": 8,
+    "Haemorrhage": 7,
+    "Therapeutic response shortened": 7,
+    "Therapeutic response decreased": 7
+  },
+  "sample_safetyreportids": [
+    "27325628",
+    "27325877",
+    "27325885",
+    "27326400",
+    "27326992",
+    "27328105",
+    "27328570",
+    "27328572",
+    "27329098",
+    "27330497",
+    "27319885",
+    "27320405",
+    "27322644",
+    "27323373",
+    "27323415"
+  ]
+}

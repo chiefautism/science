@@ -1,0 +1,111 @@
+{
+  "drug": "DUPILUMAB",
+  "term": "SKIN HAEMORRHAGE",
+  "total_faers_cases": 4685,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2017": 4,
+    "2018": 25,
+    "2019": 66,
+    "2020": 176,
+    "2021": 354,
+    "2022": 361,
+    "2023": 595,
+    "2024": 1291,
+    "2025": 783,
+    "2026": 1030
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 112,
+    "Concomitant": 2
+  },
+  "sole_primary_suspect_cases": 99,
+  "sole_primary_suspect_pct": 99.0,
+  "seriousness": {
+    "serious_total": 5,
+    "seriousnesshospitalization": 3,
+    "seriousnessother": 4
+  },
+  "reporter_qualification": {
+    "Consumer": 100
+  },
+  "countries_top5": {
+    "US": 100
+  },
+  "sex_distribution": {
+    "Male": 40,
+    "Female": 60
+  },
+  "age_years": {
+    "n_with_age": 87,
+    "median": 27.0,
+    "min": 1.0,
+    "max": 85.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 109,
+    "Drug_withdrawn": 3
+  },
+  "reaction_outcome": {
+    "Unknown": 71,
+    "Recovered": 8,
+    "Not_recovered": 16,
+    "Recovering": 5
+  },
+  "top_indications": {
+    "DERMATITIS ATOPIC": 66,
+    "DERMATITIS": 6,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 5,
+    "NEURODERMATITIS": 4,
+    "ECZEMA": 3,
+    "DERMATITIS ALLERGIC": 2,
+    "PEMPHIGOID": 1,
+    "IDIOPATHIC URTICARIA": 1
+  },
+  "top_co_suspect_drugs": {
+    "APIXABAN": 1
+  },
+  "top_concomitant_drugs": {
+    "TRIAMCINOLONE ACETONIDE": 6,
+    "ALBUTEROL SULFATE": 4,
+    "CETIRIZINE HYDROCHLORIDE": 4,
+    "EPINEPHRINE": 3,
+    "MOMETASONE FUROATE": 3,
+    "MONTELUKAST SODIUM": 2,
+    "VITAMINS": 2,
+    "MUPIROCIN": 2,
+    "ERGOCALCIFEROL": 2,
+    "OMEPRAZOLE": 2
+  },
+  "top_co_reported_reactions": {
+    "Pruritus": 86,
+    "Dry skin": 67,
+    "Skin fissures": 54,
+    "Skin exfoliation": 51,
+    "Skin weeping": 38,
+    "Eczema": 18,
+    "Sleep disorder due to a general medical condition": 16,
+    "Scratch": 11,
+    "Sleep disorder": 9,
+    "Injection site pain": 6,
+    "Rash": 6,
+    "Product use in unapproved indication": 6
+  },
+  "sample_safetyreportids": [
+    "27325617",
+    "27325877",
+    "27326400",
+    "27328572",
+    "27330497",
+    "27321149",
+    "27324841",
+    "27314385",
+    "27314603",
+    "27316166",
+    "27317410",
+    "27318149",
+    "27318632",
+    "27318663",
+    "27319272"
+  ]
+}

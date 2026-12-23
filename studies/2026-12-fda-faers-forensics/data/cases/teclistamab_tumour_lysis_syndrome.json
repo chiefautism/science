@@ -1,0 +1,113 @@
+{
+  "drug": "TECLISTAMAB",
+  "term": "TUMOUR LYSIS SYNDROME",
+  "total_faers_cases": 29,
+  "sampled_cases": 29,
+  "yearly_trend": {
+    "2023": 13,
+    "2025": 15,
+    "2026": 1
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 43
+  },
+  "sole_primary_suspect_cases": 26,
+  "sole_primary_suspect_pct": 89.7,
+  "seriousness": {
+    "serious_total": 29,
+    "seriousnesshospitalization": 10,
+    "seriousnesslifethreatening": 4,
+    "seriousnessother": 22,
+    "seriousnessdeath": 5,
+    "seriousnessdisabling": 1
+  },
+  "reporter_qualification": {
+    "Pharmacist": 1,
+    "Other_HCP": 4,
+    "Physician": 23,
+    "Unknown": 1
+  },
+  "countries_top5": {
+    "DK": 10,
+    "BR": 5,
+    "EU": 3,
+    "US": 3,
+    "GB": 1
+  },
+  "sex_distribution": {
+    "Female": 7,
+    "Male": 7,
+    "Unknown": 15
+  },
+  "age_years": {
+    "n_with_age": 11,
+    "median": 69.0,
+    "min": 50.0,
+    "max": 83.0
+  },
+  "action_taken_with_drug": {
+    "Drug_withdrawn": 4,
+    "Dose_not_changed": 18,
+    "Unknown": 12,
+    "Not_applicable": 8
+  },
+  "reaction_outcome": {
+    "Recovered": 17,
+    "Unknown": 7,
+    "Recovering": 1,
+    "Fatal": 2,
+    "Not_recovered": 2
+  },
+  "top_indications": {
+    "PLASMA CELL MYELOMA": 20,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 5,
+    "PLASMA CELL MYELOMA REFRACTORY": 4
+  },
+  "top_co_suspect_drugs": {
+    "TALQUETAMAB": 2,
+    "DARATUMUMAB": 1
+  },
+  "top_concomitant_drugs": {
+    "TOCILIZUMAB": 10,
+    "ACYCLOVIR": 3,
+    "HEPAMERZ [ORNITHINE]": 3,
+    "ACETAMINOPHEN": 2,
+    "RIVAROXABAN": 2,
+    "AMLODIPINE BESYLATE": 1,
+    "CALCIUM WITH VITAMIN D [CALCIUM PHOSPHATE;CALCIUM SODIUM LACTATE;ERGOC": 1,
+    "OMEPRAZOLE": 1,
+    "GRANULOCYTE COLONY-STIMULATING FACTOR NOS": 1,
+    "TRIAMCINOLONE": 1
+  },
+  "top_co_reported_reactions": {
+    "Cytokine release syndrome": 8,
+    "Immune effector cell-associated neurotoxicity syndrome": 3,
+    "Infection": 2,
+    "Urinary tract infection": 2,
+    "Pain": 2,
+    "Plasma cell myeloma": 2,
+    "Hypogammaglobulinaemia": 1,
+    "Skin reaction": 1,
+    "Gastroenteritis": 1,
+    "Arthralgia": 1,
+    "Thrombocytopenia": 1,
+    "Hypomagnesaemia": 1
+  },
+  "sample_safetyreportids": [
+    "26514832",
+    "26137619",
+    "25856469",
+    "25763421",
+    "25757956",
+    "25552027",
+    "24827134",
+    "24827135",
+    "24827136",
+    "24827336",
+    "24828177",
+    "24828178",
+    "24828181",
+    "24828186",
+    "24804679"
+  ]
+}

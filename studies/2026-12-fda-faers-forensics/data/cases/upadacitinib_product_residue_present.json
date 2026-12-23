@@ -1,0 +1,110 @@
+{
+  "drug": "UPADACITINIB",
+  "term": "PRODUCT RESIDUE PRESENT",
+  "total_faers_cases": 569,
+  "sampled_cases": 20,
+  "yearly_trend": {
+    "2020": 1,
+    "2021": 5,
+    "2022": 41,
+    "2023": 108,
+    "2024": 164,
+    "2025": 160,
+    "2026": 90
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 26
+  },
+  "sole_primary_suspect_cases": 19,
+  "sole_primary_suspect_pct": 95.0,
+  "seriousness": {
+    "serious_total": 12,
+    "seriousnesshospitalization": 4,
+    "seriousnessother": 9
+  },
+  "reporter_qualification": {
+    "Consumer": 9,
+    "Physician": 5,
+    "Pharmacist": 2,
+    "Other_HCP": 4
+  },
+  "countries_top5": {
+    "US": 16,
+    "CA": 1,
+    "JP": 1,
+    "EU": 1,
+    "GB": 1
+  },
+  "sex_distribution": {
+    "Male": 7,
+    "Female": 9,
+    "Unknown": 4
+  },
+  "age_years": {
+    "n_with_age": 9,
+    "median": 43.0,
+    "min": 20.0,
+    "max": 76.0
+  },
+  "action_taken_with_drug": {
+    "Dose_not_changed": 3,
+    "Unknown": 15,
+    "Not_applicable": 3,
+    "Drug_withdrawn": 5
+  },
+  "reaction_outcome": {
+    "Unknown": 15,
+    "Not_recovered": 5
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 11,
+    "COLITIS ULCERATIVE": 5,
+    "RHEUMATOID ARTHRITIS": 3,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 2,
+    "DERMATITIS ATOPIC": 1
+  },
+  "top_co_suspect_drugs": {
+    "GUSELKUMAB": 1
+  },
+  "top_concomitant_drugs": {
+    "MIDOL (ACETAMINOPHEN\\CAFFEINE\\PYRILAMINE MALEATE)": 1,
+    "ACETAMINOPHEN, GUAIFENESIN, AND PHENYLEPHRINE HYDROCHLORIDE": 1,
+    "PREDNISONE": 1,
+    "BUPROPION HYDROCHLORIDE": 1,
+    "ROSUVASTATIN": 1,
+    "AMLODIPINE": 1,
+    "PANTOPRAZOLE": 1,
+    "MONTELUKAST SODIUM": 1
+  },
+  "top_co_reported_reactions": {
+    "Malabsorption": 3,
+    "Abdominal pain": 3,
+    "Diarrhoea": 3,
+    "Nausea": 3,
+    "Colitis ulcerative": 2,
+    "Surgery": 2,
+    "Ostomy bag placement": 2,
+    "Haematochezia": 2,
+    "Wrong technique in product usage process": 2,
+    "Ileostomy": 2,
+    "Dizziness": 1,
+    "Peripheral swelling": 1
+  },
+  "sample_safetyreportids": [
+    "27320217",
+    "27296846",
+    "27284594",
+    "27283120",
+    "27211952",
+    "27186674",
+    "27172853",
+    "27174254",
+    "27174296",
+    "27165008",
+    "27141694",
+    "27114855",
+    "27105149",
+    "27065775",
+    "27060898"
+  ]
+}

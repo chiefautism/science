@@ -1,0 +1,62 @@
+{
+  "corpus_name": "NHGRI-EBI GWAS Catalog (v1.0.2 Ontology-Annotated Full Release, 2026-12-08)",
+  "download_succeeded": true,
+  "source_url": "https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/gwas-catalog-associations_ontology-annotated-full.zip",
+  "data_path": "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/gwas-catalog-download-associations-alt-full.tsv",
+  "record_count": 1213683,
+  "stats": {
+    "unique_studies": 76808,
+    "unique_snps": 566655,
+    "unique_mapped_traits": 19072,
+    "unique_mapped_genes": 47839,
+    "associations_p_le_1e12": 568885,
+    "non_mhc_associations_p_le_1e12": 553075,
+    "clean_single_trait_non_mhc_p_le_1e12": 430138,
+    "pure_disease_rows_non_mhc_p_le_1e12": 29398,
+    "unique_pure_diseases_non_mhc_p_le_1e12": 361
+  },
+  "scripts_saved": [
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/explore_gwas.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/mine_gwas.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/mine_diseases_deep.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/verify_and_expand.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/gwas/verify_final_stats.py"
+  ],
+  "top_candidates": [
+    {
+      "title": "100% Non-Pigmentation Antagonistic Pleiotropy (9/9 Independent Non-MHC Immune-Surveillance Loci) Between Autoimmune Thyroid Disease and Cutaneous Malignancies",
+      "breakthrough_score_1_to_10": 9,
+      "loci": [
+        {"locus": "1:113Mb", "snp": "rs2476601", "gene": "PTPN22", "thyroid_mlogp": 197.5, "skin_mlogp": 26.2, "direction": "ANTAG", "palindromic": false},
+        {"locus": "2:203Mb", "snp": "rs3087243", "gene": "CTLA4 - ICOS", "thyroid_mlogp": 207.2, "skin_mlogp": 27.7, "direction": "ANTAG", "palindromic": false},
+        {"locus": "3:188Mb", "snp": "rs2049218", "gene": "LPP", "thyroid_mlogp": 45.3, "skin_mlogp": 28.5, "direction": "ANTAG", "palindromic": false},
+        {"locus": "6:90Mb", "snp": "rs72928038", "gene": "BACH2", "thyroid_mlogp": 104.1, "skin_mlogp": 54.2, "direction": "ANTAG", "palindromic": false},
+        {"locus": "6:166Mb", "snp": "rs9366078", "gene": "RNASET2 - MIR3939", "thyroid_mlogp": 76.0, "skin_mlogp": 14.3, "direction": "ANTAG", "palindromic": false},
+        {"locus": "10:6Mb", "snp": "rs706778", "gene": "IL2RA", "thyroid_mlogp": 21.0, "skin_mlogp": 12.0, "direction": "ANTAG", "palindromic": false},
+        {"locus": "11:64Mb", "snp": "rs663743", "gene": "CCDC88B", "thyroid_mlogp": 21.0, "skin_mlogp": 18.0, "direction": "ANTAG", "palindromic": false},
+        {"locus": "19:4Mb", "snp": "rs10425559", "gene": "TICAM1 - PLIN3-AS1", "thyroid_mlogp": 51.3, "skin_mlogp": 22.7, "direction": "ANTAG", "palindromic": false},
+        {"locus": "19:49Mb", "snp": "rs7508601", "gene": "SCAF1 (IRF3 locus)", "thyroid_mlogp": 33.5, "skin_mlogp": 18.0, "direction": "ANTAG", "palindromic": true}
+      ]
+    },
+    {
+      "title": "Paradoxical Directional Inversion at MTMR11 (rs11205303, 1q21.2): Height-Increasing Allele Raises Aortic Stenosis Risk While Protecting Against Carpal Tunnel Syndrome, Spinal Stenosis, and Mammographic Density",
+      "breakthrough_score_1_to_10": 8,
+      "snp": "rs11205303",
+      "locus": "1:149Mb",
+      "gene": "MTMR11"
+    },
+    {
+      "title": "Low-Frequency Missense Variant SOS2 p.Pro191Arg (rs72681869-C, MAF 1.1%) Confers Unanimous 7-Organ Systemic Protection Across Kidney, Cardiovascular, Hepatic, Metabolic, Endocrine, and Brain Phenotypes",
+      "breakthrough_score_1_to_10": 7,
+      "snp": "rs72681869",
+      "locus": "14:50Mb",
+      "gene": "SOS2"
+    },
+    {
+      "title": "Deep Gene-Desert Multi-Domain Regulatory Hubs at 12q21.31 (190 kb Core in 1.7 Mb RPL6P25-SLC6A15 Desert) and 11q21 (12 kb Core at rs4409785/rs11021221 in 460 kb LNCRNA-IUR-FAM76B Desert)",
+      "breakthrough_score_1_to_10": 6,
+      "loci": ["12:83.55-83.74Mb", "11:95.57-95.59Mb", "6:163.67-164.70Mb"]
+    }
+  ],
+  "recommended_next_deep_dive": "Phase 2 should run formal summary-statistics colocalization (COLOC/SuSiE) and two-sample Mendelian randomization + LDSC genetic correlation on the 9-locus Autoimmune Thyroid <-> Skin Cancer (BCC, SCC, Melanoma) immune-checkpoint antagonistic axis (extending to all non-skin solid tumors and checkpoint-inhibitor irAE cohorts), and test whether MTMR11 rs11205303 aortic stenosis risk is independent of body height via multivariable MR."
+}

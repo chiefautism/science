@@ -1,0 +1,134 @@
+{
+  "drug": "OSIMERTINIB",
+  "term": "EGFR GENE MUTATION",
+  "total_faers_cases": 152,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2017": 6,
+    "2018": 3,
+    "2019": 26,
+    "2020": 10,
+    "2021": 38,
+    "2022": 20,
+    "2023": 26,
+    "2024": 13,
+    "2025": 5,
+    "2026": 5
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 120,
+    "Concomitant": 5
+  },
+  "sole_primary_suspect_cases": 42,
+  "sole_primary_suspect_pct": 42.0,
+  "seriousness": {
+    "serious_total": 100,
+    "seriousnessdeath": 11,
+    "seriousnessother": 98,
+    "seriousnesshospitalization": 6,
+    "seriousnesslifethreatening": 2
+  },
+  "reporter_qualification": {
+    "Other_HCP": 65,
+    "Physician": 24,
+    "Consumer": 8,
+    "Pharmacist": 1,
+    "Unknown": 2
+  },
+  "countries_top5": {
+    "Unknown": 60,
+    "CN": 13,
+    "JP": 6,
+    "DK": 4,
+    "IT": 3
+  },
+  "sex_distribution": {
+    "Male": 32,
+    "Unknown": 10,
+    "Female": 58
+  },
+  "age_years": {
+    "n_with_age": 75,
+    "median": 61.0,
+    "min": 26.0,
+    "max": 84.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 65,
+    "Drug_withdrawn": 36,
+    "Dose_not_changed": 14,
+    "Dose_increased": 4,
+    "Not_applicable": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 92,
+    "Not_recovered": 6,
+    "Fatal": 2,
+    "Recovered": 1
+  },
+  "top_indications": {
+    "LUNG ADENOCARCINOMA": 34,
+    "NON-SMALL CELL LUNG CANCER": 22,
+    "LUNG ADENOCARCINOMA STAGE IV": 19,
+    "NON-SMALL CELL LUNG CANCER METASTATIC": 9,
+    "LUNG NEOPLASM MALIGNANT": 8,
+    "EGFR GENE MUTATION": 6,
+    "NON-SMALL CELL LUNG CANCER STAGE IV": 4,
+    "SMALL CELL LUNG CANCER": 2
+  },
+  "top_co_suspect_drugs": {
+    "GEFITINIB": 47,
+    "ERLOTINIB": 13,
+    "CARBOPLATIN": 6,
+    "PEMETREXED": 6,
+    "CATEQUENTINIB": 4,
+    "AFATINIB": 4,
+    "BEVACIZUMAB": 3,
+    "DENOSUMAB": 2,
+    "DURVALUMAB": 2,
+    "CRIZOTINIB": 2
+  },
+  "top_concomitant_drugs": {
+    "BEVACIZUMAB": 9,
+    "PEMETREXED": 9,
+    "PACLITAXEL": 5,
+    "CARBOPLATIN": 5,
+    "AFATINIB": 5,
+    "ETOPOSIDE": 5,
+    "CISPLATIN": 4,
+    "GEMCITABINE HYDROCHLORIDE": 3,
+    "ATEZOLIZUMAB": 2,
+    "METHOTREXATE": 2
+  },
+  "top_co_reported_reactions": {
+    "Malignant neoplasm progression": 67,
+    "Drug resistance": 60,
+    "Acquired gene mutation": 18,
+    "Malignant transformation": 14,
+    "Metastases to lung": 13,
+    "Metastases to central nervous system": 9,
+    "Metastases to liver": 8,
+    "Disease progression": 7,
+    "Pulmonary embolism": 7,
+    "Pleural effusion": 7,
+    "TP53 gene mutation": 7,
+    "Metastases to meninges": 6
+  },
+  "sample_safetyreportids": [
+    "26729772",
+    "26681711",
+    "26477938",
+    "26375539",
+    "26224391",
+    "26111470",
+    "26063448",
+    "26045855",
+    "25618683",
+    "25274896",
+    "24259253",
+    "24141687",
+    "24142352",
+    "24135412",
+    "24085430"
+  ]
+}

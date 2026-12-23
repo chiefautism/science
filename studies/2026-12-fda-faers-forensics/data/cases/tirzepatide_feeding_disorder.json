@@ -1,0 +1,118 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "FEEDING DISORDER",
+  "total_faers_cases": 1183,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2022": 14,
+    "2023": 135,
+    "2024": 165,
+    "2025": 395,
+    "2026": 474
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 98,
+    "Interacting": 2
+  },
+  "sole_primary_suspect_cases": 49,
+  "sole_primary_suspect_pct": 98.0,
+  "seriousness": {
+    "serious_total": 16,
+    "seriousnesshospitalization": 7,
+    "seriousnessother": 10,
+    "seriousnessdeath": 1,
+    "seriousnesslifethreatening": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 43,
+    "Other_HCP": 4,
+    "Physician": 3
+  },
+  "countries_top5": {
+    "US": 36,
+    "GB": 5,
+    "EU": 3,
+    "JP": 2,
+    "Unknown": 2
+  },
+  "sex_distribution": {
+    "Female": 40,
+    "Male": 8,
+    "Unknown": 2
+  },
+  "age_years": {
+    "n_with_age": 26,
+    "median": 61.0,
+    "min": 24.0,
+    "max": 81.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 55,
+    "Drug_withdrawn": 21,
+    "Dose_reduced": 21,
+    "Dose_not_changed": 2
+  },
+  "reaction_outcome": {
+    "Unknown": 36,
+    "Not_recovered": 3,
+    "Recovering": 5,
+    "Recovered": 5,
+    "Fatal": 1
+  },
+  "top_indications": {
+    "WEIGHT CONTROL": 42,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 10,
+    "TYPE 2 DIABETES MELLITUS": 3,
+    "PSORIASIS": 2,
+    "PSORIATIC ARTHROPATHY": 2,
+    "GLUCOSE TOLERANCE IMPAIRED": 1,
+    "OBESITY": 1,
+    "DIABETES MELLITUS": 1
+  },
+  "top_co_suspect_drugs": {
+    "METFORMIN HYDROCHLORIDE": 1
+  },
+  "top_concomitant_drugs": {
+    "CLOPIDOGREL": 2,
+    "LANSOPRAZOLE": 2,
+    "ATORVASTATIN": 2,
+    "IXEKIZUMAB": 1,
+    "RAMIPRIL": 1,
+    "BISOPROLOL FUMARATE": 1,
+    "PERINDOPRIL ERBUMINE": 1,
+    "METFORMIN PAMOATE": 1,
+    "LOXOPROFEN SODIUM DIHYDRATE": 1,
+    "ROSUVASTATIN": 1
+  },
+  "top_co_reported_reactions": {
+    "Nausea": 18,
+    "Vomiting": 9,
+    "Fatigue": 9,
+    "Abdominal pain upper": 7,
+    "Dizziness": 6,
+    "Off label use": 5,
+    "Asthenia": 5,
+    "Diarrhoea": 5,
+    "Illness": 4,
+    "Fluid intake reduced": 4,
+    "Dehydration": 4,
+    "Constipation": 4
+  },
+  "sample_safetyreportids": [
+    "27319401",
+    "27319434",
+    "27313209",
+    "27307188",
+    "27310946",
+    "27305546",
+    "27305558",
+    "27306621",
+    "27295545",
+    "27292463",
+    "27293068",
+    "27284572",
+    "27285756",
+    "27282280",
+    "27282299"
+  ]
+}

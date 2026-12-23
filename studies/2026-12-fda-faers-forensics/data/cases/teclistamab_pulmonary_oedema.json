@@ -1,0 +1,116 @@
+{
+  "drug": "TECLISTAMAB",
+  "term": "PULMONARY OEDEMA",
+  "total_faers_cases": 25,
+  "sampled_cases": 25,
+  "yearly_trend": {
+    "2022": 1,
+    "2023": 19,
+    "2024": 1,
+    "2025": 4
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 30,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 3,
+  "sole_primary_suspect_pct": 12.0,
+  "seriousness": {
+    "serious_total": 25,
+    "seriousnessdeath": 22,
+    "seriousnesshospitalization": 22,
+    "seriousnesslifethreatening": 16,
+    "seriousnessother": 24
+  },
+  "reporter_qualification": {
+    "Other_HCP": 8,
+    "Physician": 15,
+    "Consumer": 1,
+    "Pharmacist": 1
+  },
+  "countries_top5": {
+    "DE": 17,
+    "EU": 5,
+    "US": 1,
+    "FR": 1,
+    "Unknown": 1
+  },
+  "sex_distribution": {
+    "Male": 23,
+    "Female": 2
+  },
+  "age_years": {
+    "n_with_age": 25,
+    "median": 72.0,
+    "min": 54.0,
+    "max": 75.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 18,
+    "Not_applicable": 9
+  },
+  "reaction_outcome": {
+    "Recovered": 21,
+    "Fatal": 1,
+    "Unknown": 3
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 17,
+    "PLASMA CELL MYELOMA": 5
+  },
+  "top_co_suspect_drugs": {
+    "DARATUMUMAB": 125,
+    "BORTEZOMIB": 103,
+    "DOXORUBICIN": 46,
+    "CYCLOPHOSPHAMIDE FOR INJECTION": 44,
+    "DEXAMETHASONE": 40,
+    "ETOPOSIDE": 27,
+    "POMALIDOMIDE": 27,
+    "CARFILZOMIB": 25,
+    "THALIDOMIDE": 23,
+    "MELPHALAN HYDROCHLORIDE": 20
+  },
+  "top_concomitant_drugs": {
+    "MEROPENEM": 34,
+    "ACYCLOVIR": 22,
+    "PIPERACILLIN": 21,
+    "TAZOBACTAM": 20,
+    "OXYGEN": 5,
+    "FUROSEMIDE": 1,
+    "UMECLIDINIUM BROMIDE AND VILANTEROL TRIFENATATE": 1,
+    "EZETIMIBE": 1,
+    "SULFAMETHOXAZOLE AND TRIMETHOPRIM": 1,
+    "FLUCONAZOLE": 1
+  },
+  "top_co_reported_reactions": {
+    "Tachycardia": 23,
+    "Sepsis": 22,
+    "Multiple organ dysfunction syndrome": 21,
+    "Renal failure": 21,
+    "Depressed level of consciousness": 21,
+    "General physical health deterioration": 21,
+    "Hypertension": 21,
+    "Tachypnoea": 21,
+    "Disturbance in attention": 21,
+    "Pneumonia": 21,
+    "Pyrexia": 20,
+    "Device related sepsis": 20
+  },
+  "sample_safetyreportids": [
+    "26201790",
+    "26171876",
+    "25329392",
+    "25044315",
+    "23481948",
+    "23265730",
+    "23257015",
+    "23157099",
+    "23017523",
+    "22851008",
+    "22793507",
+    "22763920",
+    "22736197",
+    "22708640",
+    "22706784"
+  ]
+}

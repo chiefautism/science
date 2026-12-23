@@ -1,0 +1,112 @@
+{
+  "drug": "UPADACITINIB",
+  "term": "CATARACT",
+  "total_faers_cases": 1058,
+  "sampled_cases": 20,
+  "yearly_trend": {
+    "2019": 3,
+    "2020": 65,
+    "2021": 127,
+    "2022": 169,
+    "2023": 193,
+    "2024": 197,
+    "2025": 185,
+    "2026": 119
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 26
+  },
+  "sole_primary_suspect_cases": 20,
+  "sole_primary_suspect_pct": 100.0,
+  "seriousness": {
+    "serious_total": 20,
+    "seriousnessother": 20,
+    "seriousnesshospitalization": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 18,
+    "Physician": 1,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 18,
+    "TW": 1,
+    "CA": 1
+  },
+  "sex_distribution": {
+    "Male": 4,
+    "Unknown": 1,
+    "Female": 15
+  },
+  "age_years": {
+    "n_with_age": 13,
+    "median": 66.0,
+    "min": 14.0,
+    "max": 81.0
+  },
+  "action_taken_with_drug": {
+    "Dose_not_changed": 14,
+    "Dose_reduced": 2,
+    "Drug_withdrawn": 1,
+    "Unknown": 8
+  },
+  "reaction_outcome": {
+    "Not_recovered": 3,
+    "Unknown": 9,
+    "Recovered": 5,
+    "Recovering": 4
+  },
+  "top_indications": {
+    "RHEUMATOID ARTHRITIS": 7,
+    "DERMATITIS ATOPIC": 6,
+    "PSORIATIC ARTHROPATHY": 3,
+    "JUVENILE IDIOPATHIC ARTHRITIS": 1,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 1,
+    "COLITIS ULCERATIVE": 1,
+    "GIANT CELL ARTERITIS": 1
+  },
+  "top_co_suspect_drugs": {},
+  "top_concomitant_drugs": {
+    "PREDNISONE": 3,
+    "TRALOKINUMAB-LDRM": 1,
+    "METOPROLOL TARTRATE": 1,
+    "AMLODIPINE BESYLATE": 1,
+    "OMEPRAZOLE": 1,
+    "EVOLOCUMAB": 1,
+    "ALLOPURINOL": 1,
+    "VALACYCLOVIR": 1,
+    "TRAZODONE": 1,
+    "VITAMIN C": 1
+  },
+  "top_co_reported_reactions": {
+    "Arthralgia": 4,
+    "Headache": 4,
+    "Ocular discomfort": 2,
+    "Drug ineffective": 2,
+    "Weight increased": 2,
+    "Rash papular": 2,
+    "Cataract operation complication": 2,
+    "Cartilage injury": 1,
+    "Glaucoma": 1,
+    "Eye inflammation": 1,
+    "Arthritis": 1,
+    "Retinal detachment": 1
+  },
+  "sample_safetyreportids": [
+    "27305468",
+    "27285769",
+    "27283172",
+    "27280744",
+    "27270248",
+    "27264888",
+    "27260259",
+    "27203191",
+    "27190458",
+    "27190510",
+    "27192164",
+    "27182739",
+    "27165001",
+    "27167598",
+    "27145235"
+  ]
+}

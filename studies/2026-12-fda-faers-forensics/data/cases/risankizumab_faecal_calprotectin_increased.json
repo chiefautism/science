@@ -1,0 +1,120 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "FAECAL CALPROTECTIN INCREASED",
+  "total_faers_cases": 31,
+  "sampled_cases": 31,
+  "yearly_trend": {
+    "2021": 8,
+    "2023": 2,
+    "2024": 10,
+    "2025": 7,
+    "2026": 4
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 61,
+    "Concomitant": 6
+  },
+  "sole_primary_suspect_cases": 6,
+  "sole_primary_suspect_pct": 19.4,
+  "seriousness": {
+    "serious_total": 27,
+    "seriousnessother": 23,
+    "seriousnesshospitalization": 8
+  },
+  "reporter_qualification": {
+    "Consumer": 5,
+    "Physician": 19,
+    "Other_HCP": 7
+  },
+  "countries_top5": {
+    "HR": 13,
+    "CA": 4,
+    "US": 4,
+    "NL": 4,
+    "DE": 2
+  },
+  "sex_distribution": {
+    "Male": 4,
+    "Female": 19,
+    "Unknown": 8
+  },
+  "age_years": {
+    "n_with_age": 19,
+    "median": 56.0,
+    "min": 19.0,
+    "max": 76.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 57,
+    "Drug_withdrawn": 3
+  },
+  "reaction_outcome": {
+    "Unknown": 24,
+    "Not_recovered": 5,
+    "Recovering": 1,
+    "Recovered": 1
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 10,
+    "GENERALISED PUSTULAR PSORIASIS": 9,
+    "PUSTULAR PSORIASIS": 7,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 4,
+    "COLITIS ULCERATIVE": 2,
+    "FISTULA": 1
+  },
+  "top_co_suspect_drugs": {
+    "ACITRETIN": 64,
+    "ADALIMUMAB": 55,
+    "PIOGLITAZONE": 51,
+    "BILASTINE": 50,
+    "SECUKINUMAB": 42,
+    "PANTOPRAZOLE": 42,
+    "APREMILAST": 38,
+    "KETOPROFEN": 37,
+    "IBUPROFEN": 37,
+    "DESLORATADINE": 37
+  },
+  "top_concomitant_drugs": {
+    "PREDNISONE": 18,
+    "SECUKINUMAB": 8,
+    "PREDNISONE ACETATE": 5,
+    "USTEKINUMAB": 4,
+    "PREDNISOLONE": 3,
+    "ENTOCORT": 3,
+    "INFLIXIMAB": 2,
+    "BUDESONIDE": 2,
+    "FERRIC DERISOMALTOSE": 2,
+    "HYDROCORTISONE": 1
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 19,
+    "Diarrhoea": 15,
+    "Fatigue": 15,
+    "Urticaria": 14,
+    "Inflammatory bowel disease": 13,
+    "Myalgia": 13,
+    "Face oedema": 13,
+    "Asthenia": 13,
+    "Erythema": 13,
+    "Weight decreased": 13,
+    "Arthralgia": 13,
+    "Off label use": 11
+  },
+  "sample_safetyreportids": [
+    "27000073",
+    "26825249",
+    "26732165",
+    "26636525",
+    "26114887",
+    "25663654",
+    "25150488",
+    "25126068",
+    "25107186",
+    "25077841",
+    "24802070",
+    "24545358",
+    "24300721",
+    "24095418",
+    "24083153"
+  ]
+}

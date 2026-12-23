@@ -1,0 +1,117 @@
+{
+  "drug": "TECLISTAMAB",
+  "term": "MULTIPLE ORGAN DYSFUNCTION SYNDROME",
+  "total_faers_cases": 27,
+  "sampled_cases": 27,
+  "yearly_trend": {
+    "2022": 2,
+    "2023": 18,
+    "2024": 3,
+    "2025": 3,
+    "2026": 1
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 32
+  },
+  "sole_primary_suspect_cases": 6,
+  "sole_primary_suspect_pct": 22.2,
+  "seriousness": {
+    "serious_total": 27,
+    "seriousnessdeath": 26,
+    "seriousnesshospitalization": 25,
+    "seriousnesslifethreatening": 20,
+    "seriousnessother": 22
+  },
+  "reporter_qualification": {
+    "Consumer": 1,
+    "Other_HCP": 10,
+    "Physician": 15,
+    "Unknown": 1
+  },
+  "countries_top5": {
+    "DE": 17,
+    "EU": 5,
+    "Unknown": 2,
+    "KR": 1,
+    "CN": 1
+  },
+  "sex_distribution": {
+    "Female": 4,
+    "Male": 23
+  },
+  "age_years": {
+    "n_with_age": 25,
+    "median": 72.0,
+    "min": 52.0,
+    "max": 74.0
+  },
+  "action_taken_with_drug": {
+    "Not_applicable": 11,
+    "Unknown": 12,
+    "Drug_withdrawn": 2,
+    "Dose_not_changed": 3
+  },
+  "reaction_outcome": {
+    "Fatal": 24,
+    "Unknown": 3
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 16,
+    "PLASMA CELL MYELOMA": 6
+  },
+  "top_co_suspect_drugs": {
+    "DARATUMUMAB": 125,
+    "BORTEZOMIB": 103,
+    "DOXORUBICIN": 46,
+    "CYCLOPHOSPHAMIDE FOR INJECTION": 44,
+    "DEXAMETHASONE": 40,
+    "ETOPOSIDE": 27,
+    "POMALIDOMIDE": 27,
+    "CARFILZOMIB": 25,
+    "THALIDOMIDE": 23,
+    "MELPHALAN HYDROCHLORIDE": 20
+  },
+  "top_concomitant_drugs": {
+    "MEROPENEM": 34,
+    "ACYCLOVIR": 22,
+    "PIPERACILLIN": 21,
+    "TAZOBACTAM": 20,
+    "FURSULTIAMINE HYDROCHLORIDE": 2,
+    "TAZOBACTAM SODIUM": 1,
+    "LOXOPROFEN SODIUM": 1,
+    "GRANULOCYTE COLONY-STIMULATING FACTOR NOS": 1,
+    "VONOPRAZAN": 1,
+    "METHYLCOBALAMIN": 1
+  },
+  "top_co_reported_reactions": {
+    "Pneumonia": 24,
+    "Sepsis": 22,
+    "Renal failure": 22,
+    "Tachycardia": 22,
+    "Depressed level of consciousness": 21,
+    "General physical health deterioration": 21,
+    "Pulmonary oedema": 21,
+    "Hypertension": 21,
+    "Tachypnoea": 21,
+    "Disturbance in attention": 21,
+    "Device related sepsis": 20,
+    "Bone marrow failure": 19
+  },
+  "sample_safetyreportids": [
+    "26999796",
+    "26201790",
+    "25892920",
+    "25329392",
+    "23848833",
+    "23816026",
+    "23481948",
+    "23265730",
+    "23257015",
+    "23157099",
+    "23017523",
+    "22851008",
+    "22793507",
+    "22763920",
+    "22708640"
+  ]
+}

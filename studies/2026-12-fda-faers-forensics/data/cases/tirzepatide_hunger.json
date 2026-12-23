@@ -1,0 +1,99 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "HUNGER",
+  "total_faers_cases": 2049,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2022": 31,
+    "2023": 232,
+    "2024": 362,
+    "2025": 704,
+    "2026": 720
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 100
+  },
+  "sole_primary_suspect_cases": 49,
+  "sole_primary_suspect_pct": 98.0,
+  "seriousness": {
+    "serious_total": 1,
+    "seriousnessother": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 48,
+    "Physician": 1,
+    "Pharmacist": 1
+  },
+  "countries_top5": {
+    "US": 49,
+    "GB": 1
+  },
+  "sex_distribution": {
+    "Male": 7,
+    "Female": 37,
+    "Unknown": 6
+  },
+  "age_years": {
+    "n_with_age": 26,
+    "median": 62.0,
+    "min": 36.0,
+    "max": 81.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 86,
+    "Dose_not_changed": 7,
+    "Dose_increased": 4,
+    "Dose_reduced": 1,
+    "Not_applicable": 1,
+    "Drug_withdrawn": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 48,
+    "Not_recovered": 2
+  },
+  "top_indications": {
+    "WEIGHT CONTROL": 37,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 26,
+    "TYPE 2 DIABETES MELLITUS": 4,
+    "SLEEP APNOEA SYNDROME": 4,
+    "ILLNESS": 1,
+    "ENDOMETRIOSIS": 1,
+    "POLYCYSTIC OVARIAN SYNDROME": 1,
+    "FIBROMYALGIA": 1
+  },
+  "top_co_suspect_drugs": {
+    "DULAGLUTIDE": 1
+  },
+  "top_concomitant_drugs": {},
+  "top_co_reported_reactions": {
+    "Drug ineffective": 14,
+    "Incorrect dose administered": 12,
+    "Food craving": 8,
+    "Weight increased": 7,
+    "Product dose omission issue": 4,
+    "Fatigue": 3,
+    "Drug dose titration not performed": 2,
+    "Constipation": 2,
+    "Intentional product misuse": 2,
+    "Abdominal pain upper": 2,
+    "Injection site swelling": 2,
+    "Feeling abnormal": 2
+  },
+  "sample_safetyreportids": [
+    "27329382",
+    "27329736",
+    "27320246",
+    "27322405",
+    "27324036",
+    "27316269",
+    "27318307",
+    "27318552",
+    "27318554",
+    "27313362",
+    "27313828",
+    "27308559",
+    "27310587",
+    "27302291",
+    "27305446"
+  ]
+}

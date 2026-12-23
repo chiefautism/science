@@ -1,0 +1,120 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "SKIN DISORDER",
+  "total_faers_cases": 31,
+  "sampled_cases": 31,
+  "yearly_trend": {
+    "2020": 1,
+    "2021": 4,
+    "2023": 1,
+    "2024": 15,
+    "2025": 5,
+    "2026": 5
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 30,
+    "Concomitant": 2
+  },
+  "sole_primary_suspect_cases": 9,
+  "sole_primary_suspect_pct": 29.0,
+  "seriousness": {
+    "serious_total": 19,
+    "seriousnessother": 18,
+    "seriousnesshospitalization": 3
+  },
+  "reporter_qualification": {
+    "Consumer": 16,
+    "Physician": 14,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 12,
+    "NL": 10,
+    "CA": 5,
+    "PT": 2,
+    "LB": 1
+  },
+  "sex_distribution": {
+    "Male": 6,
+    "Unknown": 11,
+    "Female": 14
+  },
+  "age_years": {
+    "n_with_age": 15,
+    "median": 59.0,
+    "min": 43.0,
+    "max": 70.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 20,
+    "Not_applicable": 8,
+    "Dose_not_changed": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 17,
+    "Recovered": 10,
+    "Not_recovered": 4
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 12,
+    "PSORIASIS": 10,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 7,
+    "DERMATITIS ATOPIC": 1,
+    "PSORIATIC ARTHROPATHY": 1
+  },
+  "top_co_suspect_drugs": {
+    "ADALIMUMAB": 23,
+    "METHOTREXATE": 12,
+    "AZATHIOPRINE": 10,
+    "INFLIXIMAB": 9,
+    "USTEKINUMAB": 8,
+    "RISANKIZUMAB-RZAA": 5,
+    "CODEINE": 5,
+    "SULFASALAZINE": 5,
+    "CIPROFLOXACIN LACTATE": 4,
+    "DOXYCYCLINE HYCLATE": 4
+  },
+  "top_concomitant_drugs": {
+    "ESTRADIOL": 2,
+    "CONJUGATED ESTROGENS": 2,
+    "GABAPENTIN": 2,
+    "SERTRALINE": 2,
+    "ONDANSETRON HYDROCHLORIDE": 2,
+    "ADALIMUMAB": 2,
+    "VASCAZEN": 2,
+    "FENOFIBRATE": 2,
+    "ALPRAZOLAM": 2,
+    "EZETIMIBE": 2
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 18,
+    "Adverse drug reaction": 17,
+    "Drug hypersensitivity": 13,
+    "Headache": 11,
+    "Ileocaecal resection": 10,
+    "Acute kidney injury": 10,
+    "Delirium": 10,
+    "Arthropathy": 10,
+    "Drug intolerance": 10,
+    "Tooth abscess": 10,
+    "Dyspnoea": 10,
+    "Sinusitis": 10
+  },
+  "sample_safetyreportids": [
+    "27134021",
+    "26834393",
+    "26640152",
+    "26538031",
+    "26372885",
+    "25954680",
+    "25115523",
+    "25073507",
+    "24832924",
+    "24818296",
+    "24538570",
+    "24461834",
+    "24182493",
+    "24050116",
+    "24045301"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "corpus_name": "OEIS (On-Line Encyclopedia of Integer Sequences)",
+  "data_path": "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis",
+  "stripped_record_count": 403045,
+  "names_record_count": 403648,
+  "nontrivial_scanned_count": 298855,
+  "raw_exact_matches_ge15": 8708,
+  "filtered_nonboring_matches": 4905,
+  "scripts": [
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/hunt_oeis.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/filter_and_inspect.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/check_oeis_json.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/verify_gems.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/prove_gems.py",
+    "/Users/adaboost/.gemini/antigravity/scratch/corpus-breakthrough-swarm/corpora/oeis/verify_and_summarize.py"
+  ],
+  "top_candidates": [
+    {
+      "id": "A220910_to_A393920",
+      "src": "A220910",
+      "tgt": "A393920",
+      "transform": "free_cumulants",
+      "match_terms": 21,
+      "max_digits": 19,
+      "direct_oeis_xref": false,
+      "shared_oeis_xrefs": 0,
+      "symbolic_proof": "Derived exact cubic algebraic equation y^2 F^3 + (11 y^2 + 2 y) F^2 + (35 y^2 - 16 y + 1) F + (25 y^2 - 2 y) = 0 for A393920 (verified against all 21/21 OEIS terms up to 19 digits). A393920 currently has no formula on OEIS."
+    },
+    {
+      "id": "A324167_to_A113207",
+      "src": "A324167",
+      "tgt": "A113207",
+      "transform": "free_cumulants",
+      "match_terms": 20,
+      "max_digits": 20,
+      "direct_oeis_xref": false,
+      "shared_oeis_xrefs": 0,
+      "symbolic_proof": "Exact parametric algebraic curve x(t) = t(2t-1)/((1+t)(t^2-3t-1)), M(t) = (1+3t-t^2)/(1+t)^2 yields A324167 from A113207's generating function; proposes direct combinatorial answer to Philippe Leroux's open problem on the 5-Gonal operad (irreducible non-crossing antichain covers)."
+    },
+    {
+      "id": "A000260_to_A022558",
+      "src": "A000260",
+      "tgt": "A022558",
+      "transform": "free_cumulants",
+      "match_terms": 21,
+      "max_digits": 15,
+      "direct_oeis_xref": false,
+      "shared_oeis_xrefs": 0,
+      "symbolic_proof": "Proven identically to all orders via SymPy: with M(x) = (2-g)g^2 (g = 1 + x g^4) and K(y) = 32y/(1 + 20y - 8y^2 - (1-8y)^(3/2)), 1 - 8 x M(x) = ((4-3g)/g)^2 is a perfect square and M(x) - K(x M(x)) == 0 identically."
+    },
+    {
+      "id": "A275448_to_A159770",
+      "src": "A275448",
+      "tgt": "A159770",
+      "transform": "series_reversion_signed",
+      "match_terms": 26,
+      "max_digits": 13,
+      "direct_oeis_xref": false,
+      "shared_oeis_xrefs": 0,
+      "symbolic_proof": "Proven identically to all orders via SymPy: substituting z = 1 - f(u)/u and A = -u into the defining polynomial of A275448's g(z)/z yields A159770's cubic equation u f^3 + (-2u^2+3u-1)f^2 + u(u^2-3u+1)f + u^3 = 0 with remainder 0."
+    },
+    {
+      "id": "A151483_to_A007054",
+      "src": "A151483",
+      "tgt": "A007054",
+      "transform": "free_cumulants",
+      "match_terms": 26,
+      "max_digits": 13,
+      "direct_oeis_xref": false,
+      "shared_oeis_xrefs": 0,
+      "symbolic_proof": "Proven identically to all orders via SymPy: with v = sqrt(1-4y), K(v) = (v+1)(v^2-3v+3)/2 and x(v) = (1-v)/(2(v^2-3v+3)), 1 - 4x - 12x^2 = v^2(v-2)^2/(v^2-3v+3)^2 is a perfect square and the defining equation of A151483 holds identically."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "ILLNESS",
+  "total_faers_cases": 3729,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2017": 1,
+    "2019": 5,
+    "2020": 6,
+    "2021": 5,
+    "2022": 72,
+    "2023": 384,
+    "2024": 485,
+    "2025": 1077,
+    "2026": 1694
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 88,
+    "Concomitant": 2
+  },
+  "sole_primary_suspect_cases": 47,
+  "sole_primary_suspect_pct": 94.0,
+  "seriousness": {
+    "serious_total": 8,
+    "seriousnessother": 6,
+    "seriousnesshospitalization": 4
+  },
+  "reporter_qualification": {
+    "Consumer": 48,
+    "Pharmacist": 1,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 45,
+    "GB": 2,
+    "EU": 2,
+    "Unknown": 1
+  },
+  "sex_distribution": {
+    "Female": 40,
+    "Unknown": 4,
+    "Male": 6
+  },
+  "age_years": {
+    "n_with_age": 15,
+    "median": 69.0,
+    "min": 37.0,
+    "max": 79.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 53,
+    "Drug_withdrawn": 24,
+    "Dose_not_changed": 3,
+    "Dose_reduced": 8
+  },
+  "reaction_outcome": {
+    "Unknown": 44,
+    "Recovering": 1,
+    "Not_recovered": 2,
+    "Recovered": 3
+  },
+  "top_indications": {
+    "WEIGHT CONTROL": 40,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 17,
+    "TYPE 2 DIABETES MELLITUS": 2,
+    "DIABETES MELLITUS": 1,
+    "GLUCOSE TOLERANCE IMPAIRED": 1,
+    "INSULIN RESISTANCE": 1,
+    "PREMENSTRUAL SYNDROME": 1
+  },
+  "top_co_suspect_drugs": {
+    "DUPILUMAB": 1,
+    "PERFLUOROHEXYLOCTANE": 1,
+    "DIAZEPAM": 1
+  },
+  "top_concomitant_drugs": {
+    "ROSUVASTATIN": 2,
+    "ESTRADIOL": 2,
+    "BUPROPION HYDROCHLORIDE": 2,
+    "CALCIUM": 1,
+    "CYANOCOBALAMIN": 1,
+    "GLUCOSAMINE + CHONDROITIN + MSM": 1,
+    "MAGNESIUM": 1,
+    "NAPROXEN": 1,
+    "ESOMEPRAZOLE MAGNESIUM": 1,
+    "PRENATAL MULTIVITAMIN": 1
+  },
+  "top_co_reported_reactions": {
+    "Headache": 5,
+    "Vomiting": 5,
+    "Off label use": 4,
+    "Nausea": 4,
+    "Constipation": 3,
+    "Dizziness": 3,
+    "Abdominal pain upper": 3,
+    "Intentional product misuse": 3,
+    "Weight decreased": 2,
+    "Feeding disorder": 2,
+    "Fatigue": 2,
+    "Gastrointestinal disorder": 2
+  },
+  "sample_safetyreportids": [
+    "27325709",
+    "27326025",
+    "27326405",
+    "27328517",
+    "27330577",
+    "27322628",
+    "27323222",
+    "27325124",
+    "27314811",
+    "27315134",
+    "27316139",
+    "27316265",
+    "27319041",
+    "27319434",
+    "27313055"
+  ]
+}

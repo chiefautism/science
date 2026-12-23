@@ -1,0 +1,128 @@
+{
+  "drug": "EMPAGLIFLOZIN",
+  "term": "IMPAIRED GASTRIC EMPTYING",
+  "total_faers_cases": 701,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2016": 1,
+    "2018": 3,
+    "2019": 5,
+    "2020": 10,
+    "2021": 7,
+    "2022": 2,
+    "2023": 9,
+    "2024": 133,
+    "2025": 397,
+    "2026": 134
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 116,
+    "Primary_Suspect": 4
+  },
+  "sole_primary_suspect_cases": 0,
+  "sole_primary_suspect_pct": 0.0,
+  "seriousness": {
+    "serious_total": 97,
+    "seriousnessother": 89,
+    "seriousnesshospitalization": 71,
+    "seriousnesslifethreatening": 2
+  },
+  "reporter_qualification": {
+    "Consumer": 75,
+    "Physician": 3,
+    "Lawyer": 20,
+    "Other_HCP": 2
+  },
+  "countries_top5": {
+    "US": 95,
+    "Unknown": 2,
+    "CA": 1,
+    "EU": 1,
+    "CH": 1
+  },
+  "sex_distribution": {
+    "Female": 50,
+    "Male": 48,
+    "Unknown": 2
+  },
+  "age_years": {
+    "n_with_age": 97,
+    "median": 54.0,
+    "min": 29.0,
+    "max": 80.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 4,
+    "Drug_withdrawn": 1
+  },
+  "reaction_outcome": {
+    "Recovered": 43,
+    "Not_recovered": 47,
+    "Unknown": 10
+  },
+  "top_indications": {
+    "TYPE 2 DIABETES MELLITUS": 78,
+    "DIABETES MELLITUS": 16,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 6,
+    "CARDIOVASCULAR EVENT PROPHYLAXIS": 4,
+    "CARDIAC FAILURE": 2,
+    "RENAL DISORDER PROPHYLAXIS": 2,
+    "RENAL DISORDER": 1,
+    "TYPE 1 DIABETES MELLITUS": 1
+  },
+  "top_co_suspect_drugs": {
+    "OZEMPIC": 198,
+    "DULAGLUTIDE": 78,
+    "TIRZEPATIDE": 74,
+    "RYBELSUS": 19,
+    "LIRAGLUTIDE": 18,
+    "IXIFI": 3,
+    "METFORMIN": 2,
+    "TILDRAKIZUMAB-ASMN": 2,
+    "BYDUREON BCISE": 2,
+    "PLOZASIRAN": 1
+  },
+  "top_concomitant_drugs": {
+    "METFORMIN": 65,
+    "ATORVASTATIN": 40,
+    "GABAPENTIN": 38,
+    "INSULIN GLARGINE": 35,
+    "LISINOPRIL": 31,
+    "ASPIRIN": 27,
+    "GLIPIZIDE": 24,
+    "ROSUVASTATIN": 23,
+    "OMEPRAZOLE": 22,
+    "CYCLOBENZAPRINE": 21
+  },
+  "top_co_reported_reactions": {
+    "Off label use": 41,
+    "Nausea": 28,
+    "Diarrhoea": 23,
+    "Vomiting": 23,
+    "Constipation": 19,
+    "Abdominal pain": 13,
+    "Abdominal pain upper": 13,
+    "Dehydration": 11,
+    "Dyspepsia": 10,
+    "Decreased appetite": 8,
+    "Intestinal obstruction": 7,
+    "Depression": 6
+  },
+  "sample_safetyreportids": [
+    "27283584",
+    "27224714",
+    "27226506",
+    "27198563",
+    "27169640",
+    "27166535",
+    "27135063",
+    "27132294",
+    "27134103",
+    "27043032",
+    "26941166",
+    "26908806",
+    "26819885",
+    "26782174",
+    "26703421"
+  ]
+}

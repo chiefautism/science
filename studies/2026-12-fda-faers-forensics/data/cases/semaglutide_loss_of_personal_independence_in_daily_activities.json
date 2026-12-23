@@ -1,0 +1,124 @@
+{
+  "drug": "SEMAGLUTIDE",
+  "term": "LOSS OF PERSONAL INDEPENDENCE IN DAILY ACTIVITIES",
+  "total_faers_cases": 120,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2020": 10,
+    "2021": 15,
+    "2022": 21,
+    "2023": 34,
+    "2024": 20,
+    "2025": 6,
+    "2026": 14
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 106,
+    "Concomitant": 40
+  },
+  "sole_primary_suspect_cases": 6,
+  "sole_primary_suspect_pct": 6.0,
+  "seriousness": {
+    "serious_total": 98,
+    "seriousnesshospitalization": 24,
+    "seriousnessother": 96,
+    "seriousnessdisabling": 5,
+    "seriousnesslifethreatening": 2,
+    "seriousnessdeath": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 33,
+    "Other_HCP": 45,
+    "Physician": 21,
+    "Unknown": 1
+  },
+  "countries_top5": {
+    "CA": 82,
+    "Unknown": 14,
+    "US": 4
+  },
+  "sex_distribution": {
+    "Female": 90,
+    "Unknown": 6,
+    "Male": 4
+  },
+  "age_years": {
+    "n_with_age": 92,
+    "median": 51.0,
+    "min": 20.0,
+    "max": 86.0
+  },
+  "action_taken_with_drug": {
+    "Drug_withdrawn": 2,
+    "Unknown": 94,
+    "Not_applicable": 2
+  },
+  "reaction_outcome": {
+    "Recovered": 2,
+    "Not_recovered": 58,
+    "Unknown": 40
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 87,
+    "WEIGHT DECREASED": 5,
+    "WEIGHT CONTROL": 2,
+    "OBESITY": 1,
+    "OVERWEIGHT": 1,
+    "TYPE 2 DIABETES MELLITUS": 1
+  },
+  "top_co_suspect_drugs": {
+    "PREDNISONE": 193,
+    "MEPOLIZUMAB": 157,
+    "ALBUTEROL SULFATE": 137,
+    "ACETAMINOPHEN": 108,
+    "PREDNISOLONE SODIUM PHOSPHATE": 108,
+    "TIOTROPIUM BROMIDE": 100,
+    "PEDIAPRED": 88,
+    "ATORVASTATIN CALCIUM": 79,
+    "METFORMIN": 75,
+    "INSULIN DEGLUDEC": 74
+  },
+  "top_concomitant_drugs": {
+    "FLUTICASONE PROPIONATE AND SALMETEROL XINAFOATE": 34,
+    "EPINEPHRINE": 19,
+    "CETIRIZINE": 16,
+    "ALBUTEROL SULFATE": 15,
+    "MONTELUKAST SODIUM": 14,
+    "CICLESONIDE": 13,
+    "AMLODIPINE": 13,
+    "FLUTICASONE FUROATE AND VILANTEROL TRIFENATATE": 12,
+    "QUETIAPINE FUMARATE": 11,
+    "METFORMIN": 11
+  },
+  "top_co_reported_reactions": {
+    "Dyspnoea": 71,
+    "Asthma": 67,
+    "Wheezing": 66,
+    "Sleep disorder due to a general medical condition": 65,
+    "Malaise": 37,
+    "Diabetes mellitus": 37,
+    "Hypoacusis": 36,
+    "Nasal congestion": 35,
+    "Nasopharyngitis": 35,
+    "Cough": 31,
+    "Rales": 31,
+    "Dyspnoea exertional": 31
+  },
+  "sample_safetyreportids": [
+    "27184699",
+    "27168185",
+    "26973331",
+    "26929144",
+    "26930276",
+    "26798403",
+    "26797975",
+    "26545974",
+    "26530171",
+    "26526321",
+    "26346248",
+    "26340283",
+    "26341675",
+    "26284666",
+    "26130304"
+  ]
+}

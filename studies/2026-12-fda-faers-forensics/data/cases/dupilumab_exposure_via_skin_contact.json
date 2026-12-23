@@ -1,0 +1,107 @@
+{
+  "drug": "DUPILUMAB",
+  "term": "EXPOSURE VIA SKIN CONTACT",
+  "total_faers_cases": 16495,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2019": 2,
+    "2020": 10,
+    "2021": 37,
+    "2022": 150,
+    "2023": 1259,
+    "2024": 3587,
+    "2025": 5575,
+    "2026": 5875
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 107
+  },
+  "sole_primary_suspect_cases": 100,
+  "sole_primary_suspect_pct": 100.0,
+  "seriousness": {
+    "serious_total": 1,
+    "seriousnesshospitalization": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 97,
+    "Pharmacist": 2,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 100
+  },
+  "sex_distribution": {
+    "Female": 58,
+    "Unknown": 6,
+    "Male": 36
+  },
+  "age_years": {
+    "n_with_age": 69,
+    "median": 51.0,
+    "min": 0.7,
+    "max": 90.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 99,
+    "Dose_not_changed": 6,
+    "Not_applicable": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 99,
+    "Not_recovered": 1
+  },
+  "top_indications": {
+    "ASTHMA": 15,
+    "DERMATITIS ATOPIC": 11,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 6,
+    "CHRONIC OBSTRUCTIVE PULMONARY DISEASE": 5,
+    "ECZEMA": 3,
+    "URTICARIA": 2,
+    "EOSINOPHILIC OESOPHAGITIS": 2,
+    "NASAL POLYPS": 2
+  },
+  "top_co_suspect_drugs": {},
+  "top_concomitant_drugs": {
+    "ALBUTEROL SULFATE AND BUDESONIDE": 1,
+    "CLONAZEPAM": 1,
+    "GLIMEPIRIDE": 1,
+    "LISINOPRIL": 1,
+    "TIRZEPATIDE": 1,
+    "ALBUTEROL SULFATE": 1,
+    "ALLOPURINOL": 1,
+    "ALPRAZOLAM": 1,
+    "ATORVASTATIN": 1,
+    "BREZTRI": 1
+  },
+  "top_co_reported_reactions": {
+    "Accidental exposure to product": 100,
+    "Injection site pain": 5,
+    "Product use in unapproved indication": 3,
+    "Injection site bruising": 2,
+    "Injection site haemorrhage": 1,
+    "Injection site rash": 1,
+    "Injection site pruritus": 1,
+    "Lack of injection site rotation": 1,
+    "Hernia": 1,
+    "Weight decreased": 1,
+    "Blood glucose decreased": 1,
+    "Blood pressure decreased": 1
+  },
+  "sample_safetyreportids": [
+    "27325611",
+    "27325616",
+    "27325632",
+    "27325655",
+    "27325879",
+    "27325886",
+    "27325899",
+    "27326097",
+    "27326106",
+    "27326111",
+    "27326663",
+    "27326664",
+    "27327004",
+    "27327449",
+    "27328090"
+  ]
+}

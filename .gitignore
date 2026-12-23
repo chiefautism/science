@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Raw downloaded corpora (fetched by reproduction scripts)
+*.gz
+*.zip
+*.tsv
+*.npz
+*.parquet
+*.sqlite
+*.db
+.DS_Store

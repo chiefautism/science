@@ -1,0 +1,115 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "GASTROINTESTINAL INFLAMMATION",
+  "total_faers_cases": 26,
+  "sampled_cases": 26,
+  "yearly_trend": {
+    "2023": 2,
+    "2024": 13,
+    "2025": 2,
+    "2026": 9
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 25,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 3,
+  "sole_primary_suspect_pct": 11.5,
+  "seriousness": {
+    "serious_total": 23,
+    "seriousnessother": 22,
+    "seriousnesshospitalization": 17
+  },
+  "reporter_qualification": {
+    "Consumer": 6,
+    "Physician": 9,
+    "Other_HCP": 11
+  },
+  "countries_top5": {
+    "NL": 10,
+    "EU": 8,
+    "CA": 5,
+    "US": 3
+  },
+  "sex_distribution": {
+    "Unknown": 6,
+    "Female": 5,
+    "Male": 15
+  },
+  "age_years": {
+    "n_with_age": 21,
+    "median": 27.0,
+    "min": 18.0,
+    "max": 67.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 19,
+    "Drug_withdrawn": 2,
+    "Not_applicable": 4,
+    "Dose_not_changed": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 19,
+    "Not_recovered": 6,
+    "Recovered": 1
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 16,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 10
+  },
+  "top_co_suspect_drugs": {
+    "ADALIMUMAB": 29,
+    "USTEKINUMAB": 27,
+    "VEDOLIZUMAB": 15,
+    "INFLIXIMAB": 13,
+    "THIOGUANINE ANHYDROUS": 9,
+    "GOLIMUMAB": 9,
+    "METHOTREXATE": 9,
+    "PREDNISONE": 8,
+    "UPADACITINIB": 6,
+    "CODEINE": 5
+  },
+  "top_concomitant_drugs": {
+    "PREDNISONE": 7,
+    "INFLIXIMAB": 4,
+    "VEDOLIZUMAB": 3,
+    "USTEKINUMAB": 3,
+    "AZATHIOPRINE": 2,
+    "THALIDOMIDE": 2,
+    "METHOTREXATE": 2,
+    "GOLIMUMAB": 1,
+    "THIOGUANINE ANHYDROUS": 1,
+    "ADALIMUMAB": 1
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 35,
+    "Drug specific antibody present": 14,
+    "Colectomy": 10,
+    "Ileectomy": 10,
+    "Ileostomy": 10,
+    "Ileal stenosis": 10,
+    "Abdominal abscess": 10,
+    "Parenteral nutrition": 10,
+    "Therapeutic product effect decreased": 9,
+    "Peritoneal abscess": 6,
+    "Peritonitis": 6,
+    "Proctitis": 6
+  },
+  "sample_safetyreportids": [
+    "27274862",
+    "27166212",
+    "27161215",
+    "26724659",
+    "26702505",
+    "26693951",
+    "26684172",
+    "26676913",
+    "26603131",
+    "26037009",
+    "25663654",
+    "24547706",
+    "24050116",
+    "24045299",
+    "24040953"
+  ]
+}

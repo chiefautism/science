@@ -1,0 +1,99 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "FACE OEDEMA",
+  "total_faers_cases": 28,
+  "sampled_cases": 28,
+  "yearly_trend": {
+    "2021": 12,
+    "2024": 15,
+    "2025": 1
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 69
+  },
+  "sole_primary_suspect_cases": 0,
+  "sole_primary_suspect_pct": 0.0,
+  "seriousness": {
+    "serious_total": 28,
+    "seriousnessother": 27,
+    "seriousnesshospitalization": 1
+  },
+  "reporter_qualification": {
+    "Other_HCP": 13,
+    "Physician": 14,
+    "Consumer": 1
+  },
+  "countries_top5": {
+    "HR": 26,
+    "EU": 1,
+    "CA": 1
+  },
+  "sex_distribution": {
+    "Unknown": 3,
+    "Female": 25
+  },
+  "age_years": {
+    "n_with_age": 24,
+    "median": 56.0,
+    "min": 56.0,
+    "max": 56.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 65
+  },
+  "reaction_outcome": {
+    "Unknown": 28
+  },
+  "top_indications": {
+    "GENERALISED PUSTULAR PSORIASIS": 18,
+    "PUSTULAR PSORIASIS": 12,
+    "CROHN^S DISEASE": 1
+  },
+  "top_co_suspect_drugs": {
+    "ACITRETIN": 97,
+    "PIOGLITAZONE": 85,
+    "PANTOPRAZOLE": 74,
+    "BILASTINE": 73,
+    "DESLORATADINE": 66,
+    "SECUKINUMAB": 66,
+    "APREMILAST": 64,
+    "IBUPROFEN": 54,
+    "KETOPROFEN": 53,
+    "ADALIMUMAB": 52
+  },
+  "top_concomitant_drugs": {
+    "SECUKINUMAB": 13,
+    "COSENTYX PRE FILLED SYRINGE [SECUKINUMAB]": 1
+  },
+  "top_co_reported_reactions": {
+    "Urticaria": 28,
+    "Inflammatory bowel disease": 27,
+    "Myalgia": 27,
+    "Diarrhoea": 27,
+    "Fatigue": 27,
+    "Asthenia": 27,
+    "Erythema": 27,
+    "Weight decreased": 27,
+    "Arthralgia": 27,
+    "Drug ineffective": 24,
+    "Product use in unapproved indication": 23,
+    "Faecal calprotectin increased": 13
+  },
+  "sample_safetyreportids": [
+    "24802070",
+    "24108888",
+    "24083153",
+    "24065248",
+    "24065630",
+    "24061793",
+    "24057048",
+    "24049817",
+    "24046916",
+    "24003412",
+    "23963495",
+    "23899073",
+    "23570294",
+    "23557758",
+    "23513815"
+  ]
+}

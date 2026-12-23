@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>chiefautism / science — Autonomous Scientific Discovery</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #161614;
+      --muted: #5c5a54;
+      --border: #e5e2d9;
+      --accent: #1d4ed8;
+      --ok-bg: #ecfdf5;
+      --ok-ink: #065f46;
+      --warn-bg: #fffbeb;
+      --warn-ink: #92400e;
+      --kill-bg: #fef2f2;
+      --kill-ink: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 980px; margin: 0 auto; padding: 56px 24px 80px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 28px; margin-bottom: 36px; }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    h1 { font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.12; margin: 8px 0 12px; letter-spacing: -0.025em; }
+    .lead { color: var(--muted); max-width: 720px; font-size: 1.05rem; margin: 0; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 28px 0 40px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+    .stat strong { display: block; font-size: 1.45rem; letter-spacing: -0.02em; }
+    .stat span { font-size: 0.85rem; color: var(--muted); }
+    h2 { font-size: 1.25rem; margin: 40px 0 16px; letter-spacing: -0.015em; }
+    .grid { display: grid; gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      transition: border-color 0.15s ease;
+    }
+    .card:hover { border-color: #c7c3b7; }
+    .card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .domain { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); text-transform: uppercase; }
+    .badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+    .badge.warn { background: var(--warn-bg); color: var(--warn-ink); }
+    .badge.kill { background: var(--kill-bg); color: var(--kill-ink); }
+    .card h3 { margin: 4px 0 8px; font-size: 1.15rem; line-height: 1.3; }
+    .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.95rem; }
+    .meta { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    figure { margin: 20px 0 0; }
+    figure img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; }
+    figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+    .killed { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--kill-ink); border-radius: 10px; padding: 18px 22px; }
+    .killed ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.94rem; }
+    .killed li { margin-bottom: 6px; }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">chiefautism / science</div>
+      <h1>Autonomous Scientific Discovery &amp; Adversarial Verification</h1>
+      <p class="lead">
+        An open research repository housing multi-agent discovery swarms over massive public corpora—pairing bulk empirical and symbolic mining with independent N-body simulations, first-principles proofs, and hostile red-teaming.
+      </p>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><strong>24M+</strong><span>Records mined across 7 corpora</span></div>
+      <div class="stat"><strong>6</strong><span>Reproducible studies</span></div>
+      <div class="stat"><strong>3</strong><span>New N-body confirmed asteroid families</span></div>
+      <div class="stat"><strong>2</strong><span>First-principles OEIS theorems proved</span></div>
+    </section>
+
+    <h2>Verified Studies</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Astrophysics · IAU MPCORB (1,375,016 minor planets)</span>
+          <span class="badge">N-BODY CONFIRMED</span>
+        </div>
+        <h3>Three Brand-New Ultra-Young (&lt;0.8 Myr) Solar System Asteroid Families</h3>
+        <p>
+          5D orbital clustering + 8-planet 1.0-Myr backward symplectic N-body integration (<code>REBOUND 4.6.0</code>) confirms three previously unpublished asteroid families: <strong>(82256) 2001 KM8</strong> (binary primary, −724 kyr, 0.22° pinch—tighter than benchmark Datura), <strong>(838882) 2014 OZ100</strong> (−429 kyr), and <strong>(373218) 2012 FK40</strong> (−178 to −364 kyr). Zero hits in 2018–2026 catalogs.
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-mpcorb-young-families/REPORT.md">Read Report →</a>
+          <span>Benchmarked on (1270) Datura</span>
+          <span>2 candidates killed in Phase 3</span>
+        </div>
+        <figure>
+          <img src="studies/2026-12-mpcorb-young-families/figures/nbody_convergence_proof.png" alt="REBOUND 1-Myr N-Body Backward Orbital Convergence Verification" loading="lazy" />
+          <figcaption>1.0-Myr backward 8-planet N-body convergence of ΔΩ(t) and Δϖ(t) for benchmark (1270) Datura and all 5 Phase-2 candidates.</figcaption>
+        </figure>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Pure Mathematics · OEIS (403,045 integer sequences)</span>
+          <span class="badge">PROVED (FIRST-PRINCIPLES)</span>
+        </div>
+        <h3>Solution to Leroux's 2005 Open Problem (A113207) &amp; Compound Free Poisson Law for Tutte's A000260</h3>
+        <p>
+          Proves from first principles (verified by bitmask brute force to <em>n</em> = 8) that <strong>A113207</strong> counts connected non-crossing antichain covers, unifying <em>k</em>-Gonal operads via Voiculescu's free cumulants. Proves a universal Fuss–Catalan degree-collapse theorem linking Tutte's <strong>A000260</strong> to 1342-avoiding permutations (<strong>A022558</strong>) and establishes its exact free Lévy measure. Also derives an exact cubic GF &amp; (32/3)<sup>n</sup> asymptotics matching 21/21 terms of 2026 sequence <strong>A393920</strong>.
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-oeis-free-cumulants/REPORT.md">Read Report →</a>
+          <span>SymPy + 40-digit Stieltjes–Perron quadrature</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Human Genetics · NHGRI-EBI GWAS Catalog (1,213,683 associations)</span>
+          <span class="badge">MULTI-BIOBANK REPLICATED</span>
+        </div>
+        <h3>MTMR11 p.Met159Val (rs11205303): A Unique 10-Trait Allometric &amp; Fibro-Calcific Inversion Hub</h3>
+        <p>
+          The sole exact genome-wide significant SNP across 1.21M associations inverting calcific aortic stenosis (+), height, scoliosis, and breast carcinoma against four fibro-compressive / ECM-stiffening disorders (carpal tunnel, lumbar spinal stenosis, open-angle glaucoma, dense mammographic stroma) while breaking the 233/238 genome-wide height–lean-mass law.
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-gwas-mtmr11-inversion/REPORT.md">Read Report →</a>
+          <span>Strand-verified across EUR / EAS / MVP cohorts</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Proteomics · UniProtKB/Swiss-Prot (576,073 proteins)</span>
+          <span class="badge">PAN-DOMAIN VERIFIED</span>
+        </div>
+        <h3>Universal Single-Position (−1) C-Terminal Threonine Avoidance Across All Four Domains of Life</h3>
+        <p>
+          Across 96,079 deduplicated full-length protein families (Archaea, Bacteria, Eukaryota, Viruses), Threonine is the #1 universally avoided C-terminal (−1) residue (<em>Z</em> = −27.24, O/E = 0.43–0.70), surviving secreted-protein controls and 2×2 chemical–steric contrasts against Serine (1.068) and Val/Ile.
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-uniprot-cterm-threonine/REPORT.md">Read Report →</a>
+          <span>Debunked protein curl as Kirchhoff 1D artifact</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Clinical Pharmacology · ClinicalTrials.gov (6,729 placebo RCTs)</span>
+          <span class="badge">RCT META-ANALYSIS</span>
+        </div>
+        <h3>PI3K/AKT/mTORC1 Hot-Flush Suppression &amp; GLP-1R vs SGLT2i Bacterial SSTI Dissociation</h3>
+        <p>
+          Agent-swarm causal mining across 6,729 randomized placebo-controlled trials identifying PI3K/AKT/mTORC1 hot-flush suppression (<em>p</em> = 9.75 × 10<sup>−13</sup>) and GLP-1R vs SGLT2i bacterial skin/soft-tissue infection dissociation (<em>p</em> = 4.4 × 10<sup>−7</sup>).
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-ctgov-causal-discovery/README.md">Read Report →</a>
+          <a href="studies/2026-12-ctgov-causal-discovery/index.html">Interactive View →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="domain">Pharmacovigilance Forensics · FDA FAERS (21M+ live reports)</span>
+          <span class="badge">LIVE API FORENSICS</span>
+        </div>
+        <h3>Undocumented openFDA Bugs, E2B Cloning Loops &amp; Regulatory Coding Distortions</h3>
+        <p>
+          25-agent forensic discovery swarm over 21M+ live FDA FAERS adverse-event reports uncovering undocumented openFDA query/indexing bugs, E2B report cloning loops, and systematic coding distortions.
+        </p>
+        <div class="meta">
+          <a href="https://github.com/chiefautism/science/blob/main/studies/2026-12-fda-faers-forensics/REPORT.md">Read Report →</a>
+        </div>
+      </article>
+    </section>
+
+    <h2>Killed &amp; Debunked Claims (Red-Team Log)</h2>
+    <section class="killed">
+      <span class="badge kill">FALSIFIED BY OUR OWN SWARM</span>
+      <ul>
+        <li><strong>UniProt "99% Helmholtz–Hodge Curl"</strong> — Debunked as a Kirchhoff 1D walk continuity artifact (random i.i.d. sequences already give 96.3%–97.7% curl).</li>
+        <li><strong>MPCORB (305697) 2009 BR149 &amp; (35055) 1984 RB</strong> — Killed by 1-Myr N-body backward divergence and unphysical Hungaria Δv / background angular bias.</li>
+        <li><strong>OEIS Naive Free Infinite Divisibility Argument</strong> — Refuted by explicit Fuss–Catalan counterexample <em>M</em><sub>5,1</sub> (positive cumulants yet Hankel <em>H</em><sub>3</sub> = −36 &lt; 0); replaced by exact Stieltjes–Perron proof for A000260.</li>
+        <li><strong>GWAS Autoimmune Thyroid ↔ Skin Cancer Axis</strong> — Statistically real (9/9 loci), downgraded from novel after confirming prior publication in FinnGen/UKB &amp; checkpoint-inhibitor studies.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>MIT License · <a href="https://github.com/chiefautism/science">github.com/chiefautism/science</a></span>
+      <span><a href="https://github.com/chiefautism/science/blob/main/METHOD.md">3-Phase Swarm Protocol</a></span>
+    </footer>
+  </main>
+</body>
+</html>

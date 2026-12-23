@@ -1,0 +1,110 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "INCREASED APPETITE",
+  "total_faers_cases": 1271,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2022": 18,
+    "2023": 175,
+    "2024": 206,
+    "2025": 363,
+    "2026": 509
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 109,
+    "Concomitant": 3
+  },
+  "sole_primary_suspect_cases": 48,
+  "sole_primary_suspect_pct": 96.0,
+  "seriousness": {
+    "serious_total": 6,
+    "seriousnessother": 6
+  },
+  "reporter_qualification": {
+    "Consumer": 47,
+    "Physician": 2,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 48,
+    "CN": 1,
+    "BR": 1
+  },
+  "sex_distribution": {
+    "Female": 34,
+    "Male": 14,
+    "Unknown": 2
+  },
+  "age_years": {
+    "n_with_age": 21,
+    "median": 62.0,
+    "min": 42.0,
+    "max": 75.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 91,
+    "Dose_increased": 6,
+    "Dose_reduced": 3,
+    "Dose_not_changed": 6,
+    "Not_applicable": 1,
+    "Drug_withdrawn": 2
+  },
+  "reaction_outcome": {
+    "Unknown": 46,
+    "Not_recovered": 3,
+    "Recovering": 1
+  },
+  "top_indications": {
+    "WEIGHT CONTROL": 36,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 21,
+    "GLUCOSE TOLERANCE IMPAIRED": 4,
+    "TYPE 2 DIABETES MELLITUS": 3,
+    "SLEEP APNOEA SYNDROME": 2,
+    "OBSTRUCTIVE SLEEP APNOEA SYNDROME": 1,
+    "CARDIAC DISORDER": 1,
+    "BLOOD PRESSURE INCREASED": 1
+  },
+  "top_co_suspect_drugs": {
+    "ACTEMRA": 3,
+    "SIBEPRENLIMAB": 1
+  },
+  "top_concomitant_drugs": {
+    "PREDNISONE": 2,
+    "HYDROCORTISONE": 1,
+    "EMPAGLIFLOZIN": 1,
+    "LISINOPRIL": 1,
+    "LEVOTHYROXINE SODIUM": 1,
+    "ATORVASTATIN": 1
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 12,
+    "Weight increased": 11,
+    "Nausea": 4,
+    "Food craving": 4,
+    "Product dose omission issue": 4,
+    "Incorrect dose administered": 3,
+    "Product storage issue": 3,
+    "Off label use": 3,
+    "Injection site pain": 2,
+    "Malaise": 2,
+    "Constipation": 2,
+    "Headache": 2
+  },
+  "sample_safetyreportids": [
+    "27320248",
+    "27321160",
+    "27323634",
+    "27325124",
+    "27318073",
+    "27313215",
+    "27313246",
+    "27313323",
+    "27313926",
+    "27307017",
+    "27307892",
+    "27304686",
+    "27304688",
+    "27304990",
+    "27305171"
+  ]
+}

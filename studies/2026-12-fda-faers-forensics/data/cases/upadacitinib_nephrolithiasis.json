@@ -1,0 +1,119 @@
+{
+  "drug": "UPADACITINIB",
+  "term": "NEPHROLITHIASIS",
+  "total_faers_cases": 612,
+  "sampled_cases": 20,
+  "yearly_trend": {
+    "2019": 1,
+    "2020": 27,
+    "2021": 44,
+    "2022": 69,
+    "2023": 92,
+    "2024": 121,
+    "2025": 155,
+    "2026": 103
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 27,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 18,
+  "sole_primary_suspect_pct": 90.0,
+  "seriousness": {
+    "serious_total": 20,
+    "seriousnesshospitalization": 12,
+    "seriousnessother": 11,
+    "seriousnesslifethreatening": 1,
+    "seriousnessdisabling": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 20
+  },
+  "countries_top5": {
+    "US": 15,
+    "Unknown": 2,
+    "CN": 1,
+    "CA": 1,
+    "PR": 1
+  },
+  "sex_distribution": {
+    "Female": 13,
+    "Male": 6,
+    "Unknown": 1
+  },
+  "age_years": {
+    "n_with_age": 17,
+    "median": 61.0,
+    "min": 19.0,
+    "max": 74.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 11,
+    "Drug_withdrawn": 7,
+    "Dose_not_changed": 8
+  },
+  "reaction_outcome": {
+    "Unknown": 8,
+    "Recovered": 2,
+    "Recovering": 8,
+    "Not_recovered": 2
+  },
+  "top_indications": {
+    "RHEUMATOID ARTHRITIS": 7,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 3,
+    "DERMATITIS ATOPIC": 3,
+    "PSORIATIC ARTHROPATHY": 3,
+    "COLITIS ULCERATIVE": 2,
+    "ECZEMA": 2,
+    "CROHN^S DISEASE": 2,
+    "AXIAL SPONDYLOARTHRITIS": 1
+  },
+  "top_co_suspect_drugs": {
+    "C1 ESTERASE INHIBITOR RECOMBINANT": 1,
+    "PREDNISONE": 1,
+    "METHOTREXATE": 1
+  },
+  "top_concomitant_drugs": {
+    "FOLIC ACID": 2,
+    "AMITRIPTYLINE": 2,
+    "IVABRADINE": 2,
+    "DEVICE": 2,
+    "RUXOLITINIB": 1,
+    "METHOTREXATE": 1,
+    "PREDNISONE": 1,
+    "ATORVASTATIN": 1,
+    "ESTRADIOL": 1,
+    "MELATONIN": 1
+  },
+  "top_co_reported_reactions": {
+    "Pain in extremity": 4,
+    "Haemoglobin decreased": 3,
+    "Clostridium difficile infection": 2,
+    "Dehydration": 2,
+    "Fatigue": 2,
+    "Procedural pain": 2,
+    "Sepsis": 2,
+    "Kidney infection": 2,
+    "Influenza": 1,
+    "Pneumonia": 1,
+    "Atypical pneumonia": 1,
+    "Pneumonia aspiration": 1
+  },
+  "sample_safetyreportids": [
+    "27325003",
+    "27314139",
+    "27288759",
+    "27289567",
+    "27264254",
+    "27247219",
+    "27230177",
+    "27226221",
+    "27204729",
+    "27193138",
+    "27184419",
+    "27178408",
+    "27169322",
+    "27161095",
+    "27158594"
+  ]
+}

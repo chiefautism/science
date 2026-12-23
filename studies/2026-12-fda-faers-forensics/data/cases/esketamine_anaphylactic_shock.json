@@ -1,0 +1,122 @@
+{
+  "drug": "ESKETAMINE",
+  "term": "ANAPHYLACTIC SHOCK",
+  "total_faers_cases": 48,
+  "sampled_cases": 48,
+  "yearly_trend": {
+    "2019": 1,
+    "2022": 2,
+    "2023": 5,
+    "2024": 10,
+    "2025": 19,
+    "2026": 11
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 8,
+    "Primary_Suspect": 46
+  },
+  "sole_primary_suspect_cases": 0,
+  "sole_primary_suspect_pct": 0.0,
+  "seriousness": {
+    "serious_total": 48,
+    "seriousnessdeath": 5,
+    "seriousnessother": 17,
+    "seriousnesshospitalization": 21,
+    "seriousnesslifethreatening": 37,
+    "seriousnessdisabling": 2
+  },
+  "reporter_qualification": {
+    "Other_HCP": 10,
+    "Physician": 36,
+    "Pharmacist": 2
+  },
+  "countries_top5": {
+    "EU": 22,
+    "FR": 18,
+    "LU": 3,
+    "NL": 2,
+    "CN": 2
+  },
+  "sex_distribution": {
+    "Male": 18,
+    "Female": 30
+  },
+  "age_years": {
+    "n_with_age": 48,
+    "median": 46.0,
+    "min": 1.0,
+    "max": 79.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 5,
+    "Drug_withdrawn": 24,
+    "Not_applicable": 21
+  },
+  "reaction_outcome": {
+    "Fatal": 5,
+    "Recovered": 34,
+    "Recovering": 10
+  },
+  "top_indications": {
+    "GENERAL ANAESTHESIA": 15,
+    "ANAESTHESIA": 13,
+    "INDUCTION OF ANAESTHESIA": 9,
+    "ANALGESIC THERAPY": 7,
+    "PREOPERATIVE CARE": 2
+  },
+  "top_co_suspect_drugs": {
+    "ROCURONIUM BROMIDE": 42,
+    "PROPOFOL": 39,
+    "SUFENTANIL": 31,
+    "DEXAMETHASONE": 30,
+    "CEFAZOLIN SODIUM": 16,
+    "LIDOCAINE": 12,
+    "LIDOCAINE HYDROCHLORIDE AND EPINEPHRINE BITARTRATE": 11,
+    "SEVOFLURANE": 9,
+    "LIDOCAINE HYDROCHLORIDE": 7,
+    "IODIXANOL": 6
+  },
+  "top_concomitant_drugs": {
+    "PROPOFOL": 13,
+    "SUFENTANIL": 9,
+    "OCTENIDINE DIHYDROCHLORIDE": 8,
+    "ROCURONIUM BROMIDE": 7,
+    "CLONIDINE": 5,
+    "CISATRACURIUM BESYLATE": 4,
+    "PIRITRAMIDE": 4,
+    "ACYCLOVIR": 4,
+    "MAVACAMTEN": 4,
+    "REMIFENTANIL": 4
+  },
+  "top_co_reported_reactions": {
+    "Cardiac arrest": 6,
+    "Pulseless electrical activity": 4,
+    "Inflammatory marker increased": 2,
+    "Multiple organ dysfunction syndrome": 2,
+    "Cardio-respiratory arrest": 2,
+    "Urticaria": 1,
+    "Delayed recovery from anaesthesia": 1,
+    "Piloerection": 1,
+    "Bronchospasm": 1,
+    "Hypotension": 1,
+    "Hypoxia": 1,
+    "Hypokalaemia": 1
+  },
+  "sample_safetyreportids": [
+    "27220554",
+    "27208629",
+    "27188521",
+    "27189140",
+    "27180822",
+    "26934989",
+    "26924848",
+    "26654816",
+    "26644466",
+    "26411051",
+    "26400026",
+    "26087385",
+    "25908592",
+    "25741414",
+    "25715404"
+  ]
+}

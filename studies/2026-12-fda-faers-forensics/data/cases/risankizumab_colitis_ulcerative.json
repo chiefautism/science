@@ -1,0 +1,123 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "COLITIS ULCERATIVE",
+  "total_faers_cases": 41,
+  "sampled_cases": 41,
+  "yearly_trend": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 2,
+    "2025": 21,
+    "2026": 16
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 6,
+    "Primary_Suspect": 42
+  },
+  "sole_primary_suspect_cases": 18,
+  "sole_primary_suspect_pct": 43.9,
+  "seriousness": {
+    "serious_total": 25,
+    "seriousnessother": 24,
+    "seriousnessdeath": 3,
+    "seriousnesshospitalization": 18
+  },
+  "reporter_qualification": {
+    "Physician": 12,
+    "Consumer": 11,
+    "Other_HCP": 15,
+    "Pharmacist": 3
+  },
+  "countries_top5": {
+    "US": 20,
+    "DE": 9,
+    "EU": 3,
+    "GB": 3,
+    "PR": 2
+  },
+  "sex_distribution": {
+    "Male": 16,
+    "Unknown": 12,
+    "Female": 13
+  },
+  "age_years": {
+    "n_with_age": 23,
+    "median": 30.0,
+    "min": 16.0,
+    "max": 78.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 26,
+    "Dose_not_changed": 3,
+    "Drug_withdrawn": 7,
+    "Not_applicable": 4
+  },
+  "reaction_outcome": {
+    "Not_recovered": 7,
+    "Unknown": 27,
+    "Fatal": 2,
+    "Recovered": 3,
+    "Recovering": 2
+  },
+  "top_indications": {
+    "COLITIS ULCERATIVE": 33,
+    "CROHN^S DISEASE": 4,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 3,
+    "PSORIASIS": 2
+  },
+  "top_co_suspect_drugs": {
+    "INFLIXIMAB": 45,
+    "MESALAMINE": 23,
+    "UPADACITINIB": 17,
+    "ADALIMUMAB": 15,
+    "VEDOLIZUMAB": 11,
+    "RITUXIMAB": 10,
+    "USTEKINUMAB": 10,
+    "FILGOTINIB": 10,
+    "AZATHIOPRINE": 10,
+    "GOLIMUMAB": 10
+  },
+  "top_concomitant_drugs": {
+    "MESALAMINE": 4,
+    "BUDESONIDE": 4,
+    "IBUPROFEN": 3,
+    "TENECTEPLASE": 3,
+    "AMLODIPINE": 3,
+    "LABETALOL": 3,
+    "TRANEXAMIC ACID": 3,
+    "BECLOMETHASONE": 3,
+    "OMEPRAZOLE": 3,
+    "LEVETIRACETAM": 2
+  },
+  "top_co_reported_reactions": {
+    "Pruritus": 11,
+    "Lymphadenopathy": 10,
+    "Jugular vein thrombosis": 10,
+    "Diarrhoea haemorrhagic": 10,
+    "Angiolymphoid hyperplasia with eosinophilia": 10,
+    "Dermatitis acneiform": 10,
+    "Eosinophilia": 10,
+    "Eye swelling": 10,
+    "Diplopia": 10,
+    "Swelling face": 10,
+    "Drug ineffective": 4,
+    "Crohn^s disease": 4
+  },
+  "sample_safetyreportids": [
+    "27135300",
+    "27137528",
+    "27064346",
+    "26902057",
+    "26857112",
+    "26825249",
+    "26810054",
+    "26798445",
+    "26782487",
+    "26774172",
+    "26636525",
+    "26512083",
+    "26473545",
+    "26441168",
+    "26393830"
+  ]
+}

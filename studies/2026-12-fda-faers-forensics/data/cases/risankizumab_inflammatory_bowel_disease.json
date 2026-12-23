@@ -1,0 +1,119 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "INFLAMMATORY BOWEL DISEASE",
+  "total_faers_cases": 34,
+  "sampled_cases": 34,
+  "yearly_trend": {
+    "2021": 13,
+    "2022": 1,
+    "2023": 1,
+    "2024": 16,
+    "2025": 2,
+    "2026": 1
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 74,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 3,
+  "sole_primary_suspect_pct": 8.8,
+  "seriousness": {
+    "serious_total": 32,
+    "seriousnessother": 31,
+    "seriousnesshospitalization": 4,
+    "seriousnessdeath": 1
+  },
+  "reporter_qualification": {
+    "Other_HCP": 16,
+    "Physician": 16,
+    "Consumer": 2
+  },
+  "countries_top5": {
+    "HR": 26,
+    "US": 2,
+    "PT": 2,
+    "IT": 1,
+    "EU": 1
+  },
+  "sex_distribution": {
+    "Unknown": 8,
+    "Female": 26
+  },
+  "age_years": {
+    "n_with_age": 25,
+    "median": 56.0,
+    "min": 15.0,
+    "max": 56.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 68,
+    "Drug_withdrawn": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 6,
+    "Recovered": 26,
+    "Not_recovered": 2
+  },
+  "top_indications": {
+    "GENERALISED PUSTULAR PSORIASIS": 18,
+    "PUSTULAR PSORIASIS": 12,
+    "CROHN^S DISEASE": 3,
+    "PSORIASIS": 3,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 1
+  },
+  "top_co_suspect_drugs": {
+    "ACITRETIN": 97,
+    "PIOGLITAZONE": 85,
+    "PANTOPRAZOLE": 74,
+    "BILASTINE": 73,
+    "SECUKINUMAB": 69,
+    "DESLORATADINE": 66,
+    "APREMILAST": 65,
+    "IBUPROFEN": 54,
+    "ADALIMUMAB": 53,
+    "KETOPROFEN": 53
+  },
+  "top_concomitant_drugs": {
+    "SECUKINUMAB": 13,
+    "COSENTYX PRE FILLED SYRINGE [SECUKINUMAB]": 1,
+    "ALBUTEROL SULFATE": 1,
+    "BENZOYL PEROXIDE": 1,
+    "FAMOTIDINE": 1,
+    "GAMUNEX-C": 1,
+    "HYDROXYCHLOROQUINE SULFATE": 1,
+    "METRONIDAZOLE": 1,
+    "MUPIROCIN": 1,
+    "OMEPRAZOLE": 1
+  },
+  "top_co_reported_reactions": {
+    "Diarrhoea": 28,
+    "Fatigue": 28,
+    "Weight decreased": 28,
+    "Urticaria": 28,
+    "Myalgia": 27,
+    "Face oedema": 27,
+    "Asthenia": 27,
+    "Erythema": 27,
+    "Arthralgia": 27,
+    "Drug ineffective": 25,
+    "Product use in unapproved indication": 23,
+    "Faecal calprotectin increased": 13
+  },
+  "sample_safetyreportids": [
+    "27146246",
+    "24940670",
+    "24802070",
+    "24614988",
+    "24108888",
+    "24083153",
+    "24065248",
+    "24065630",
+    "24061793",
+    "24057048",
+    "24049817",
+    "24046916",
+    "24003412",
+    "23963495",
+    "23899073"
+  ]
+}

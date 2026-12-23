@@ -1,0 +1,280 @@
+{
+  "theorem_1_audit": {
+    "verdict": "CONFIRMED_AND_STRENGTHENED",
+    "gap_closed": "Replaced reliance on Andrew Howroyd's unproved OEIS formula for A359984 with a complete, self-contained first-principles combinatorial proof via C = E + B + N decomposition and Speicher's non-crossing component bijection.",
+    "first_principles_equation": "C*(1 - 2*C) - y*(C + 1)**3 = 0",
+    "brute_force_n1_to_8": [
+      {
+        "n": 1,
+        "all_covers_A324167": 1,
+        "no_singletons_A359984": 0,
+        "connected_covers_A113207": 1,
+        "E_edge_1n": 0,
+        "B_poly_1n": 0,
+        "N_no_block_1n": 0,
+        "elapsed_sec": 0.0
+      },
+      {
+        "n": 2,
+        "all_covers_A324167": 2,
+        "no_singletons_A359984": 1,
+        "connected_covers_A113207": 1,
+        "E_edge_1n": 1,
+        "B_poly_1n": 0,
+        "N_no_block_1n": 0,
+        "elapsed_sec": 0.0
+      },
+      {
+        "n": 3,
+        "all_covers_A324167": 9,
+        "no_singletons_A359984": 5,
+        "connected_covers_A113207": 5,
+        "E_edge_1n": 3,
+        "B_poly_1n": 1,
+        "N_no_block_1n": 1,
+        "elapsed_sec": 0.0
+      },
+      {
+        "n": 4,
+        "all_covers_A324167": 67,
+        "no_singletons_A359984": 40,
+        "connected_covers_A113207": 38,
+        "E_edge_1n": 20,
+        "B_poly_1n": 9,
+        "N_no_block_1n": 9,
+        "elapsed_sec": 0.0001
+      },
+      {
+        "n": 5,
+        "all_covers_A324167": 633,
+        "no_singletons_A359984": 372,
+        "connected_covers_A113207": 347,
+        "E_edge_1n": 173,
+        "B_poly_1n": 87,
+        "N_no_block_1n": 87,
+        "elapsed_sec": 0.001
+      },
+      {
+        "n": 6,
+        "all_covers_A324167": 6763,
+        "no_singletons_A359984": 3815,
+        "connected_covers_A113207": 3507,
+        "E_edge_1n": 1699,
+        "B_poly_1n": 904,
+        "N_no_block_1n": 904,
+        "elapsed_sec": 0.0082
+      },
+      {
+        "n": 7,
+        "all_covers_A324167": 77766,
+        "no_singletons_A359984": 41652,
+        "connected_covers_A113207": 37788,
+        "E_edge_1n": 17988,
+        "B_poly_1n": 9900,
+        "N_no_block_1n": 9900,
+        "elapsed_sec": 0.0905
+      },
+      {
+        "n": 8,
+        "all_covers_A324167": 938957,
+        "no_singletons_A359984": 474980,
+        "connected_covers_A113207": 425490,
+        "E_edge_1n": 200166,
+        "B_poly_1n": 112662,
+        "N_no_block_1n": 112662,
+        "elapsed_sec": 0.9953
+      }
+    ],
+    "novelty_check": "Confirmed open since Leroux (2005/2007); no prior paper (2005-2026) links A113207 to non-crossing antichain covers."
+  },
+  "theorem_2_audit": {
+    "verdict": "CLAIM_CONFIRMED_AND_RIGOROUSLY_PROVEN_BUT_ORIGINAL_PROOF_KILLED",
+    "flawed_argument_killed": "Deep Miner 3's inference 'positive free cumulants => free infinite divisibility' is FALSE; refuted by M_{5,1} in the exact same Fuss-Catalan family, which has all k_n > 0 yet H_3 = det([k_{i+j+2}]_{0<=i,j<=3}) = -36 < 0.",
+    "rigorous_proof": {
+      "hankel_H_m0_to_15_all_positive": true,
+      "stieltjes_H1_m0_to_15_all_positive": true,
+      "removable_singularity_at_z_minus_1_verified": true,
+      "exact_free_levy_measure": "d_sigma(t) = t^(5/2)*(8-t)^(3/2)/(2*pi*(t+1)^3) * 1_{[0,8]}(t) dt",
+      "compound_free_poisson_identification": "mu_{A000260} is the unit-rate (lambda=1, zero-drift) compound free Poisson distribution with jump law d_nu(t) = t^(3/2)*(8-t)^(3/2)/(2*pi*(t+1)^3) * 1_{[0,8]}(t) dt",
+      "hankel_H_summary": [
+        {
+          "m": 0,
+          "positive": true,
+          "digits": 1,
+          "exact_prefix": "2"
+        },
+        {
+          "m": 1,
+          "positive": true,
+          "digits": 2,
+          "exact_prefix": "10"
+        },
+        {
+          "m": 2,
+          "positive": true,
+          "digits": 3,
+          "exact_prefix": "163"
+        },
+        {
+          "m": 3,
+          "positive": true,
+          "digits": 4,
+          "exact_prefix": "9408"
+        },
+        {
+          "m": 4,
+          "positive": true,
+          "digits": 7,
+          "exact_prefix": "1998848"
+        },
+        {
+          "m": 5,
+          "positive": true,
+          "digits": 10,
+          "exact_prefix": "1598029824"
+        },
+        {
+          "m": 6,
+          "positive": true,
+          "digits": 13,
+          "exact_prefix": "4874787880960"
+        },
+        {
+          "m": 7,
+          "positive": true,
+          "digits": 17,
+          "exact_prefix": "57280157760618496"
+        },
+        {
+          "m": 8,
+          "positive": true,
+          "digits": 22,
+          "exact_prefix": "2610214286429901553664"
+        },
+        {
+          "m": 9,
+          "positive": true,
+          "digits": 27,
+          "exact_prefix": "463623051822210288499818"
+        },
+        {
+          "m": 10,
+          "positive": true,
+          "digits": 33,
+          "exact_prefix": "322220936945513060992943"
+        },
+        {
+          "m": 11,
+          "positive": true,
+          "digits": 39,
+          "exact_prefix": "878952012212775620957642"
+        },
+        {
+          "m": 12,
+          "positive": true,
+          "digits": 46,
+          "exact_prefix": "943321521897845358886960"
+        },
+        {
+          "m": 13,
+          "positive": true,
+          "digits": 54,
+          "exact_prefix": "399118559135421616126407"
+        },
+        {
+          "m": 14,
+          "positive": true,
+          "digits": 62,
+          "exact_prefix": "666816517350127097542275"
+        },
+        {
+          "m": 15,
+          "positive": true,
+          "digits": 71,
+          "exact_prefix": "440525528541241454244859"
+        }
+      ],
+      "levy_moment_checks": [
+        {
+          "n": 0,
+          "k_{n+2}": 2,
+          "abs_err": 0.0
+        },
+        {
+          "n": 1,
+          "k_{n+2}": 6,
+          "abs_err": 0.0
+        },
+        {
+          "n": 2,
+          "k_{n+2}": 23,
+          "abs_err": 0.0
+        },
+        {
+          "n": 3,
+          "k_{n+2}": 103,
+          "abs_err": 0.0
+        },
+        {
+          "n": 4,
+          "k_{n+2}": 512,
+          "abs_err": 0.0
+        },
+        {
+          "n": 5,
+          "k_{n+2}": 2740,
+          "abs_err": 0.0
+        },
+        {
+          "n": 6,
+          "k_{n+2}": 15485,
+          "abs_err": 0.0
+        },
+        {
+          "n": 7,
+          "k_{n+2}": 91245,
+          "abs_err": 0.0
+        },
+        {
+          "n": 8,
+          "k_{n+2}": 555662,
+          "abs_err": 0.0
+        },
+        {
+          "n": 9,
+          "k_{n+2}": 3475090,
+          "abs_err": 0.0
+        }
+      ]
+    },
+    "counterexample_M51": {
+      "K_1_to_10": [
+        3,
+        9,
+        28,
+        90,
+        297,
+        1001,
+        3432,
+        11934,
+        41990,
+        149226
+      ],
+      "H_3_det": -36
+    }
+  },
+  "theorem_3_audit": {
+    "verdict": "PROVEN_FOR_A220910_CUMULANTS_CONJECTURAL_FOR_A393920",
+    "oeis_terms_matched": 21,
+    "asymptotic_ratios_F_over_asymp": {
+      "20": 0.9204999693614745,
+      "50": 0.9670843233618416,
+      "100": 0.9833481912246681,
+      "150": 0.988855068585942,
+      "200": 0.9916248156747168
+    },
+    "bonus_A220910_hankel_m0_to_11_all_positive": true,
+    "novelty_check": "Confirmed: Krause & Stoye (2601.22649) and Mazorchuk (2607.00651) only give a recurrence and lower/upper exponential bounds; no algebraic GF, exact 32/3 growth rate, or link to A220910 is known.",
+    "caveat": "Status MUST be downgraded from 'Theorem for A393920' to 'High-Confidence Conjecture for A393920 (21/21 OEIS terms up to 19 digits) + Proven Theorem for Free Cumulants of A220910' until Mazorchuk's recurrence is proved to satisfy the cubic."
+  }
+}

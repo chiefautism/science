@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FDA FAERS Forensics — 25-Agent Swarm Audit of 21M+ Live Reports</title>
+  <meta name="description" content="A 25-agent forensic swarm audited 21,054,159 live FDA FAERS drug safety reports and uncovered 6 undocumented systemic database bugs, E2B cloning loops, and regulatory coding distortions." />
+  <meta property="og:title" content="The Biggest Alarms in the FDA Database Aren't Side Effects — The DB Itself Is Broken" />
+  <meta property="og:description" content="25-agent forensic swarm audit of 21M+ live FDA FAERS reports: 93k+ caret HTTP 400 records, 2,262 CVS/Zepbound triage reports, 1,086x Canadian clone polluting a 2024 medical paper, and 1 UK patient looped into 861 duplicate links." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-alt: #F3EFE7;
+      --ink: #161615;
+      --ink-muted: #52504B;
+      --ink-soft: #75726B;
+      --border: #E3DDD2;
+      --accent: #C83E2B;
+      --accent-soft: #FCECE9;
+      --accent-dark: #9B2C1D;
+      --slate: #264F73;
+      --slate-soft: #E9F1F8;
+      --green: #1F6F4A;
+      --green-soft: #E6F4EC;
+      --amber: #9C5A12;
+      --amber-soft: #FDF3E3;
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top bar */
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .nav-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      background: var(--ink);
+      color: #fff !important;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-family: var(--mono);
+    }
+    .nav-cta:hover { background: #2D2C2A; }
+
+    /* Container */
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      font-weight: 600;
+      max-width: 920px;
+      margin-bottom: 20px;
+    }
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+    .hero-lead {
+      font-size: 18px;
+      color: var(--ink-muted);
+      max-width: 760px;
+      margin-bottom: 28px;
+      line-height: 1.55;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.15s;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--ink-soft); background: var(--surface-alt); }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .kpi-val {
+      font-family: var(--mono);
+      font-size: 26px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+    .kpi-val.alert { color: var(--accent); }
+    .kpi-label {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+      line-height: 1.35;
+    }
+
+    /* Section headers */
+    section { padding: 52px 0; border-bottom: 1px solid var(--border); }
+    .sec-kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .sec-desc {
+      color: var(--ink-muted);
+      max-width: 720px;
+      margin-bottom: 28px;
+      font-size: 15.5px;
+    }
+
+    /* Live API Verifier */
+    .sandbox {
+      background: #141517;
+      color: #EAEAE6;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #2A2C30;
+      box-shadow: 0 12px 32px rgba(20, 20, 19, 0.08);
+    }
+    .sandbox-head {
+      padding: 14px 18px;
+      background: #1C1E22;
+      border-bottom: 1px solid #2A2C30;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sandbox-title {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: #A9A9A2;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(31, 111, 74, 0.25);
+      color: #6EE7B7;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-family: var(--mono);
+    }
+    .sandbox-controls {
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid #25272B;
+      background: #181A1D;
+    }
+    .probe-btn {
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #35383E;
+      background: #22252A;
+      color: #E8E8E3;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .probe-btn:hover { background: #2D3138; border-color: #555A64; }
+    .probe-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .sandbox-body {
+      padding: 18px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      line-height: 1.55;
+    }
+    .req-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: #0E0F11;
+      border: 1px solid #26282D;
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      overflow-x: auto;
+    }
+    .req-url { color: #93C5FD; white-space: nowrap; }
+    .status-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .status-err { background: rgba(200, 62, 43, 0.25); color: #FCA5A5; }
+    .status-ok { background: rgba(31, 111, 74, 0.28); color: #6EE7B7; }
+    .status-wait { background: rgba(156, 90, 18, 0.28); color: #FCD34D; }
+    .probe-summary {
+      background: #1C1F24;
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 14px;
+      font-family: var(--sans);
+      font-size: 13.5px;
+      color: #E5E5E0;
+    }
+    pre.json-out {
+      background: #0E0F11;
+      border: 1px solid #26282D;
+      border-radius: 6px;
+      padding: 14px;
+      max-height: 290px;
+      overflow: auto;
+      color: #D4D4CE;
+      font-size: 12px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    /* Funnel SVG */
+    .funnel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      overflow-x: auto;
+    }
+
+    /* Findings */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      font-family: var(--mono);
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    .finding-list { display: flex; flex-direction: column; gap: 20px; }
+    .finding {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      transition: border-color 0.15s;
+    }
+    .finding:hover { border-color: #C9C0B0; }
+    .finding-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .finding-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 5px;
+      text-transform: uppercase;
+    }
+    .tag-rank { background: var(--ink); color: #fff; }
+    .tag-a { background: var(--accent-soft); color: var(--accent); }
+    .tag-b { background: var(--amber-soft); color: var(--amber); }
+    .tag-drug { background: var(--slate-soft); color: var(--slate); }
+    .tag-pt { background: var(--surface-alt); color: var(--ink-muted); }
+
+    .finding h3 {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      letter-spacing: -0.015em;
+    }
+    .finding-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .m-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .m-k {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      letter-spacing: 0.04em;
+    }
+    .m-v {
+      font-family: var(--mono);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 3px;
+    }
+    .finding-body {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+    }
+    .finding-body strong { color: var(--ink); }
+    .ids-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-soft);
+    }
+    .id-chip {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--slate);
+      padding: 2px 7px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 11px;
+      transition: all 0.15s;
+    }
+    .id-chip:hover { background: var(--slate); color: #fff; border-color: var(--slate); }
+
+    /* Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th {
+      text-align: left;
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-soft);
+      background: var(--surface-alt);
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-muted);
+    }
+    tr:last-child td { border-bottom: none; }
+    td.mono { font-family: var(--mono); font-size: 12px; color: var(--ink); white-space: nowrap; }
+
+    /* Code block */
+    .code-card {
+      background: #141517;
+      color: #EAEAE6;
+      border-radius: 10px;
+      padding: 18px 20px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      overflow-x: auto;
+      line-height: 1.65;
+    }
+    .code-card .c { color: #7F848E; }
+
+    footer {
+      padding: 40px 0 64px;
+      font-size: 13px;
+      color: var(--ink-soft);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    footer a { color: var(--ink-muted); }
+
+    @media (max-width: 780px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { padding: 40px 0 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot"></span>
+        <span>FDA-FAERS-FORENSICS</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#live-proof">Live Proof</a>
+        <a href="#funnel">Swarm</a>
+        <a href="#discoveries">6 Findings</a>
+        <a href="#debunked">Red-Team</a>
+        <a class="nav-cta" href="https://github.com/chiefautism/fda-faers-forensics" target="_blank" rel="noopener">GitHub →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <div class="hero">
+      <div class="eyebrow">Forensic Audit · 21,054,159 Live FDA FAERS Reports</div>
+      <h1>The Biggest Alarms in the FDA Database Aren't Side Effects. <em>The Database Itself Is Broken.</em></h1>
+      <p class="hero-lead">
+        We deployed a 3-phase, 25-agent swarm across the entire live FDA Adverse Event Reporting System (FAERS) to hunt for undiscovered drug side effects. <strong>Zero novel clinical side effects survived forensic verification.</strong> Instead, every extreme statistical alarm collapsed into previously undocumented openFDA API bugs, international E2B cloning loops, or FDA triage coding distortions—including one already contaminating a published 2024 medical paper.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#live-proof">Verify Live Against api.fda.gov ↓</a>
+        <a class="btn btn-secondary" href="https://github.com/chiefautism/fda-faers-forensics/blob/main/REPORT.md" target="_blank" rel="noopener">Read Full REPORT.md</a>
+        <a class="btn btn-secondary" href="https://github.com/chiefautism/fda-faers-forensics" target="_blank" rel="noopener">View Code &amp; JSON Data</a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-val">21,054,159</div>
+          <div class="kpi-label">Live FDA FAERS reports scanned (updated 2026-10-28)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val alert">0 / 256</div>
+          <div class="kpi-label">Novel unlabelled clinical ADRs surviving red-team forensics</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val alert">93,000+</div>
+          <div class="kpi-label">Live openFDA records corrupted by the <code>'</code> → <code>^</code> HTTP 400 bug</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">600+ / yr</div>
+          <div class="kpi-label">Peer-reviewed papers mining FAERS data annually</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIVE API PROOF -->
+    <section id="live-proof">
+      <div class="sec-kicker">Interactive Live Verification</div>
+      <h2>Reproduce the Bugs Live Against <code>api.fda.gov</code></h2>
+      <p class="sec-desc">
+        Don't take our word for it. openFDA supports browser CORS—click any probe below to query the live U.S. government FDA server directly from your browser right now.
+      </p>
+
+      <div class="sandbox">
+        <div class="sandbox-head">
+          <div class="sandbox-title">
+            <span>LIVE OPENFDA FORENSIC PROBE</span>
+            <span class="live-pill">● api.fda.gov</span>
+          </div>
+          <div class="sandbox-title" id="probe-meta">Ready — click a probe to execute</div>
+        </div>
+        <div class="sandbox-controls">
+          <button class="probe-btn active" onclick="runProbe('caret', this)">1. Trigger HTTP 400 Caret Bug (CROHN^S)</button>
+          <button class="probe-btn" onclick="runProbe('zepbound', this)">2. Zepbound Blank FDA-CTU (27012246)</button>
+          <button class="probe-btn" onclick="runProbe('erenumab', this)">3. Pre-Approval 2015 Clone (11519456)</button>
+          <button class="probe-btn" onclick="runProbe('teclistamab', this)">4. UK 861-Dup-Link Record (27184317)</button>
+        </div>
+        <div class="sandbox-body">
+          <div class="req-line">
+            <span class="req-url" id="req-url">GET https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:"CROHN%5ES+DISEASE"&amp;limit=1</span>
+            <span class="status-badge status-wait" id="status-badge">IDLE</span>
+          </div>
+          <div class="probe-summary" id="probe-summary">
+            Click any button above (or any FDA Safety Report ID chip below) to fetch live proof directly from <strong>api.fda.gov</strong>.
+          </div>
+          <pre class="json-out" id="json-out">// Live JSON response from api.fda.gov will appear here...</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWARM FUNNEL -->
+    <section id="funnel">
+      <div class="sec-kicker">Methodology</div>
+      <h2>3-Phase, 25-Agent Forensic Discovery Swarm</h2>
+      <p class="sec-desc">
+        Naive pharmacovigilance scripts stop at disproportionality ratios (ROR / IC025). Our swarm cross-checked every anomaly against official FDA SPL labels, PubMed, Europe PMC, OpenAlex, and 100-case individual ICSR dossiers, then threw an adversarial red-team skeptic at every survivor.
+      </p>
+      <div class="funnel-card">
+        <svg viewBox="0 0 980 180" width="100%" height="auto" role="img" aria-label="Swarm pipeline funnel from 21M reports to 6 verified discoveries">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#9E978B" />
+            </marker>
+          </defs>
+          <!-- Box 1 -->
+          <rect x="8" y="30" width="160" height="115" rx="10" fill="#FAF8F4" stroke="#D8D0C2" stroke-width="1.5"/>
+          <text x="88" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#75726B">CORPUS</text>
+          <text x="88" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" font-weight="600" fill="#161615">21.05M</text>
+          <text x="88" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#52504B">Live FDA FAERS</text>
+          <text x="88" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#52504B">12 modern drugs</text>
+          <line x1="168" y1="88" x2="196" y2="88" stroke="#9E978B" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 2 -->
+          <rect x="200" y="30" width="160" height="115" rx="10" fill="#FAF8F4" stroke="#D8D0C2" stroke-width="1.5"/>
+          <text x="280" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#75726B">STAGE 1 TRIAGE</text>
+          <text x="280" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" font-weight="600" fill="#161615">256</text>
+          <text x="280" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#52504B">Extreme signals</text>
+          <text x="280" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#52504B">ROR025≥2.5, IC025≥1.2</text>
+          <line x1="360" y1="88" x2="388" y2="88" stroke="#9E978B" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 3 -->
+          <rect x="392" y="30" width="170" height="115" rx="10" fill="#E9F1F8" stroke="#B6CFE4" stroke-width="1.5"/>
+          <text x="477" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#264F73">PHASE 1 · 10 AGENTS</text>
+          <text x="477" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" font-weight="600" fill="#264F73">14</text>
+          <text x="477" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#264F73">FDA Label + PubMed</text>
+          <text x="477" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#264F73">Europe PMC + OpenAlex</text>
+          <line x1="562" y1="88" x2="590" y2="88" stroke="#9E978B" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 4 -->
+          <rect x="594" y="30" width="170" height="115" rx="10" fill="#FDF3E3" stroke="#E8CCA0" stroke-width="1.5"/>
+          <text x="679" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#9C5A12">PHASE 2 · 14 AGENTS</text>
+          <text x="679" y="88" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" font-weight="600" fill="#9C5A12">13</text>
+          <text x="679" y="110" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#9C5A12">100-case ICSR forensics</text>
+          <text x="679" y="126" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#9C5A12">Confounding &amp; dedup</text>
+          <line x1="764" y1="88" x2="792" y2="88" stroke="#9E978B" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 5 -->
+          <rect x="796" y="22" width="176" height="131" rx="10" fill="#FCECE9" stroke="#E5A99F" stroke-width="2"/>
+          <text x="884" y="50" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#C83E2B">PHASE 3 RED-TEAM</text>
+          <text x="884" y="82" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="20" font-weight="700" fill="#C83E2B">6 Verified</text>
+          <text x="884" y="104" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#9B2C1D">3 Grade A · 3 Grade B</text>
+          <text x="884" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#75726B">0 novel clinical ADRs</text>
+          <text x="884" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#75726B">7 debunked / collapsed</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 6 VERIFIED DISCOVERIES -->
+    <section id="discoveries">
+      <div class="sec-kicker">Red-Team Verified Findings</div>
+      <h2>The 6 Undocumented Systemic Failures</h2>
+      <p class="sec-desc">
+        Every finding below survived adversarial red-teaming against live FDA labels, PubMed, Europe PMC, OpenAlex, and raw FAERS ICSRs. Click any blue FDA Safety Report ID chip to inspect that live record from <code>api.fda.gov</code>.
+      </p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterFindings('all', this)">All Verified (6)</button>
+        <button class="filter-btn" onclick="filterFindings('A', this)">Grade A — Critical (3)</button>
+        <button class="filter-btn" onclick="filterFindings('B', this)">Grade B — High (3)</button>
+      </div>
+
+      <div class="finding-list" id="finding-list">
+
+        <!-- #1 -->
+        <article class="finding" data-grade="A">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#1</span>
+              <span class="tag tag-a">Grade A</span>
+              <span class="tag tag-drug">Platform-Wide (Upadacitinib)</span>
+              <span class="tag tag-pt">CROHN^S DISEASE</span>
+            </div>
+          </div>
+          <h3>Systemic Live OpenFDA Apostrophe-to-Caret (<code>^</code>) Corruption &amp; HTTP 400 Query-Parser Failure Across &gt;93,000 Records</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">Affected Records</div><div class="m-v">&gt;93,000 live</div></div>
+            <div class="m-box"><div class="m-k">CROHN^S Share</div><div class="m-v">59,092 (89.6%)</div></div>
+            <div class="m-box"><div class="m-k">API Response</div><div class="m-v">HTTP 400</div></div>
+            <div class="m-box"><div class="m-k">Score Inflation</div><div class="m-v">58,117×</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> OpenFDA's ETL replaces possessive apostrophes (<code>'</code>) with carets (<code>^</code>) across every eponymous MedDRA term—<code>CROHN^S DISEASE</code> (59,092), <code>PARKINSON^S DISEASE</code> (16,798), <code>DEMENTIA ALZHEIMER^S TYPE</code> (7,924), <code>SJOGREN^S SYNDROME</code> (4,514), <code>NON-HODGKIN^S LYMPHOMA</code> (4,458), <code>RAYNAUD^S PHENOMENON</code> (4,148), <code>HODGKIN^S DISEASE</code> (3,042), and <code>FOURNIER^S GANGRENE</code> (2,491). Because <code>^</code> is Elasticsearch's Lucene boost operator, querying those exact server-returned strings back via openFDA's documented <code>.exact:"TERM"</code> syntax fails with <strong>HTTP 400 BAD_REQUEST</strong>, silently destroying background denominators in automated pharmacovigilance pipelines.
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('27327203')">27327203</button>
+            <button class="id-chip" onclick="inspectId('27328370')">27328370</button>
+            <button class="id-chip" onclick="inspectId('27322164')">27322164</button>
+            <button class="id-chip" onclick="inspectId('27325060')">27325060</button>
+          </div>
+        </article>
+
+        <!-- #2 -->
+        <article class="finding" data-grade="A">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#2</span>
+              <span class="tag tag-a">Grade A</span>
+              <span class="tag tag-drug">TIRZEPATIDE (Zepbound)</span>
+              <span class="tag tag-pt">THERAPEUTIC RESPONSE CHANGED</span>
+            </div>
+          </div>
+          <h3>Internal FDA-CTU MedWatch Coding Anomaly Locked to the July 1, 2025 CVS Caremark Formulary Exclusion</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">FDA-CTU Sender</div><div class="m-v">2,262 / 2,265 (99.87%)</div></div>
+            <div class="m-box"><div class="m-k">Eli Lilly Reports</div><div class="m-v">0 (0.0%)</div></div>
+            <div class="m-box"><div class="m-k">Blank Metadata</div><div class="m-v">99–100%</div></div>
+            <div class="m-box"><div class="m-k">Global Rank / ROR</div><div class="m-v">#1 · ROR 64.84</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> On July 1, 2025, CVS Caremark excluded Zepbound from its commercial formulary in favor of Wegovy. Starting that exact month, <strong>2,262</strong> direct consumer complaints specifically naming <strong>Zepbound</strong> (vs 0 primary-suspect Mounjaro—the exact same molecule) were ingested by FDA's internal Central Triage Unit (<code>FDA-CTU</code>) with 99–100% stripped demographics/outcomes and coded solely to <code>THERAPEUTIC RESPONSE CHANGED</code>. Volume tapered right after CVS announced its May 2026 reversal, yet tirzepatide remains artificially #1 worldwide for this PT (2,265 vs #2 lisdexamfetamine at 152).
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('27012246')">27012246</button>
+            <button class="id-chip" onclick="inspectId('27003437')">27003437</button>
+            <button class="id-chip" onclick="inspectId('27003438')">27003438</button>
+            <button class="id-chip" onclick="inspectId('27003439')">27003439</button>
+          </div>
+        </article>
+
+        <!-- #3 -->
+        <article class="finding" data-grade="A">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#3</span>
+              <span class="tag tag-a">Grade A</span>
+              <span class="tag tag-drug">ERENUMAB (Aimovig)</span>
+              <span class="tag tag-pt">BLEPHAROSPASM + FACET JOINT SYNDROME</span>
+            </div>
+          </div>
+          <h3>Health Canada Multi-MAH Cloning Catastrophe Contaminating Peer-Reviewed Medical Literature (PMID 38264523)</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">ERENUMAB-AOOE Clones</div><div class="m-v">1,086 (95.6% CA)</div></div>
+            <div class="m-box"><div class="m-k">Max Drugs / Record</div><div class="m-v">1,343 drugs</div></div>
+            <div class="m-box"><div class="m-k">Max Dup Links</div><div class="m-v">1,201 links</div></div>
+            <div class="m-box"><div class="m-k">Pre-Approval Dates</div><div class="m-v">2015-09-18</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> Longitudinal polypharmacy dossier(s) of Canadian female patient(s) aged 40/43—carrying up to 1,343 drugs, 236 reactions, 1,201 <code>reportduplicate</code> cross-links, 75.1% "fatal" coding over an 11-year span, and impossible <strong>2015-09-18 / 2018-03-14 timestamps</strong> before erenumab's May 2018 FDA approval—cloned across MAHs into <strong>1,086</strong> blepharospasm reports (68.6% of all Canadian blepharospasm in FAERS) and <strong>924</strong> facet joint syndrome reports (75.8% of all FAERS facet joint syndrome worldwide; 671 co-report both). Crucially, early duplicates from this exact cluster <strong>already contaminated a 2024 peer-reviewed study</strong> (<em>Frontiers in Pharmacology</em>, PMID <code>38264523</code>).
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('11519456')">11519456</button>
+            <button class="id-chip" onclick="inspectId('14638057')">14638057</button>
+            <button class="id-chip" onclick="inspectId('24802681')">24802681</button>
+            <button class="id-chip" onclick="inspectId('24806501')">24806501</button>
+          </div>
+        </article>
+
+        <!-- #4 -->
+        <article class="finding" data-grade="B">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#4</span>
+              <span class="tag tag-b">Grade B</span>
+              <span class="tag tag-drug">DUPILUMAB (Dupixent)</span>
+              <span class="tag tag-pt">EXPOSURE VIA SKIN CONTACT</span>
+            </div>
+          </div>
+          <h3>16,495-Case Sanofi Patient-Support-Program Dual-Coding Distortion (&gt;10× Any Other Drug Globally)</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">Total Cases</div><div class="m-v">16,495 (ROR 71.4)</div></div>
+            <div class="m-box"><div class="m-k">Dual-Coded Rate</div><div class="m-v">99.77%</div></div>
+            <div class="m-box"><div class="m-k">2022 → 2026 Surge</div><div class="m-v">150 → 5,875</div></div>
+            <div class="m-box"><div class="m-k">Non-Serious</div><div class="m-v">96.7%</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> 91.2% occurred in 2024–2026 (after the latest published Dupilumab FAERS paper PMID <code>40074775</code>). Sanofi Aventis transmits 87.0% overall (99.8% in 2025–2026) of US consumer support-line calls about autoinjector/syringe dripping onto skin, systematically dual-coding 99.77% with <code>Accidental exposure to product</code> + <code>Exposure via skin contact</code> despite 96.7% non-seriousness and zero biological plausibility for transdermal IgG4 (~147 kDa) toxicity.
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('27325611')">27325611</button>
+            <button class="id-chip" onclick="inspectId('27325616')">27325616</button>
+            <button class="id-chip" onclick="inspectId('27325632')">27325632</button>
+          </div>
+        </article>
+
+        <!-- #5 -->
+        <article class="finding" data-grade="B">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#5</span>
+              <span class="tag tag-b">Grade B</span>
+              <span class="tag tag-drug">TECLISTAMAB (Tecvayli)</span>
+              <span class="tag tag-pt">IGA NEPHROPATHY + IVTH NERVE PARALYSIS</span>
+            </div>
+          </div>
+          <h3>Extreme EMA <code>AUTODUP</code> Loop: 1 UK Patient Amplified to 35 Records, 861 Duplicate Links &amp; 704 Drug Rows</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">Unique Patients</div><div class="m-v">1 (UK Male, 79)</div></div>
+            <div class="m-box"><div class="m-k">Fake ROR Spike</div><div class="m-v">1,892.7× / 282.3×</div></div>
+            <div class="m-box"><div class="m-k">Max Dup Links</div><div class="m-v">861 (27184317)</div></div>
+            <div class="m-box"><div class="m-k">Drug Array Bloat</div><div class="m-v">704 (44× teclist.)</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> Both jaw-dropping raw signals—<code>IVTH NERVE PARALYSIS</code> (n=30, ROR=1,892.7) and <code>IGA NEPHROPATHY</code> (n=35, ROR=282.3; 30/30 strict subset)—originate from <strong>one single 79-year-old UK male multiple myeloma patient</strong> looped across 15 pharmaceutical senders over 16 months via EMA <code>AUTODUP</code> E2B routing (reaching version 27, 861 <code>reportduplicate</code> links in <code>27184317</code>, and 704 drug rows with 44 duplicate teclistamab entries inside single record <code>26305843</code>).
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('27184317')">27184317</button>
+            <button class="id-chip" onclick="inspectId('26305843')">26305843</button>
+            <button class="id-chip" onclick="inspectId('27173085')">27173085</button>
+          </div>
+        </article>
+
+        <!-- #6 -->
+        <article class="finding" data-grade="B">
+          <div class="finding-top">
+            <div class="finding-tags">
+              <span class="tag tag-rank">#6</span>
+              <span class="tag tag-b">Grade B</span>
+              <span class="tag tag-drug">SEMAGLUTIDE (Ozempic)</span>
+              <span class="tag tag-pt">SLEEP DISORDER DUE TO A GENERAL MEDICAL CONDITION</span>
+            </div>
+          </div>
+          <h3>Health Canada Multi-MAH Duplication Cascade of 3–4 Severe-Asthma Females Fabricating Ozempic Sleep &amp; Cough Signals</h3>
+          <div class="finding-metrics">
+            <div class="m-box"><div class="m-k">Canadian Share</div><div class="m-v">90.8% (99/109)</div></div>
+            <div class="m-box"><div class="m-k">Exact 3 Ages</div><div class="m-v">83.5% (51, 61, 32)</div></div>
+            <div class="m-box"><div class="m-k">Sole Suspect</div><div class="m-v">0.0%</div></div>
+            <div class="m-box"><div class="m-k">Co-Asthma</div><div class="m-v">92–94%</div></div>
+          </div>
+          <p class="finding-body">
+            <strong>Root cause:</strong> Cross-MAH spontaneous reporting of just ~3–4 Canadian severe-asthma females (ages 51, 61, 32) on prednisone, mepolizumab, and omalizumab replicated across ~20 non-Novo-Nordisk MAHs into ~105 FAERS records (ROR=16.65 for sleep disorder and 143 records for productive cough), fabricating spurious sleep and respiratory safety signals for Ozempic despite 0% sole primary suspect.
+          </p>
+          <div class="ids-row">
+            <span>Sample FDA IDs (click to inspect live):</span>
+            <button class="id-chip" onclick="inspectId('27168185')">27168185</button>
+            <button class="id-chip" onclick="inspectId('27009293')">27009293</button>
+            <button class="id-chip" onclick="inspectId('26973331')">26973331</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DEBUNKED TABLE -->
+    <section id="debunked">
+      <div class="sec-kicker">Adversarial Red-Team Rigor</div>
+      <h2>7 Candidates Debunked or Collapsed in Phase 3</h2>
+      <p class="sec-desc">
+        To prevent false discoveries, our Phase 3 Red-Team Skeptic independently attacked every Phase 2 survivor—eliminating redundant twins, indication bias, and hidden co-medication confounding.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Drug</th>
+              <th>MedDRA Term</th>
+              <th>Why Debunked / Collapsed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">RISANKIZUMAB</td>
+              <td class="mono">CROHN^S DISEASE</td>
+              <td>Redundant twin of #1 (<code>^</code> HTTP 400 bug) + FDA-approved indication bias (Skyrizi Section 1.3) + INN suffix mismatch (<code>RISANKIZUMAB-RZAA</code>).</td>
+            </tr>
+            <tr>
+              <td class="mono">ERENUMAB</td>
+              <td class="mono">FACET JOINT SYNDROME</td>
+              <td>Redundant co-clustered twin of #3 (671 reports co-report both blepharospasm and facet joint syndrome).</td>
+            </tr>
+            <tr>
+              <td class="mono">TECLISTAMAB</td>
+              <td class="mono">IVTH NERVE PARALYSIS</td>
+              <td>100% strict subset (30/30) of #5 + cranial nerve palsy already labelled on TECVAYLI (Sections 5.2 &amp; 6.1) + bortezomib/thalidomide confounding.</td>
+            </tr>
+            <tr>
+              <td class="mono">SEMAGLUTIDE</td>
+              <td class="mono">PRODUCTIVE COUGH</td>
+              <td>Redundant co-clustered twin of #6 (11/15 identical sample IDs) + severe asthma confounding + labelled pulmonary aspiration warning.</td>
+            </tr>
+            <tr>
+              <td class="mono">ESKETAMINE</td>
+              <td class="mono">ANAPHYLACTIC SHOCK</td>
+              <td>0/48 US Spravato cases—all 48 are EU/CN IV surgical anesthesia polypharmacy cases confounded by rocuronium (42/48), propofol (39/48), cefazolin (16/48); parent ketamine lists anaphylaxis.</td>
+            </tr>
+            <tr>
+              <td class="mono">RISANKIZUMAB</td>
+              <td class="mono">INFLAMMATORY BOWEL DISEASE</td>
+              <td>Approved indication bias + secukinumab co-suspect confounding (27/27 cluster cases) + modest 27-record single-patient EMA cluster.</td>
+            </tr>
+            <tr>
+              <td class="mono">TECLISTAMAB</td>
+              <td class="mono">MULTIPLE ORGAN DYSFUNCTION</td>
+              <td>Terminal manifestation of already-labelled Boxed Warning CRS/sepsis + modest 21-record EMA duplicate cluster superseded by #5.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REPRODUCE -->
+    <section id="reproduce">
+      <div class="sec-kicker">Zero External Dependencies</div>
+      <h2>Reproduce Everything Locally</h2>
+      <p class="sec-desc">
+        All Python scripts use only the Python 3 standard library. Clone the repository to inspect cached JSON dossiers or re-run live queries.
+      </p>
+      <div class="code-card">
+<span class="c"># Clone the repository</span>
+git clone https://github.com/chiefautism/fda-faers-forensics.git &amp;&amp; cd fda-faers-forensics
+
+<span class="c"># 1. Trigger the live openFDA apostrophe-to-caret HTTP 400 bug</span>
+curl -s 'https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:"CROHN%5ES+DISEASE"&amp;limit=1'
+
+<span class="c"># 2. Run 100-case forensic audit on any drug + reaction</span>
+python3 lit_and_case_tools.py case-forensics --drug TIRZEPATIDE --term "THERAPEUTIC RESPONSE CHANGED" --limit 100
+
+<span class="c"># 3. Verify FDA label &amp; PubMed / Europe PMC / OpenAlex novelty</span>
+python3 lit_and_case_tools.py lit-check --drug TIRZEPATIDE --term "therapeutic response changed"
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        Data retrieved from public <a href="https://open.fda.gov/apis/" target="_blank" rel="noopener">openFDA API</a> (<a href="https://open.fda.gov/license" target="_blank" rel="noopener">license</a>), NCBI PubMed E-utilities, Europe PMC, and OpenAlex. MIT Licensed.
+      </div>
+      <div>
+        <a href="https://github.com/chiefautism/fda-faers-forensics" target="_blank" rel="noopener">github.com/chiefautism/fda-faers-forensics</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const PROBES = {
+      caret: {
+        url: 'https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:"CROHN%5ES+DISEASE"&limit=1',
+        summarize: (status, data) => {
+          if (status === 400) {
+            return `<strong>CONFIRMED LIVE (${status} BAD_REQUEST):</strong> openFDA indexes 59,092 Crohn's records as <code>CROHN^S DISEASE</code>, yet rejects its own documented <code>.exact</code> query syntax with HTTP 400 because <code>^</code> is an unescaped Lucene boost operator.`;
+          }
+          return `Live response HTTP ${status}.`;
+        }
+      },
+      zepbound: {
+        url: 'https://api.fda.gov/drug/event.json?search=safetyreportid:"27012246"&limit=1',
+        summarize: (status, data) => {
+          const r = data?.results?.[0];
+          if (!r) return `HTTP ${status}`;
+          const sender = r.sender?.senderorganization || 'Unknown';
+          const rx = (r.patient?.reaction || []).map(x => x.reactionmeddrapt).join(', ');
+          const drug = r.patient?.drug?.[0]?.medicinalproduct || 'Unknown';
+          const sex = r.patient?.patientsex || 'MISSING';
+          const age = r.patient?.patientonsetage || 'MISSING';
+          return `<strong>CONFIRMED LIVE (ID 27012246):</strong> Sender = <code>${sender}</code> · Drug = <code>${drug}</code> · Reaction = <code>${rx}</code> · Received = <code>${r.receivedate}</code> · Sex = <code>${sex}</code> · Age = <code>${age}</code>.`;
+        }
+      },
+      erenumab: {
+        url: 'https://api.fda.gov/drug/event.json?search=safetyreportid:"11519456"&limit=1',
+        summarize: (status, data) => {
+          const r = data?.results?.[0];
+          if (!r) return `HTTP ${status}`;
+          const nDrugs = (r.patient?.drug || []).length;
+          const nRx = (r.patient?.reaction || []).length;
+          const nDup = (r.reportduplicate ? (Array.isArray(r.reportduplicate) ? r.reportduplicate.length : 1) : 0);
+          return `<strong>CONFIRMED LIVE (ID 11519456):</strong> Received = <code>${r.receivedate}</code> (years before erenumab's May 2018 FDA approval!) · Country = <code>${r.occurcountry || 'N/A'}</code> · Drugs in single record = <code>${nDrugs}</code> · Reactions = <code>${nRx}</code> · Duplicate links = <code>${nDup}</code>.`;
+        }
+      },
+      teclistamab: {
+        url: 'https://api.fda.gov/drug/event.json?search=safetyreportid:"27184317"&limit=1',
+        summarize: (status, data) => {
+          const r = data?.results?.[0];
+          if (!r) return `HTTP ${status}`;
+          const nDrugs = (r.patient?.drug || []).length;
+          const nRx = (r.patient?.reaction || []).length;
+          const nDup = Array.isArray(r.reportduplicate) ? r.reportduplicate.length : (r.reportduplicate ? 1 : 0);
+          return `<strong>CONFIRMED LIVE (ID 27184317):</strong> Country = <code>${r.occurcountry || 'N/A'}</code> · Age = <code>${r.patient?.patientonsetage || '?'}</code> · Duplicate cross-links = <code>${nDup}</code> · Drug entries in record = <code>${nDrugs}</code> · Reactions = <code>${nRx}</code> · Version = <code>${r.safetyreportversion || '?'}</code>.`;
+        }
+      }
+    };
+
+    async function executeUrl(url, summarizer) {
+      const reqUrlEl = document.getElementById('req-url');
+      const badgeEl = document.getElementById('status-badge');
+      const sumEl = document.getElementById('probe-summary');
+      const outEl = document.getElementById('json-out');
+      const metaEl = document.getElementById('probe-meta');
+
+      reqUrlEl.textContent = 'GET ' + url;
+      badgeEl.className = 'status-badge status-wait';
+      badgeEl.textContent = 'FETCHING...';
+      outEl.textContent = '// Querying live api.fda.gov...';
+      const t0 = performance.now();
+
+      try {
+        const resp = await fetch(url);
+        const dt = Math.round(performance.now() - t0);
+        const data = await resp.json();
+        metaEl.textContent = `Live response in ${dt} ms`;
+        badgeEl.className = 'status-badge ' + (resp.ok ? 'status-ok' : 'status-err');
+        badgeEl.textContent = `HTTP ${resp.status}`;
+        sumEl.innerHTML = summarizer(resp.status, data);
+
+        // Trim huge arrays for readable display
+        let display = data;
+        if (data?.results?.[0]) {
+          const r = data.results[0];
+          display = {
+            safetyreportid: r.safetyreportid,
+            safetyreportversion: r.safetyreportversion,
+            receivedate: r.receivedate,
+            occurcountry: r.occurcountry,
+            serious: r.serious,
+            seriousnessdeath: r.seriousnessdeath,
+            duplicate: r.duplicate,
+            sender: r.sender,
+            reportduplicate_count: Array.isArray(r.reportduplicate) ? r.reportduplicate.length : (r.reportduplicate ? 1 : 0),
+            patient_sex: r.patient?.patientsex,
+            patient_age: r.patient?.patientonsetage,
+            drug_entries_count: (r.patient?.drug || []).length,
+            reactions_count: (r.patient?.reaction || []).length,
+            reactions_sample: (r.patient?.reaction || []).slice(0, 10).map(x => x.reactionmeddrapt),
+            drugs_sample: (r.patient?.drug || []).slice(0, 8).map(x => x.medicinalproduct)
+          };
+        }
+        outEl.textContent = JSON.stringify(display, null, 2);
+      } catch (err) {
+        badgeEl.className = 'status-badge status-err';
+        badgeEl.textContent = 'NETWORK ERR';
+        sumEl.textContent = 'Could not reach api.fda.gov from this browser.';
+        outEl.textContent = String(err);
+      }
+    }
+
+    function runProbe(key, btn) {
+      document.querySelectorAll('.probe-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const p = PROBES[key];
+      executeUrl(p.url, p.summarize);
+    }
+
+    function inspectId(id) {
+      document.querySelectorAll('.probe-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('live-proof').scrollIntoView({ behavior: 'smooth' });
+      const url = `https://api.fda.gov/drug/event.json?search=safetyreportid:"${id}"&limit=1`;
+      executeUrl(url, (status, data) => {
+        const r = data?.results?.[0];
+        if (!r) return `HTTP ${status} for safetyreportid ${id}`;
+        const nDrugs = (r.patient?.drug || []).length;
+        const nRx = (r.patient?.reaction || []).length;
+        const nDup = Array.isArray(r.reportduplicate) ? r.reportduplicate.length : (r.reportduplicate ? 1 : 0);
+        return `<strong>LIVE FDA RECORD ${id}:</strong> Sender = <code>${r.sender?.senderorganization || 'N/A'}</code> · Received = <code>${r.receivedate}</code> · Country = <code>${r.occurcountry || 'N/A'}</code> · Drugs = <code>${nDrugs}</code> · Reactions = <code>${nRx}</code> · Duplicate links = <code>${nDup}</code>.`;
+      });
+    }
+
+    function filterFindings(grade, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.finding').forEach(card => {
+        card.style.display = (grade === 'all' || card.dataset.grade === grade) ? '' : 'none';
+      });
+    }
+
+    // Auto-run the headline HTTP 400 caret bug probe on load
+    window.addEventListener('DOMContentLoaded', () => {
+      runProbe('caret', document.querySelector('.probe-btn'));
+    });
+  </script>
+</body>
+</html>

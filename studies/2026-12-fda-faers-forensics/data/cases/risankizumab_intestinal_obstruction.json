@@ -1,0 +1,114 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "INTESTINAL OBSTRUCTION",
+  "total_faers_cases": 36,
+  "sampled_cases": 36,
+  "yearly_trend": {
+    "2023": 2,
+    "2024": 8,
+    "2025": 19,
+    "2026": 7
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 61,
+    "Concomitant": 5
+  },
+  "sole_primary_suspect_cases": 30,
+  "sole_primary_suspect_pct": 83.3,
+  "seriousness": {
+    "serious_total": 36,
+    "seriousnesshospitalization": 20,
+    "seriousnessother": 21
+  },
+  "reporter_qualification": {
+    "Consumer": 10,
+    "Physician": 23,
+    "Other_HCP": 3
+  },
+  "countries_top5": {
+    "CA": 14,
+    "EU": 10,
+    "JP": 4,
+    "US": 4,
+    "CN": 1
+  },
+  "sex_distribution": {
+    "Female": 18,
+    "Male": 14,
+    "Unknown": 4
+  },
+  "age_years": {
+    "n_with_age": 28,
+    "median": 55.5,
+    "min": 16.0,
+    "max": 89.0
+  },
+  "action_taken_with_drug": {
+    "Drug_withdrawn": 13,
+    "Dose_not_changed": 18,
+    "Not_applicable": 19,
+    "Unknown": 7,
+    "Dose_increased": 3
+  },
+  "reaction_outcome": {
+    "Unknown": 12,
+    "Recovered": 17,
+    "Not_recovered": 7
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 52,
+    "COLITIS ULCERATIVE": 4,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 2,
+    "PSORIASIS": 1
+  },
+  "top_co_suspect_drugs": {
+    "ADALIMUMAB": 5,
+    "RISANKIZUMAB-RZAA": 3,
+    "VEDOLIZUMAB": 1,
+    "ENOXAPARIN": 1,
+    "APREMILAST": 1
+  },
+  "top_concomitant_drugs": {
+    "PREDNISONE": 11,
+    "ERGOCALCIFEROL": 6,
+    "PANTOPRAZOLE": 5,
+    "ENTOCORT": 5,
+    "VITAMIN B12": 4,
+    "BUDESONIDE": 4,
+    "UPADACITINIB": 4,
+    "ACETAMINOPHEN": 3,
+    "CALCIUM": 3,
+    "BUDESONIDE AND FORMOTEROL FUMARATE DIHYDRATE": 3
+  },
+  "top_co_reported_reactions": {
+    "Crohn^s disease": 3,
+    "Therapeutic product effect incomplete": 2,
+    "Drug ineffective": 2,
+    "Inflammation": 2,
+    "Constipation": 2,
+    "Knee arthroplasty": 2,
+    "Abdominal pain": 2,
+    "Faecal calprotectin increased": 2,
+    "Fatigue": 2,
+    "Expired product administered": 2,
+    "Atrial fibrillation": 2,
+    "Yersinia test positive": 1
+  },
+  "sample_safetyreportids": [
+    "27316215",
+    "27108752",
+    "26798332",
+    "26693337",
+    "26509257",
+    "26441168",
+    "26382284",
+    "26185962",
+    "26111646",
+    "26095091",
+    "26086861",
+    "26089664",
+    "26089665",
+    "25866309",
+    "25837211"
+  ]
+}

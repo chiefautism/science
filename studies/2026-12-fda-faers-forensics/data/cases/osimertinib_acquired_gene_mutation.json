@@ -1,0 +1,132 @@
+{
+  "drug": "OSIMERTINIB",
+  "term": "ACQUIRED GENE MUTATION",
+  "total_faers_cases": 474,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2017": 2,
+    "2018": 19,
+    "2019": 94,
+    "2020": 47,
+    "2021": 87,
+    "2022": 43,
+    "2023": 53,
+    "2024": 64,
+    "2025": 64,
+    "2026": 1
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 120,
+    "Interacting": 1,
+    "Concomitant": 2
+  },
+  "sole_primary_suspect_cases": 72,
+  "sole_primary_suspect_pct": 72.0,
+  "seriousness": {
+    "serious_total": 100,
+    "seriousnessother": 100,
+    "seriousnessdeath": 15,
+    "seriousnesshospitalization": 3
+  },
+  "reporter_qualification": {
+    "Other_HCP": 61,
+    "Physician": 35,
+    "Consumer": 4
+  },
+  "countries_top5": {
+    "EU": 24,
+    "JP": 24,
+    "CN": 20,
+    "Unknown": 9,
+    "US": 8
+  },
+  "sex_distribution": {
+    "Female": 39,
+    "Male": 25,
+    "Unknown": 36
+  },
+  "age_years": {
+    "n_with_age": 60,
+    "median": 62.0,
+    "min": 36.0,
+    "max": 84.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 59,
+    "Drug_withdrawn": 44,
+    "Dose_not_changed": 4,
+    "Dose_reduced": 6,
+    "Not_applicable": 4,
+    "Dose_increased": 2
+  },
+  "reaction_outcome": {
+    "Unknown": 89,
+    "Not_recovered": 1,
+    "Fatal": 10
+  },
+  "top_indications": {
+    "NON-SMALL CELL LUNG CANCER": 39,
+    "LUNG ADENOCARCINOMA": 29,
+    "LUNG NEOPLASM MALIGNANT": 12,
+    "LUNG ADENOCARCINOMA STAGE IV": 10,
+    "EGFR GENE MUTATION": 4,
+    "LUNG ADENOCARCINOMA STAGE III": 2,
+    "NON-SMALL CELL LUNG CANCER STAGE IV": 2,
+    "NON-SMALL CELL LUNG CANCER STAGE III": 2
+  },
+  "top_co_suspect_drugs": {
+    "GEFITINIB": 21,
+    "DABRAFENIB": 7,
+    "TRAMETINIB": 4,
+    "BEVACIZUMAB": 3,
+    "TEPOTINIB": 1,
+    "DURVALUMAB": 1,
+    "TREMELIMUMAB": 1,
+    "SELPERCATINIB": 1,
+    "BRIGATINIB": 1,
+    "AFATINIB": 1
+  },
+  "top_concomitant_drugs": {
+    "PEMETREXED": 7,
+    "BEVACIZUMAB": 5,
+    "CISPLATIN": 4,
+    "AFATINIB": 4,
+    "PREDNISOLONE": 4,
+    "CARBOPLATIN": 3,
+    "DABRAFENIB": 3,
+    "TRAMETINIB": 3,
+    "SELPERCATINIB": 3,
+    "ENCORAFENIB": 3
+  },
+  "top_co_reported_reactions": {
+    "Malignant neoplasm progression": 79,
+    "Drug resistance": 73,
+    "Metastases to meninges": 18,
+    "Metastases to central nervous system": 12,
+    "Metastases to lung": 9,
+    "Malignant transformation": 9,
+    "Metastases to liver": 6,
+    "Metastases to bone": 6,
+    "Rash": 5,
+    "Diarrhoea": 5,
+    "BRAF V600E mutation positive": 5,
+    "Fatigue": 4
+  },
+  "sample_safetyreportids": [
+    "27153493",
+    "26059003",
+    "26044059",
+    "26042750",
+    "26032678",
+    "25999921",
+    "25999926",
+    "25930888",
+    "25910136",
+    "25866102",
+    "25848797",
+    "25817451",
+    "25753382",
+    "25743529",
+    "25736963"
+  ]
+}

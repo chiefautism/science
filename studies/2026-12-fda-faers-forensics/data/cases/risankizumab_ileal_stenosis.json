@@ -1,0 +1,114 @@
+{
+  "drug": "RISANKIZUMAB",
+  "term": "ILEAL STENOSIS",
+  "total_faers_cases": 27,
+  "sampled_cases": 27,
+  "yearly_trend": {
+    "2023": 5,
+    "2024": 17,
+    "2025": 2,
+    "2026": 3
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 23,
+    "Concomitant": 7
+  },
+  "sole_primary_suspect_cases": 2,
+  "sole_primary_suspect_pct": 7.4,
+  "seriousness": {
+    "serious_total": 27,
+    "seriousnesshospitalization": 22,
+    "seriousnessother": 23
+  },
+  "reporter_qualification": {
+    "Other_HCP": 18,
+    "Physician": 9
+  },
+  "countries_top5": {
+    "NL": 16,
+    "DE": 5,
+    "EU": 4,
+    "CA": 1,
+    "JP": 1
+  },
+  "sex_distribution": {
+    "Male": 20,
+    "Female": 4,
+    "Unknown": 3
+  },
+  "age_years": {
+    "n_with_age": 19,
+    "median": 27.0,
+    "min": 21.0,
+    "max": 80.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 17,
+    "Not_applicable": 6,
+    "Dose_not_changed": 1
+  },
+  "reaction_outcome": {
+    "Unknown": 33,
+    "Not_recovered": 1,
+    "Recovered": 1
+  },
+  "top_indications": {
+    "CROHN^S DISEASE": 24,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 6
+  },
+  "top_co_suspect_drugs": {
+    "INFLIXIMAB": 35,
+    "ADALIMUMAB": 26,
+    "USTEKINUMAB": 19,
+    "THIOGUANINE ANHYDROUS": 15,
+    "PREDNISOLONE": 15,
+    "INFLIXIMAB-DYYB": 12,
+    "GOLIMUMAB": 9,
+    "VEDOLIZUMAB": 9,
+    "METHOTREXATE": 9,
+    "PREDNISONE": 8
+  },
+  "top_concomitant_drugs": {
+    "VEDOLIZUMAB": 6,
+    "USTEKINUMAB": 6,
+    "AZATHIOPRINE": 5,
+    "BUDESONIDE": 5,
+    "POLYETHYLENE GLYCOL 3350": 1,
+    "BISOPROLOL FUMARATE": 1,
+    "DIAZEPAM": 1,
+    "PANTOPRAZOLE": 1,
+    "PAROXETINE": 1,
+    "BILASTINE": 1
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 34,
+    "Ileostomy": 16,
+    "Abdominal pain": 15,
+    "Drug specific antibody present": 14,
+    "Decreased appetite": 13,
+    "Weight decreased": 13,
+    "Diarrhoea": 13,
+    "Ileocaecal resection": 12,
+    "Abdominal abscess": 11,
+    "Therapeutic product effect decreased": 10,
+    "Colectomy": 10,
+    "Ileectomy": 10
+  },
+  "sample_safetyreportids": [
+    "27302676",
+    "26582135",
+    "26510880",
+    "25619841",
+    "24991585",
+    "24590529",
+    "24547706",
+    "24045299",
+    "23936248",
+    "23927074",
+    "23911086",
+    "23872665",
+    "23863727",
+    "23852019",
+    "23852355"
+  ]
+}

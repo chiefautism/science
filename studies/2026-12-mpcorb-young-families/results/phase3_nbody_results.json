@@ -1,0 +1,837 @@
+{
+  "integration_config": {
+    "integrator": "REBOUND 4.6.0 WHFast (safe_mode=0, corrector=5)",
+    "epoch": "K2669 (JD 2461200.5 = 2026-06-09 00:00:00 TDB)",
+    "active_bodies": "Sun (+Mercury at Sun-Merc barycenter), Venus, EMB, Mars, Jupiter, Saturn, Uranus, Neptune",
+    "dt_yr": -0.015,
+    "dt_days": -5.479,
+    "t_span_kyr": [
+      -1000,
+      0
+    ],
+    "sampling_kyr": 1,
+    "max_energy_error_rel": 3.31e-12
+  },
+  "families": [
+    {
+      "key": "datura_benchmark",
+      "name": "(1270) Datura [Benchmark]",
+      "region": "Inner Main Belt (Known ~450-530 kyr)",
+      "is_benchmark": true,
+      "n_members_total": 8,
+      "n_core_members": 8,
+      "n_interlopers_or_outliers": 0,
+      "interlopers_or_outliers": [],
+      "verdict": "PASS_BENCHMARK",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -426.0,
+        "D_ang_t0_deg": 1.418,
+        "D_ang_tconv_deg": 0.365,
+        "ratio_D_ang": 0.2571,
+        "t_conv_D_cstd_kyr": -412.0,
+        "D_cstd_t0_deg": 1.745,
+        "D_cstd_tconv_deg": 0.396,
+        "ratio_D_cstd": 0.2267
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -412.0,
+        "t_conv_D_ang_kyr": -426.0,
+        "t_conv_node_only_kyr": -418.0,
+        "t_conv_varpi_only_kyr": -326.0,
+        "D_cstd_t0_deg": 1.745,
+        "D_cstd_tconv_deg": 0.396,
+        "ratio_D_cstd": 0.2267,
+        "cstd_Omega_t0_deg": 1.446,
+        "cstd_Varpi_t0_deg": 0.976,
+        "cstd_Omega_tconv_deg": 0.318,
+        "cstd_Varpi_tconv_deg": 0.235,
+        "D_cstd_1Myr_median_deg": 1.16,
+        "D_cstd_1Myr_p05_deg": 0.526,
+        "ratio_D_cstd_vs_1Myr_med": 0.341,
+        "D_ang_t0_deg": 1.418,
+        "D_ang_tconv_deg": 0.365,
+        "ratio_D_ang": 0.2571
+      },
+      "members": [
+        {
+          "readable": "(1270) Datura",
+          "desig": "01270",
+          "H": 12.51,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(90265) 2003 CL5",
+          "desig": "90265",
+          "H": 16.17,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -2.222,
+          "dVarpi_t0_deg": 1.231,
+          "dOmega_tconv_deg": -0.597,
+          "dVarpi_tconv_deg": -0.496,
+          "d_ang_tconv_deg": 0.776
+        },
+        {
+          "readable": "(60151) 1999 UZ6",
+          "desig": "60151",
+          "H": 16.34,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -1.09,
+          "dVarpi_t0_deg": 0.777,
+          "dOmega_tconv_deg": -0.383,
+          "dVarpi_tconv_deg": -0.241,
+          "d_ang_tconv_deg": 0.453
+        },
+        {
+          "readable": "(89309) 2001 VN36",
+          "desig": "89309",
+          "H": 16.42,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -4.961,
+          "dVarpi_t0_deg": 3.396,
+          "dOmega_tconv_deg": -0.641,
+          "dVarpi_tconv_deg": -0.593,
+          "d_ang_tconv_deg": 0.873
+        },
+        {
+          "readable": "(215619) 2003 SQ168",
+          "desig": "L5619",
+          "H": 17.2,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -0.414,
+          "dVarpi_t0_deg": 0.136,
+          "dOmega_tconv_deg": -0.172,
+          "dVarpi_tconv_deg": -0.186,
+          "d_ang_tconv_deg": 0.253
+        },
+        {
+          "readable": "(203370) 2001 WY35",
+          "desig": "K3370",
+          "H": 17.34,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -1.063,
+          "dVarpi_t0_deg": 0.907,
+          "dOmega_tconv_deg": 0.125,
+          "dVarpi_tconv_deg": -0.569,
+          "d_ang_tconv_deg": 0.583
+        },
+        {
+          "readable": "(338309) 2002 VR17",
+          "desig": "X8309",
+          "H": 17.69,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -1.09,
+          "dVarpi_t0_deg": 0.895,
+          "dOmega_tconv_deg": 0.216,
+          "dVarpi_tconv_deg": -0.336,
+          "d_ang_tconv_deg": 0.4
+        },
+        {
+          "readable": "(641003) 2002 RH291",
+          "desig": "~05Sl",
+          "H": 17.99,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -2.129,
+          "dVarpi_t0_deg": 1.202,
+          "dOmega_tconv_deg": -0.555,
+          "dVarpi_tconv_deg": -0.762,
+          "d_ang_tconv_deg": 0.943
+        }
+      ]
+    },
+    {
+      "key": "cand3_82256",
+      "name": "(82256) 2001 KM8",
+      "region": "Phocaea",
+      "is_benchmark": false,
+      "n_members_total": 6,
+      "n_core_members": 5,
+      "n_interlopers_or_outliers": 1,
+      "interlopers_or_outliers": [
+        {
+          "index": 2,
+          "readable": "2018 XV52",
+          "desig": "K18X52V",
+          "classification": "mild_outlier (improves min D_cstd from 1.68 to 0.22 deg)",
+          "dOmega_at_tconv_deg": 3.85,
+          "dVarpi_at_tconv_deg": 3.2
+        }
+      ],
+      "verdict": "CONFIRMED_STRONG",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -751.0,
+        "D_ang_t0_deg": 3.269,
+        "D_ang_tconv_deg": 0.165,
+        "ratio_D_ang": 0.0503,
+        "t_conv_D_cstd_kyr": -627.0,
+        "D_cstd_t0_deg": 2.207,
+        "D_cstd_tconv_deg": 1.676,
+        "ratio_D_cstd": 0.7592
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -724.0,
+        "t_conv_D_ang_kyr": -748.0,
+        "t_conv_node_only_kyr": -699.0,
+        "t_conv_varpi_only_kyr": -830.0,
+        "D_cstd_t0_deg": 1.562,
+        "D_cstd_tconv_deg": 0.219,
+        "ratio_D_cstd": 0.1401,
+        "cstd_Omega_t0_deg": 1.229,
+        "cstd_Varpi_t0_deg": 0.965,
+        "cstd_Omega_tconv_deg": 0.179,
+        "cstd_Varpi_tconv_deg": 0.126,
+        "D_cstd_1Myr_median_deg": 1.376,
+        "D_cstd_1Myr_p05_deg": 0.309,
+        "ratio_D_cstd_vs_1Myr_med": 0.1592,
+        "D_ang_t0_deg": 2.377,
+        "D_ang_tconv_deg": 0.132,
+        "ratio_D_ang": 0.0556
+      },
+      "members": [
+        {
+          "readable": "(82256) 2001 KM8",
+          "desig": "82256",
+          "H": 14.16,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(431301) 2006 VX1",
+          "desig": "h1301",
+          "H": 17.65,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 1.165,
+          "dVarpi_t0_deg": 0.923,
+          "dOmega_tconv_deg": 0.006,
+          "dVarpi_tconv_deg": 0.143,
+          "d_ang_tconv_deg": 0.143
+        },
+        {
+          "readable": "2018 XV52",
+          "desig": "K18X52V",
+          "H": 18.34,
+          "in_clean_core": false,
+          "dOmega_t0_deg": 4.77,
+          "dVarpi_t0_deg": 4.087,
+          "dOmega_tconv_deg": 3.85,
+          "dVarpi_tconv_deg": 3.197,
+          "d_ang_tconv_deg": 5.005
+        },
+        {
+          "readable": "2019 AL18",
+          "desig": "K19A18L",
+          "H": 19.17,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 2.463,
+          "dVarpi_t0_deg": 2.15,
+          "dOmega_tconv_deg": 0.206,
+          "dVarpi_tconv_deg": 0.321,
+          "d_ang_tconv_deg": 0.382
+        },
+        {
+          "readable": "2014 PY112",
+          "desig": "K14PB2Y",
+          "H": 19.44,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 2.883,
+          "dVarpi_t0_deg": 2.518,
+          "dOmega_tconv_deg": 0.191,
+          "dVarpi_tconv_deg": 0.219,
+          "d_ang_tconv_deg": 0.291
+        },
+        {
+          "readable": "2015 WY39",
+          "desig": "K15W39Y",
+          "H": 19.56,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -0.11,
+          "dVarpi_t0_deg": 0.494,
+          "dOmega_tconv_deg": 0.49,
+          "dVarpi_tconv_deg": 0.347,
+          "d_ang_tconv_deg": 0.601
+        }
+      ]
+    },
+    {
+      "key": "cand2_838882",
+      "name": "(838882) 2014 OZ100",
+      "region": "Middle Main Belt",
+      "is_benchmark": false,
+      "n_members_total": 9,
+      "n_core_members": 8,
+      "n_interlopers_or_outliers": 1,
+      "interlopers_or_outliers": [
+        {
+          "index": 7,
+          "readable": "2021 RP258",
+          "desig": "K21RP8P",
+          "classification": "mild_outlier (improves min D_cstd from 1.90 to 1.30 deg)",
+          "dOmega_at_tconv_deg": 1.25,
+          "dVarpi_at_tconv_deg": -4.49
+        }
+      ],
+      "verdict": "CONFIRMED_STRONG",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -597.0,
+        "D_ang_t0_deg": 3.69,
+        "D_ang_tconv_deg": 1.607,
+        "ratio_D_ang": 0.4354,
+        "t_conv_D_cstd_kyr": -429.0,
+        "D_cstd_t0_deg": 4.544,
+        "D_cstd_tconv_deg": 1.904,
+        "ratio_D_cstd": 0.4191
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -429.0,
+        "t_conv_D_ang_kyr": -596.0,
+        "t_conv_node_only_kyr": -356.0,
+        "t_conv_varpi_only_kyr": -851.0,
+        "D_cstd_t0_deg": 4.158,
+        "D_cstd_tconv_deg": 1.305,
+        "ratio_D_cstd": 0.3137,
+        "cstd_Omega_t0_deg": 3.02,
+        "cstd_Varpi_t0_deg": 2.859,
+        "cstd_Omega_tconv_deg": 0.727,
+        "cstd_Varpi_tconv_deg": 1.083,
+        "D_cstd_1Myr_median_deg": 2.618,
+        "D_cstd_1Myr_p05_deg": 1.629,
+        "ratio_D_cstd_vs_1Myr_med": 0.4984,
+        "D_ang_t0_deg": 3.371,
+        "D_ang_tconv_deg": 1.18,
+        "ratio_D_ang": 0.3501
+      },
+      "members": [
+        {
+          "readable": "(838882) 2014 OZ100",
+          "desig": "~0uwM",
+          "H": 17.74,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(801793) 2014 WN415",
+          "desig": "~0lI9",
+          "H": 18.26,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -1.941,
+          "dVarpi_t0_deg": -1.639,
+          "dOmega_tconv_deg": 0.182,
+          "dVarpi_tconv_deg": -0.565,
+          "d_ang_tconv_deg": 0.594
+        },
+        {
+          "readable": "2017 PV52",
+          "desig": "K17P52V",
+          "H": 18.54,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -0.725,
+          "dVarpi_t0_deg": -5.715,
+          "dOmega_tconv_deg": -1.924,
+          "dVarpi_tconv_deg": -2.205,
+          "d_ang_tconv_deg": 2.926
+        },
+        {
+          "readable": "2000 CT105",
+          "desig": "K00CA5T",
+          "H": 18.59,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -8.238,
+          "dVarpi_t0_deg": 1.477,
+          "dOmega_tconv_deg": -1.735,
+          "dVarpi_tconv_deg": -0.205,
+          "d_ang_tconv_deg": 1.747
+        },
+        {
+          "readable": "2019 NA104",
+          "desig": "K19NA4A",
+          "H": 19.0,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -5.716,
+          "dVarpi_t0_deg": 2.755,
+          "dOmega_tconv_deg": -0.949,
+          "dVarpi_tconv_deg": 1.194,
+          "d_ang_tconv_deg": 1.525
+        },
+        {
+          "readable": "2022 SQ198",
+          "desig": "K22SJ8Q",
+          "H": 19.03,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -0.637,
+          "dVarpi_t0_deg": -1.666,
+          "dOmega_tconv_deg": -1.259,
+          "dVarpi_tconv_deg": -1.189,
+          "d_ang_tconv_deg": 1.732
+        },
+        {
+          "readable": "2017 UQ164",
+          "desig": "K17UG4Q",
+          "H": 19.17,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -2.783,
+          "dVarpi_t0_deg": 2.915,
+          "dOmega_tconv_deg": -1.216,
+          "dVarpi_tconv_deg": 0.726,
+          "d_ang_tconv_deg": 1.416
+        },
+        {
+          "readable": "2021 RP258",
+          "desig": "K21RP8P",
+          "H": 19.37,
+          "in_clean_core": false,
+          "dOmega_t0_deg": -3.306,
+          "dVarpi_t0_deg": -7.917,
+          "dOmega_tconv_deg": 1.251,
+          "dVarpi_tconv_deg": -4.491,
+          "d_ang_tconv_deg": 4.662
+        },
+        {
+          "readable": "2021 SK13",
+          "desig": "K21S13K",
+          "H": 19.76,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 1.587,
+          "dVarpi_t0_deg": -3.558,
+          "dOmega_tconv_deg": -1.594,
+          "dVarpi_tconv_deg": -1.636,
+          "d_ang_tconv_deg": 2.284
+        }
+      ]
+    },
+    {
+      "key": "cand1_373218",
+      "name": "(373218) 2012 FK40",
+      "region": "Inner Main Belt",
+      "is_benchmark": false,
+      "n_members_total": 12,
+      "n_core_members": 12,
+      "n_interlopers_or_outliers": 0,
+      "interlopers_or_outliers": [],
+      "verdict": "CONFIRMED_MODERATE",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -178.0,
+        "D_ang_t0_deg": 6.275,
+        "D_ang_tconv_deg": 4.148,
+        "ratio_D_ang": 0.661,
+        "t_conv_D_cstd_kyr": -364.0,
+        "D_cstd_t0_deg": 5.117,
+        "D_cstd_tconv_deg": 3.047,
+        "ratio_D_cstd": 0.5955
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -364.0,
+        "t_conv_D_ang_kyr": -178.0,
+        "t_conv_node_only_kyr": -421.0,
+        "t_conv_varpi_only_kyr": -100.0,
+        "D_cstd_t0_deg": 5.117,
+        "D_cstd_tconv_deg": 3.047,
+        "ratio_D_cstd": 0.5955,
+        "cstd_Omega_t0_deg": 3.229,
+        "cstd_Varpi_t0_deg": 3.97,
+        "cstd_Omega_tconv_deg": 2.298,
+        "cstd_Varpi_tconv_deg": 2.001,
+        "D_cstd_1Myr_median_deg": 4.524,
+        "D_cstd_1Myr_p05_deg": 3.438,
+        "ratio_D_cstd_vs_1Myr_med": 0.6736,
+        "D_ang_t0_deg": 6.275,
+        "D_ang_tconv_deg": 4.148,
+        "ratio_D_ang": 0.661
+      },
+      "members": [
+        {
+          "readable": "(373218) 2012 FK40",
+          "desig": "b3218",
+          "H": 18.13,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(865179) 2015 FP142",
+          "desig": "~11mV",
+          "H": 18.27,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -7.193,
+          "dVarpi_t0_deg": 6.743,
+          "dOmega_tconv_deg": -5.546,
+          "dVarpi_tconv_deg": 5.355,
+          "d_ang_tconv_deg": 7.71
+        },
+        {
+          "readable": "(816394) 2011 GZ90",
+          "desig": "~0p5e",
+          "H": 18.32,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -1.003,
+          "dVarpi_t0_deg": 3.343,
+          "dOmega_tconv_deg": -2.054,
+          "dVarpi_tconv_deg": 2.629,
+          "d_ang_tconv_deg": 3.336
+        },
+        {
+          "readable": "(819089) 2014 EQ28",
+          "desig": "~0pn7",
+          "H": 18.41,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -5.621,
+          "dVarpi_t0_deg": 7.857,
+          "dOmega_tconv_deg": -5.718,
+          "dVarpi_tconv_deg": 4.924,
+          "d_ang_tconv_deg": 7.546
+        },
+        {
+          "readable": "(823165) 2016 AM279",
+          "desig": "~0qqr",
+          "H": 18.57,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -4.979,
+          "dVarpi_t0_deg": 5.416,
+          "dOmega_tconv_deg": -3.847,
+          "dVarpi_tconv_deg": 5.43,
+          "d_ang_tconv_deg": 6.654
+        },
+        {
+          "readable": "2016 GP39",
+          "desig": "K16G39P",
+          "H": 18.66,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -0.4,
+          "dVarpi_t0_deg": 0.528,
+          "dOmega_tconv_deg": -0.308,
+          "dVarpi_tconv_deg": 1.902,
+          "d_ang_tconv_deg": 1.927
+        },
+        {
+          "readable": "2003 EM65",
+          "desig": "K03E65M",
+          "H": 18.74,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -6.53,
+          "dVarpi_t0_deg": 11.9,
+          "dOmega_tconv_deg": -4.932,
+          "dVarpi_tconv_deg": 5.201,
+          "d_ang_tconv_deg": 7.167
+        },
+        {
+          "readable": "2006 DH151",
+          "desig": "K06DF1H",
+          "H": 18.77,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -4.94,
+          "dVarpi_t0_deg": 2.213,
+          "dOmega_tconv_deg": -3.423,
+          "dVarpi_tconv_deg": 3.38,
+          "d_ang_tconv_deg": 4.81
+        },
+        {
+          "readable": "2000 GN132",
+          "desig": "K00GD2N",
+          "H": 18.82,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -2.801,
+          "dVarpi_t0_deg": 3.87,
+          "dOmega_tconv_deg": -3.038,
+          "dVarpi_tconv_deg": 3.089,
+          "d_ang_tconv_deg": 4.332
+        },
+        {
+          "readable": "2018 LM61",
+          "desig": "K18L61M",
+          "H": 19.03,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 3.563,
+          "dVarpi_t0_deg": -3.026,
+          "dOmega_tconv_deg": 2.175,
+          "dVarpi_tconv_deg": -0.932,
+          "d_ang_tconv_deg": 2.366
+        },
+        {
+          "readable": "2025 DX15",
+          "desig": "K25D15X",
+          "H": 19.16,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.63,
+          "dVarpi_t0_deg": 1.928,
+          "dOmega_tconv_deg": -3.314,
+          "dVarpi_tconv_deg": 4.183,
+          "d_ang_tconv_deg": 5.337
+        },
+        {
+          "readable": "2020 BX109",
+          "desig": "K20BA9X",
+          "H": 19.21,
+          "in_clean_core": true,
+          "dOmega_t0_deg": -5.157,
+          "dVarpi_t0_deg": 8.12,
+          "dOmega_tconv_deg": -4.087,
+          "dVarpi_tconv_deg": 4.298,
+          "d_ang_tconv_deg": 5.931
+        }
+      ]
+    },
+    {
+      "key": "cand5_35055",
+      "name": "(35055) 1984 RB",
+      "region": "Hungaria",
+      "is_benchmark": false,
+      "n_members_total": 5,
+      "n_core_members": 4,
+      "n_interlopers_or_outliers": 1,
+      "interlopers_or_outliers": [
+        {
+          "index": 4,
+          "readable": "2017 BG163",
+          "desig": "K17BG3G",
+          "classification": "gross_interloper (max_dist=105.1 deg)",
+          "dOmega_at_tconv_deg": 14.13,
+          "dVarpi_at_tconv_deg": -14.75
+        }
+      ],
+      "verdict": "CONFIRMED_MODERATE",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -622.0,
+        "D_ang_t0_deg": 3.88,
+        "D_ang_tconv_deg": 2.493,
+        "ratio_D_ang": 0.6426,
+        "t_conv_D_cstd_kyr": -4.0,
+        "D_cstd_t0_deg": 2.014,
+        "D_cstd_tconv_deg": 1.807,
+        "ratio_D_cstd": 0.8971
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -280.0,
+        "t_conv_D_ang_kyr": -975.0,
+        "t_conv_node_only_kyr": -158.0,
+        "t_conv_varpi_only_kyr": -745.0,
+        "D_cstd_t0_deg": 2.205,
+        "D_cstd_tconv_deg": 1.576,
+        "ratio_D_cstd": 0.7147,
+        "cstd_Omega_t0_deg": 1.054,
+        "cstd_Varpi_t0_deg": 1.937,
+        "cstd_Omega_tconv_deg": 0.953,
+        "cstd_Varpi_tconv_deg": 1.255,
+        "D_cstd_1Myr_median_deg": 2.271,
+        "D_cstd_1Myr_p05_deg": 1.786,
+        "ratio_D_cstd_vs_1Myr_med": 0.694,
+        "D_ang_t0_deg": 3.936,
+        "D_ang_tconv_deg": 1.058,
+        "ratio_D_ang": 0.2689
+      },
+      "members": [
+        {
+          "readable": "(35055) 1984 RB",
+          "desig": "35055",
+          "H": 14.74,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(827242) 2001 DL95",
+          "desig": "~0ruc",
+          "H": 18.28,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 1.518,
+          "dVarpi_t0_deg": -1.852,
+          "dOmega_tconv_deg": 1.345,
+          "dVarpi_tconv_deg": -1.044,
+          "d_ang_tconv_deg": 1.703
+        },
+        {
+          "readable": "(689188) 2013 DN15",
+          "desig": "~0Hzw",
+          "H": 18.52,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 2.827,
+          "dVarpi_t0_deg": -3.252,
+          "dOmega_tconv_deg": 2.487,
+          "dVarpi_tconv_deg": -0.821,
+          "d_ang_tconv_deg": 2.619
+        },
+        {
+          "readable": "(872405) 2018 GG22",
+          "desig": "~13f3",
+          "H": 18.76,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 2.218,
+          "dVarpi_t0_deg": -5.293,
+          "dOmega_tconv_deg": 0.434,
+          "dVarpi_tconv_deg": -3.377,
+          "d_ang_tconv_deg": 3.405
+        },
+        {
+          "readable": "2017 BG163",
+          "desig": "K17BG3G",
+          "H": 18.99,
+          "in_clean_core": false,
+          "dOmega_t0_deg": 1.257,
+          "dVarpi_t0_deg": -3.548,
+          "dOmega_tconv_deg": 14.131,
+          "dVarpi_tconv_deg": -14.745,
+          "d_ang_tconv_deg": 20.423
+        }
+      ]
+    },
+    {
+      "key": "cand4_305697",
+      "name": "(305697) 2009 BR149 / (336152) 2008 QQ45",
+      "region": "Middle Main Belt",
+      "is_benchmark": false,
+      "n_members_total": 7,
+      "n_core_members": 5,
+      "n_interlopers_or_outliers": 2,
+      "interlopers_or_outliers": [
+        {
+          "index": 0,
+          "readable": "(305697) 2009 BR149",
+          "desig": "U5697",
+          "classification": "gross_interloper (max_dist=42.0 deg)",
+          "dOmega_at_tconv_deg": 7.37,
+          "dVarpi_at_tconv_deg": -7.57
+        },
+        {
+          "index": 6,
+          "readable": "2020 RM34",
+          "desig": "K20R34M",
+          "classification": "gross_interloper (max_dist=106.4 deg)",
+          "dOmega_at_tconv_deg": 7.98,
+          "dVarpi_at_tconv_deg": 0.46
+        }
+      ],
+      "verdict": "FAILED_NO_CONVERGENCE",
+      "max_dE_rel": 3.3067312035802993e-12,
+      "all_members_metrics": {
+        "t_conv_D_ang_kyr": -1.0,
+        "D_ang_t0_deg": 5.826,
+        "D_ang_tconv_deg": 5.719,
+        "ratio_D_ang": 0.9815,
+        "t_conv_D_cstd_kyr": -76.0,
+        "D_cstd_t0_deg": 3.786,
+        "D_cstd_tconv_deg": 3.535,
+        "ratio_D_cstd": 0.9338
+      },
+      "clean_core_metrics": {
+        "t_conv_D_cstd_kyr": -76.0,
+        "t_conv_D_ang_kyr": -24.0,
+        "t_conv_node_only_kyr": -20.0,
+        "t_conv_varpi_only_kyr": -76.0,
+        "D_cstd_t0_deg": 2.422,
+        "D_cstd_tconv_deg": 2.099,
+        "ratio_D_cstd": 0.8664,
+        "cstd_Omega_t0_deg": 1.568,
+        "cstd_Varpi_t0_deg": 1.847,
+        "cstd_Omega_tconv_deg": 1.819,
+        "cstd_Varpi_tconv_deg": 1.046,
+        "D_cstd_1Myr_median_deg": 5.919,
+        "D_cstd_1Myr_p05_deg": 2.865,
+        "ratio_D_cstd_vs_1Myr_med": 0.3545,
+        "D_ang_t0_deg": 5.214,
+        "D_ang_tconv_deg": 4.878,
+        "ratio_D_ang": 0.9357
+      },
+      "members": [
+        {
+          "readable": "(305697) 2009 BR149",
+          "desig": "U5697",
+          "H": 16.5,
+          "in_clean_core": false,
+          "dOmega_t0_deg": 3.601,
+          "dVarpi_t0_deg": -9.65,
+          "dOmega_tconv_deg": 7.373,
+          "dVarpi_tconv_deg": -7.571,
+          "d_ang_tconv_deg": 10.568
+        },
+        {
+          "readable": "(336152) 2008 QQ45",
+          "desig": "X6152",
+          "H": 16.97,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 0.0,
+          "dVarpi_t0_deg": 0.0,
+          "dOmega_tconv_deg": 0.0,
+          "dVarpi_tconv_deg": 0.0,
+          "d_ang_tconv_deg": 0.0
+        },
+        {
+          "readable": "(327257) 2005 SV118",
+          "desig": "W7257",
+          "H": 17.04,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 1.543,
+          "dVarpi_t0_deg": -3.606,
+          "dOmega_tconv_deg": 2.485,
+          "dVarpi_tconv_deg": -1.955,
+          "d_ang_tconv_deg": 3.162
+        },
+        {
+          "readable": "(411234) 2010 PH65",
+          "desig": "f1234",
+          "H": 17.23,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 2.873,
+          "dVarpi_t0_deg": -4.381,
+          "dOmega_tconv_deg": 4.661,
+          "dVarpi_tconv_deg": -2.382,
+          "d_ang_tconv_deg": 5.234
+        },
+        {
+          "readable": "(700876) 2003 SY361",
+          "desig": "~0L2S",
+          "H": 17.56,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 3.831,
+          "dVarpi_t0_deg": -4.669,
+          "dOmega_tconv_deg": 4.769,
+          "dVarpi_tconv_deg": -3.016,
+          "d_ang_tconv_deg": 5.643
+        },
+        {
+          "readable": "2014 QB516",
+          "desig": "K14Qp6B",
+          "H": 18.74,
+          "in_clean_core": true,
+          "dOmega_t0_deg": 4.292,
+          "dVarpi_t0_deg": -1.196,
+          "dOmega_tconv_deg": 4.3,
+          "dVarpi_tconv_deg": -1.136,
+          "d_ang_tconv_deg": 4.447
+        },
+        {
+          "readable": "2020 RM34",
+          "desig": "K20R34M",
+          "H": 19.2,
+          "in_clean_core": false,
+          "dOmega_t0_deg": 8.384,
+          "dVarpi_t0_deg": -5.708,
+          "dOmega_tconv_deg": 7.984,
+          "dVarpi_tconv_deg": 0.458,
+          "d_ang_tconv_deg": 7.997
+        }
+      ]
+    }
+  ],
+  "total_wall_time_s": 2.39
+}

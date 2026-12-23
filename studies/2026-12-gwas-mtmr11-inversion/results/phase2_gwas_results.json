@@ -1,0 +1,4323 @@
+{
+  "catalog_total_rows": 1213683,
+  "curation_artifact_detected": {
+    "study": "Visconti A 2018 (GCST005896, non-melanoma skin carcinoma)",
+    "issue": "Opposite risk alleles reported with OR > 1 vs Liyanage UE 2019 (GCST008870, keratinocyte carcinoma) on 6/6 shared SNPs (e.g. rs11707890, rs12070203, rs6059655), causing spurious 6/6 antagonism between two synonymous skin-cancer traits. Excluded in clean sensitivity analyses."
+  },
+  "phase1_9locus_audit": [
+    {
+      "snp": "rs2476601",
+      "gene": "PTPN22, AP4B1-AS1",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 20,
+      "n_skin_gws": 5,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "A",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.3751282,
+        "ci": "[0.35-0.4] unit increase",
+        "raf": null,
+        "mlogp": 197.5228787452803,
+        "pubmed": "36093044",
+        "author": "Mathieu S",
+        "date": "2022-08-20",
+        "study_acc": "GCST90204167",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Other non-epithelial cancer of skin (PheCode 172.2)",
+        "risk_allele": "A",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.1043,
+        "ci": "[0.083-0.125] unit decrease",
+        "raf": 0.09605,
+        "mlogp": 26.154901959985743,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475580",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 19,
+      "non_ukb_skin_gws": 5,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs3087243",
+      "gene": "CTLA4 - ICOS",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 21,
+      "n_skin_gws": 11,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "A",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.1281,
+        "ci": "[0.12-0.14] unit decrease",
+        "raf": 0.4469,
+        "mlogp": 207.15490195998575,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627749",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Skin cancer",
+        "risk_allele": "G",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.07186,
+        "ci": "[0.058-0.085] unit decrease",
+        "raf": 0.5539,
+        "mlogp": 27.69897000433602,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475189",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 20,
+      "non_ukb_skin_gws": 11,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs2049218",
+      "gene": "LPP",
+      "top2_alleles": [
+        "T"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 2,
+      "n_skin_gws": 3,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "T",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.1151962,
+        "ci": "[0.099-0.131] unit decrease",
+        "raf": null,
+        "mlogp": 45.30102999566398,
+        "pubmed": "36093044",
+        "author": "Mathieu S",
+        "date": "2022-08-20",
+        "study_acc": "GCST90204167",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "basal cell carcinoma",
+        "disease_trait": "Basal cell carcinoma",
+        "risk_allele": "T",
+        "dir": 1,
+        "dir_basis": "or_gt_1",
+        "or_beta": 1.0827,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 28.522878745280337,
+        "pubmed": "38182794",
+        "author": "Choquet H",
+        "date": "2024-01-05",
+        "study_acc": "GCST90328134",
+        "cohorts": [
+          "AMR",
+          "EUR"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 2,
+      "non_ukb_skin_gws": 3,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs72928038",
+      "gene": "BACH2",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 7,
+      "n_skin_gws": 15,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "A",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.1032,
+        "ci": "[0.094-0.112] unit increase",
+        "raf": 0.1446,
+        "mlogp": 104.09691001300806,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627750",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Skin cancer",
+        "risk_allele": "G",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.1078,
+        "ci": "[0.093-0.123] unit increase",
+        "raf": 0.8317,
+        "mlogp": 54.15490195998574,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475575",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 7,
+      "non_ukb_skin_gws": 15,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs9366078",
+      "gene": "RNASET2 - MIR3939",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 2,
+      "n_skin_gws": 1,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "G",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0715,
+        "ci": "[0.064-0.079] unit decrease",
+        "raf": 0.3467,
+        "mlogp": 76.0,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627749",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "basal cell carcinoma",
+        "disease_trait": "Basal cell carcinoma (PheCode 172.21)",
+        "risk_allele": "A",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.07625,
+        "ci": "[0.059-0.094] unit decrease",
+        "raf": 0.645,
+        "mlogp": 14.30102999566398,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90479795",
+        "cohorts": [
+          "AMR",
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 2,
+      "non_ukb_skin_gws": 1,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs706778",
+      "gene": "IL2RA",
+      "top2_alleles": [
+        "T",
+        "C"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 6,
+      "n_skin_gws": 1,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism (PheCode 244)",
+        "risk_allele": "C",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.05354,
+        "ci": "[0.041-0.066] unit decrease",
+        "raf": 0.5938,
+        "mlogp": 21.0,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475647",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Other non-epithelial cancer of skin (PheCode 172.2)",
+        "risk_allele": "C",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.04039,
+        "ci": "[0.028-0.053] unit increase",
+        "raf": 0.5937,
+        "mlogp": 12.045757490560677,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475580",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 6,
+      "non_ukb_skin_gws": 1,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs663743",
+      "gene": "CCDC88B",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 2,
+      "n_skin_gws": 5,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "A",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0365,
+        "ci": "[0.029-0.044] unit decrease",
+        "raf": 0.3446,
+        "mlogp": 21.0,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627749",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "basal cell carcinoma",
+        "disease_trait": "Basal cell carcinoma",
+        "risk_allele": "A",
+        "dir": 1,
+        "dir_basis": "or_gt_1",
+        "or_beta": 1.0707,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 18.0,
+        "pubmed": "38182794",
+        "author": "Choquet H",
+        "date": "2024-01-05",
+        "study_acc": "GCST90328132",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 2,
+      "non_ukb_skin_gws": 5,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs10425559",
+      "gene": "TICAM1 - PLIN3-AS1",
+      "top2_alleles": [
+        "A",
+        "G"
+      ],
+      "is_true_palindromic": false,
+      "n_thyroid_gws": 4,
+      "n_skin_gws": 7,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "G",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0553,
+        "ci": "[0.048-0.062] unit decrease",
+        "raf": 0.6159,
+        "mlogp": 51.30102999566398,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627750",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Skin cancer",
+        "risk_allele": "A",
+        "dir": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.05545,
+        "ci": "[0.043-0.068] unit decrease",
+        "raf": 0.4158,
+        "mlogp": 22.69897000433602,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475575",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 4,
+      "non_ukb_skin_gws": 7,
+      "non_ukb_relation": "ANTAG"
+    },
+    {
+      "snp": "rs7508601",
+      "gene": "SCAF1",
+      "top2_alleles": [
+        "T",
+        "A"
+      ],
+      "is_true_palindromic": true,
+      "n_thyroid_gws": 2,
+      "n_skin_gws": 6,
+      "top_thyroid": {
+        "mapped_trait": "hypothyroidism",
+        "disease_trait": "Hypothyroidism",
+        "risk_allele": "A",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.047,
+        "ci": "[0.04-0.054] unit increase",
+        "raf": 0.413,
+        "mlogp": 33.52287874528034,
+        "pubmed": "41644669",
+        "author": "White SL",
+        "date": "2026-02-05",
+        "study_acc": "GCST90627749",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      "top_skin": {
+        "mapped_trait": "skin cancer",
+        "disease_trait": "Skin cancer",
+        "risk_allele": "T",
+        "dir": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.04733,
+        "ci": "[0.036-0.059] unit increase",
+        "raf": 0.6039,
+        "mlogp": 18.0,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90475575",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      "relation": "ANTAG",
+      "non_ukb_thyroid_gws": 2,
+      "non_ukb_skin_gws": 6,
+      "non_ukb_relation": "ANTAG"
+    }
+  ],
+  "autoimmune_x_cancer_matrix": [
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 10,
+      "antag": 10,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.001953125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:188Mb",
+          "snp": "rs2049218",
+          "gene": "LPP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10425559",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:64Mb",
+          "snp": "rs663743",
+          "gene": "CCDC88B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:166Mb",
+          "snp": "rs9366078",
+          "gene": "RNASET2 - MIR3939",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706778",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Vitiligo",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 11,
+      "antag": 10,
+      "conc": 1,
+      "antag_pct": 90.9,
+      "binom_p": 0.01171875,
+      "loci": [
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:89Mb",
+          "snp": "rs1126809",
+          "gene": "TYR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:89Mb",
+          "snp": "rs4268748",
+          "gene": "DEF8",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:188Mb",
+          "snp": "rs13076312",
+          "gene": "LPP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:34Mb",
+          "snp": "rs6059655",
+          "gene": "RALY",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs4807000",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706779",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Melanoma",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.0625,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10424978",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Rheumatoid_Arthritis",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.0625,
+      "loci": [
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706778",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Thyroid_Cancer",
+      "n_loci": 8,
+      "antag": 7,
+      "conc": 1,
+      "antag_pct": 87.5,
+      "binom_p": 0.0703125,
+      "loci": [
+        {
+          "locus": "9:97Mb",
+          "snp": "rs1588635",
+          "gene": "PTCSC2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "14:36Mb",
+          "snp": "rs116909374",
+          "gene": "LINC00609 - MBIP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:8Mb",
+          "snp": "rs11277366",
+          "gene": "LINC02950",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:107Mb",
+          "snp": "rs78495697",
+          "gene": "VAV3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:218Mb",
+          "snp": "rs3009947",
+          "gene": "LINC02869",
+          "rel": "CONC"
+        },
+        {
+          "locus": "16:79Mb",
+          "snp": "rs73575083",
+          "gene": "LINC01229, MAFTRR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:19Mb",
+          "snp": "rs10917477",
+          "gene": "MICOS10",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7726159",
+          "gene": "TERT",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Vitiligo",
+      "cancer": "Melanoma",
+      "n_loci": 7,
+      "antag": 6,
+      "conc": 1,
+      "antag_pct": 85.7,
+      "binom_p": 0.125,
+      "loci": [
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:89Mb",
+          "snp": "rs1126809",
+          "gene": "TYR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:34Mb",
+          "snp": "rs6059655",
+          "gene": "RALY",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:89Mb",
+          "snp": "rs4268748",
+          "gene": "DEF8",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 4,
+      "antag": 4,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.125,
+      "loci": [
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs10944479",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:198Mb",
+          "snp": "rs11684176",
+          "gene": "PLCL1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 4,
+      "antag": 4,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:64Mb",
+          "snp": "rs663743",
+          "gene": "CCDC88B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:71Mb",
+          "snp": "rs35540156",
+          "gene": "FOXP1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Type1_Diabetes",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 6,
+      "antag": 5,
+      "conc": 1,
+      "antag_pct": 83.3,
+      "binom_p": 0.21875,
+      "loci": [
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "15:78Mb",
+          "snp": "rs2289702",
+          "gene": "CTSH",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706779",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:76Mb",
+          "snp": "rs2212434",
+          "gene": "EMSY - LINC02757",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Type1_Diabetes",
+      "cancer": "Melanoma",
+      "n_loci": 3,
+      "antag": 3,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.25,
+      "loci": [
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Rheumatoid_Arthritis",
+      "cancer": "Melanoma",
+      "n_loci": 3,
+      "antag": 3,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.25,
+      "loci": [
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "IBD_Crohn_UC",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 3,
+      "antag": 3,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.25,
+      "loci": [
+        {
+          "locus": "10:99Mb",
+          "snp": "rs6584283",
+          "gene": "LINC01475",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "15:90Mb",
+          "snp": "rs7495132",
+          "gene": "CRTC3, CRTC3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:111Mb",
+          "snp": "rs653178",
+          "gene": "ATXN2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Prostate_Cancer",
+      "n_loci": 2,
+      "antag": 2,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.5,
+      "loci": [
+        {
+          "locus": "5:169Mb",
+          "snp": "rs116483731",
+          "gene": "SPDL1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:112Mb",
+          "snp": "rs2104598",
+          "gene": "TCF7L2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Melanoma",
+      "n_loci": 2,
+      "antag": 2,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 0.5,
+      "loci": [
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Thyroid_Cancer",
+      "n_loci": 2,
+      "antag": 0,
+      "conc": 2,
+      "antag_pct": 0.0,
+      "binom_p": 0.5,
+      "loci": [
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7725218",
+          "gene": "TERT",
+          "rel": "CONC"
+        },
+        {
+          "locus": "8:8Mb",
+          "snp": "rs2979241",
+          "gene": "LINC02949 - LINC02950",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 6,
+      "antag": 3,
+      "conc": 3,
+      "antag_pct": 50.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "1:152Mb",
+          "snp": "rs12123821",
+          "gene": "CCDST",
+          "rel": "CONC"
+        },
+        {
+          "locus": "3:188Mb",
+          "snp": "rs60946162",
+          "gene": "LPP",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:76Mb",
+          "snp": "rs2212434",
+          "gene": "EMSY - LINC02757",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:65Mb",
+          "snp": "rs12576996",
+          "gene": "OVOL1 - CFL1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:101Mb",
+          "snp": "rs4580527",
+          "gene": "ARB2BP - TRMT10C",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs6679677",
+          "gene": "PHTF1 - RSBN1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Psoriasis",
+      "cancer": "Skin_NonMelanoma_BCC_SCC",
+      "n_loci": 3,
+      "antag": 2,
+      "conc": 1,
+      "antag_pct": 66.7,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:76Mb",
+          "snp": "rs2212434",
+          "gene": "EMSY - LINC02757",
+          "rel": "CONC"
+        },
+        {
+          "locus": "12:122Mb",
+          "snp": "rs11059675",
+          "gene": "LRRC43",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Lung_Cancer",
+      "n_loci": 2,
+      "antag": 1,
+      "conc": 1,
+      "antag_pct": 50.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "1:77Mb",
+          "snp": "rs34517439",
+          "gene": "DNAJB4, GIPC2",
+          "rel": "CONC"
+        },
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7726159",
+          "gene": "TERT",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Lymphoma_Leukemia_CLL",
+      "n_loci": 2,
+      "antag": 1,
+      "conc": 1,
+      "antag_pct": 50.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "11:118Mb",
+          "snp": "rs12365699",
+          "gene": "Y_RNA - CXCR5",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:70Mb",
+          "snp": "rs142239370",
+          "gene": "PALD1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 2,
+      "antag": 1,
+      "conc": 1,
+      "antag_pct": 50.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs597808",
+          "gene": "ATXN2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:61Mb",
+          "snp": "rs1535",
+          "gene": "FADS2",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Breast_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "1:113Mb",
+          "snp": "rs1230666",
+          "gene": "MAGI3",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs11066015",
+          "gene": "ACAD10",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Autoimmune_Thyroid",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Type1_Diabetes",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs653178",
+          "gene": "ATXN2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Type1_Diabetes",
+      "cancer": "Lymphoma_Leukemia_CLL",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "7:50Mb",
+          "snp": "rs11978267",
+          "gene": "IKZF1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Type1_Diabetes",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Rheumatoid_Arthritis",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Rheumatoid_Arthritis",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Prostate_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7725218",
+          "gene": "TERT",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs653178",
+          "gene": "ATXN2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "SLE_Lupus",
+      "cancer": "Lymphoma_Leukemia_CLL",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "11:118Mb",
+          "snp": "rs12365699",
+          "gene": "Y_RNA - CXCR5",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "IBD_Crohn_UC",
+      "cancer": "Breast_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "9:21Mb",
+          "snp": "rs3731257",
+          "gene": "CDKN2A-AS1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "IBD_Crohn_UC",
+      "cancer": "Bladder_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "11:1Mb",
+          "snp": "rs907611",
+          "gene": "LSP1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Melanoma",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Breast_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "3:71Mb",
+          "snp": "rs6805189",
+          "gene": "FOXP1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Prostate_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7725218",
+          "gene": "TERT",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Thyroid_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "5:1Mb",
+          "snp": "rs7725218",
+          "gene": "TERT",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Multiple_Sclerosis",
+      "cancer": "Renal_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "3:169Mb",
+          "snp": "rs10936602",
+          "gene": "LRRIQ4",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Psoriasis",
+      "cancer": "Melanoma",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Psoriasis",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs671",
+          "gene": "ALDH2",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Psoriasis",
+      "cancer": "Lung_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "1:77Mb",
+          "snp": "rs34517439",
+          "gene": "DNAJB4, GIPC2",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Psoriasis",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Celiac_Disease",
+      "cancer": "Melanoma",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "3:188Mb",
+          "snp": "rs2030519",
+          "gene": "LPP",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Celiac_Disease",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs653178",
+          "gene": "ATXN2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Celiac_Disease",
+      "cancer": "Endometrial_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "12:111Mb",
+          "snp": "rs3184504",
+          "gene": "ATXN2, SH2B3",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Vitiligo",
+      "cancer": "Lung_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Melanoma",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "3:188Mb",
+          "snp": "rs2030519",
+          "gene": "LPP",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Thyroid_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "15:67Mb",
+          "snp": "rs72743461",
+          "gene": "SMAD3",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Lymphoma_Leukemia_CLL",
+      "n_loci": 1,
+      "antag": 1,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "11:118Mb",
+          "snp": "rs12365699",
+          "gene": "Y_RNA - CXCR5",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Asthma_Allergy",
+      "cancer": "Glioma_Brain",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "20:63Mb",
+          "snp": "rs6010620",
+          "gene": "RTEL1-TNFRSF6B, RTEL1",
+          "rel": "CONC"
+        }
+      ]
+    },
+    {
+      "autoimmune": "Primary_Biliary_Cholangitis",
+      "cancer": "Colorectal_Cancer",
+      "n_loci": 1,
+      "antag": 0,
+      "conc": 1,
+      "antag_pct": 0.0,
+      "binom_p": 1.0,
+      "loci": [
+        {
+          "locus": "4:105Mb",
+          "snp": "rs2007403",
+          "gene": "TET2, TET2-AS1",
+          "rel": "CONC"
+        }
+      ]
+    }
+  ],
+  "autoimmune_x_cancer_pooled_test": {
+    "pair_sum_skin": {
+      "antag": 65,
+      "conc": 8,
+      "pct_antag": 89.0
+    },
+    "pair_sum_nonskin_solid": {
+      "antag": 20,
+      "conc": 13,
+      "pct_antag": 60.6
+    },
+    "dedup_1mb_core_auto_vs_skin": {
+      "antag": 17,
+      "conc": 2,
+      "pct_antag": 89.5,
+      "binom_p": 0.000728607177734375
+    },
+    "dedup_1mb_core_auto_vs_nonskin_solid": {
+      "antag": 6,
+      "conc": 8,
+      "pct_antag": 42.9,
+      "binom_p": 0.79052734375
+    },
+    "fisher_exact_skin_vs_nonskin_dedup": {
+      "odds_ratio": 11.333333333333334,
+      "p_value": 0.006967618341366951
+    }
+  },
+  "mtmr11_rs11205303": {
+    "snp": "rs11205303",
+    "chr": "1",
+    "pos_grch38": 149934520,
+    "gene": "MTMR11",
+    "context": "missense_variant",
+    "alleles": [
+      "C",
+      "T"
+    ],
+    "is_palindromic": false,
+    "total_catalog_rows": 122,
+    "unique_mapped_traits": 42,
+    "n_traits_with_strict_dir": 32,
+    "n_traits_unanimous_across_studies": 29,
+    "trait_replication_consistency": {
+      "body height": {
+        "n_studies_with_dir": 17,
+        "n_pos_C": 17,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "body shape measurement": {
+        "n_studies_with_dir": 4,
+        "n_pos_C": 3,
+        "n_neg_C": 1,
+        "unanimous": false
+      },
+      "Abnormality of the skeletal system": {
+        "n_studies_with_dir": 3,
+        "n_pos_C": 3,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "body fat distribution": {
+        "n_studies_with_dir": 6,
+        "n_pos_C": 3,
+        "n_neg_C": 3,
+        "unanimous": false
+      },
+      "health trait": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "BMI-adjusted hip circumference": {
+        "n_studies_with_dir": 7,
+        "n_pos_C": 7,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "fat pad mass": {
+        "n_studies_with_dir": 2,
+        "n_pos_C": 2,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "body fat percentage": {
+        "n_studies_with_dir": 4,
+        "n_pos_C": 4,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "body weight": {
+        "n_studies_with_dir": 3,
+        "n_pos_C": 3,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "BMI-adjusted waist circumference": {
+        "n_studies_with_dir": 15,
+        "n_pos_C": 15,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "carpal tunnel syndrome": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "aortic stenosis": {
+        "n_studies_with_dir": 5,
+        "n_pos_C": 5,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "mammographic density measurement": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "hip circumference": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "cardiovascular measurement": {
+        "n_studies_with_dir": 3,
+        "n_pos_C": 2,
+        "n_neg_C": 1,
+        "unanimous": false
+      },
+      "cerebral cortex area attribute": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "infant body height": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "pulmonary artery root diameter": {
+        "n_studies_with_dir": 2,
+        "n_pos_C": 0,
+        "n_neg_C": 2,
+        "unanimous": true
+      },
+      "spinal stenosis": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "breast carcinoma": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "balding measurement": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "open-angle glaucoma": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "lumbar spinal stenosis": {
+        "n_studies_with_dir": 2,
+        "n_pos_C": 0,
+        "n_neg_C": 2,
+        "unanimous": true
+      },
+      "dense area measurement": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "comparative body size at age 10, self-reported": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "mammographic density percentage": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "adolescent idiopathic scoliosis": {
+        "n_studies_with_dir": 2,
+        "n_pos_C": 2,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "appendicular lean mass": {
+        "n_studies_with_dir": 2,
+        "n_pos_C": 0,
+        "n_neg_C": 2,
+        "unanimous": true
+      },
+      "pulmonary artery diameter": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 0,
+        "n_neg_C": 1,
+        "unanimous": true
+      },
+      "gluteofemoral adipose tissue measurement": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "chronic obstructive pulmonary disease": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      },
+      "breast cancer": {
+        "n_studies_with_dir": 1,
+        "n_pos_C": 1,
+        "n_neg_C": 0,
+        "unanimous": true
+      }
+    },
+    "unique_traits_summary": [
+      {
+        "mapped_trait": "body height",
+        "disease_trait": "Height",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0436,
+        "ci": "[0.041-0.046] unit decrease",
+        "raf": null,
+        "mlogp": 304.69897000433605,
+        "pubmed": "40436827",
+        "author": "Jee YH",
+        "date": "2025-05-28",
+        "study_acc": "GCST90662911",
+        "cohorts": [
+          "EAS",
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "body shape measurement",
+        "disease_trait": "Body shape phenotype PC2",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0503216,
+        "ci": "[0.046-0.055] unit decrease",
+        "raf": 0.593201,
+        "mlogp": 115.0,
+        "pubmed": "38640244",
+        "author": "Peruchet-Noray L",
+        "date": "2024-04-19",
+        "study_acc": "GCST90832990",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "Abnormality of the skeletal system",
+        "disease_trait": "Impedance of arm left (UKB data field 23110)",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.028690161,
+        "ci": "[0.026-0.032] unit increase",
+        "raf": 0.4090606,
+        "mlogp": 98.52287874528034,
+        "pubmed": "39789286",
+        "author": "Loya H",
+        "date": "2025-01-09",
+        "study_acc": "GCST90468171",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "body fat distribution",
+        "disease_trait": "Body fat distribution (trunk fat ratio)",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.05264,
+        "ci": "NR unit increase (replication)",
+        "raf": 0.39764,
+        "mlogp": 98.39794000867204,
+        "pubmed": "30664634",
+        "author": "Rask-Andersen M",
+        "date": "2019-01-21",
+        "study_acc": "GCST007294",
+        "cohorts": [
+          "Other/Unspecified"
+        ]
+      },
+      {
+        "mapped_trait": "health trait",
+        "disease_trait": "Physical function (baseline)",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0169222,
+        "ci": "[0.015-0.019] unit decrease",
+        "raf": 0.591015,
+        "mlogp": 55.22184874961635,
+        "pubmed": "40374629",
+        "author": "Schoeler T",
+        "date": "2025-05-15",
+        "study_acc": "GCST90565837",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "BMI-adjusted hip circumference",
+        "disease_trait": "Hip circumference adjusted for BMI",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.0427679,
+        "ci": "[0.037-0.048] unit increase",
+        "raf": null,
+        "mlogp": 50.22184874961635,
+        "pubmed": "34021172",
+        "author": "Christakoudi S",
+        "date": "2021-05-21",
+        "study_acc": "GCST90020028",
+        "cohorts": [
+          "UKB"
+        ]
+      },
+      {
+        "mapped_trait": "body surface area",
+        "disease_trait": "Body surface area",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": 0.00585287,
+        "ci": "[0.0051-0.0067] unit increase",
+        "raf": null,
+        "mlogp": 46.0,
+        "pubmed": "36502284",
+        "author": "Yu XH",
+        "date": "2022-12-10",
+        "study_acc": "GCST90245995",
+        "cohorts": [
+          "Other/Unspecified"
+        ]
+      },
+      {
+        "mapped_trait": "size",
+        "disease_trait": "Body size (confirmatory factor analysis Factor 21)",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 43.69897000433602,
+        "pubmed": "38965376",
+        "author": "Carey CE",
+        "date": "2024-07-04",
+        "study_acc": "GCST90309355",
+        "cohorts": [
+          "EUR",
+          "UKB"
+        ]
+      },
+      {
+        "mapped_trait": "fat pad mass",
+        "disease_trait": "Trunk fat mass (UKB data field 23128)",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.026538732,
+        "ci": "[0.023-0.031] unit increase",
+        "raf": 0.4090606,
+        "mlogp": 43.39794000867204,
+        "pubmed": "39789286",
+        "author": "Loya H",
+        "date": "2025-01-09",
+        "study_acc": "GCST90468180",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "aspartate aminotransferase measurement, low density lipoprotein triglyceride measurement, serum alanine aminotransferase amount, body fat percentage, high density lipoprotein cholesterol measurement, sex hormone-binding globulin measurement",
+        "disease_trait": "Metabolic biomarkers (multivariate analysis)",
+        "risk_allele": "C",
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "missing_effect",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": 0.41,
+        "mlogp": 35.52287874528034,
+        "pubmed": "33980691",
+        "author": "Martin S",
+        "date": "2021-05-12",
+        "study_acc": "GCST90038594",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "body fat percentage",
+        "disease_trait": "Body fat percentage",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.019,
+        "ci": "% increase",
+        "raf": 0.41,
+        "mlogp": 34.52287874528034,
+        "pubmed": "33980691",
+        "author": "Martin S",
+        "date": "2021-05-12",
+        "study_acc": "GCST90020232",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "body weight",
+        "disease_trait": "What is your weight? (pounds, inv-normal transformed)",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.03377,
+        "ci": "[0.028-0.04] unit decrease",
+        "raf": 0.592,
+        "mlogp": 26.045757490560675,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90476469",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      {
+        "mapped_trait": "BMI-adjusted waist circumference",
+        "disease_trait": "Waist circumference adjusted for body mass index",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.0312084,
+        "ci": "[0.025-0.037] unit increase",
+        "raf": null,
+        "mlogp": 22.69897000433602,
+        "pubmed": "34021172",
+        "author": "Christakoudi S",
+        "date": "2021-05-21",
+        "study_acc": "GCST012226",
+        "cohorts": [
+          "UKB"
+        ]
+      },
+      {
+        "mapped_trait": "sexual dimorphism measurement",
+        "disease_trait": "Multi-trait sex score",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 22.0,
+        "pubmed": "37277458",
+        "author": "Vosberg DE",
+        "date": "2023-06-05",
+        "study_acc": "GCST90270116",
+        "cohorts": [
+          "EUR",
+          "UKB"
+        ]
+      },
+      {
+        "mapped_trait": "carpal tunnel syndrome",
+        "disease_trait": "Carpal tunnel syndrome",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "or_lt_1",
+        "or_beta": 0.93417,
+        "ci": "nan",
+        "raf": 0.388,
+        "mlogp": 20.154901959985743,
+        "pubmed": "35332129",
+        "author": "Skuladottir AT",
+        "date": "2022-03-24",
+        "study_acc": "GCST90104786",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "aortic stenosis",
+        "disease_trait": "Aortic stenosis",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "or_gt_1",
+        "or_beta": 1.05,
+        "ci": "[1.04-1.07]",
+        "raf": 0.235901,
+        "mlogp": 20.154901959985743,
+        "pubmed": "41419686",
+        "author": "Small AM",
+        "date": "2025-12-19",
+        "study_acc": "GCST90837544",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "mammographic density measurement",
+        "disease_trait": "Mammographic density (dense area)",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.08,
+        "ci": "[0.062-0.098] unit decrease",
+        "raf": null,
+        "mlogp": 19.154901959985743,
+        "pubmed": "33037222",
+        "author": "Sieh W",
+        "date": "2020-10-09",
+        "study_acc": "GCST90011731",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "hip circumference",
+        "disease_trait": "Hip circumference (UKB data field 49)",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.017243434,
+        "ci": "[0.013-0.021] unit increase",
+        "raf": 0.4090606,
+        "mlogp": 18.522878745280337,
+        "pubmed": "39789286",
+        "author": "Loya H",
+        "date": "2025-01-09",
+        "study_acc": "GCST90468170",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "white matter microstructure measurement",
+        "disease_trait": "Unsupervised deep imaging phenotypes (UDIP-FA)",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 18.0,
+        "pubmed": "42236496",
+        "author": "Zhao X",
+        "date": "2026-06-03",
+        "study_acc": "GCST90860937",
+        "cohorts": [
+          "Other/Unspecified"
+        ]
+      },
+      {
+        "mapped_trait": "cardiovascular measurement",
+        "disease_trait": "Aortic valve mean gradient (MTAG)",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.038217776,
+        "ci": "[0.03-0.047] unit decrease",
+        "raf": 0.597589,
+        "mlogp": 18.0,
+        "pubmed": "41419685",
+        "author": "Kany S",
+        "date": "2025-12-19",
+        "study_acc": "GCST90651072",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "cerebral cortex area attribute",
+        "disease_trait": "Cortical surface area",
+        "risk_allele": "C",
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "missing_effect",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": 0.4109,
+        "mlogp": 17.0,
+        "pubmed": "34560273",
+        "author": "Shadrin AA",
+        "date": "2021-09-21",
+        "study_acc": "GCST90091060",
+        "cohorts": [
+          "Other/Unspecified"
+        ]
+      },
+      {
+        "mapped_trait": "vital capacity",
+        "disease_trait": "FVC",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 16.69897000433602,
+        "pubmed": "36641522",
+        "author": "Sinkala M",
+        "date": "2023-01-14",
+        "study_acc": "GCST90270083",
+        "cohorts": [
+          "AFR",
+          "EUR",
+          "UKB"
+        ]
+      },
+      {
+        "mapped_trait": "anthropometric measurement",
+        "disease_trait": "Head length to leg length ratio",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": 0.000977867,
+        "ci": "[0.00075-0.0012] unit decrease",
+        "raf": null,
+        "mlogp": 16.69897000433602,
+        "pubmed": "41444482",
+        "author": "Shi W",
+        "date": "2025-12-24",
+        "study_acc": "GCST90702451",
+        "cohorts": [
+          "Other/Unspecified"
+        ]
+      },
+      {
+        "mapped_trait": "infant body height",
+        "disease_trait": "Infant length",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.087,
+        "ci": "[0.065-0.109] unit increase",
+        "raf": 0.34,
+        "mlogp": 15.69897000433602,
+        "pubmed": "25281659",
+        "author": "van der Valk RJ",
+        "date": "2014-10-03",
+        "study_acc": "GCST002646",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "pulmonary artery root diameter",
+        "disease_trait": "Pulmonary root diameter (body surface area-indexed)",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.057,
+        "ci": "[0.043-0.071] unit increase",
+        "raf": 0.597,
+        "mlogp": 15.397940008672036,
+        "pubmed": "35697867",
+        "author": "Pirruccello JP",
+        "date": "2022-06-13",
+        "study_acc": "GCST90133346",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "spinal stenosis",
+        "disease_trait": "Spinal stenosis (PheCode 720)",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.0596,
+        "ci": "[0.044-0.075] unit increase",
+        "raf": 0.6664,
+        "mlogp": 15.0,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90480507",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR",
+          "MVP"
+        ]
+      },
+      {
+        "mapped_trait": "breast carcinoma",
+        "disease_trait": "Breast cancer",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.0497,
+        "ci": "[0.037-0.062] unit increase",
+        "raf": 0.3998,
+        "mlogp": 14.0,
+        "pubmed": "29059683",
+        "author": "Michailidou K",
+        "date": "2017-10-23",
+        "study_acc": "GCST004988",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "BMI-adjusted waist circumference, physical activity measurement",
+        "disease_trait": "Waist circumference adjusted for BMI (joint analysis main effects and physical activity interaction)",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": 0.3752999999999999,
+        "mlogp": 13.221848749616356,
+        "pubmed": "28448500",
+        "author": "Graff M",
+        "date": "2017-04-27",
+        "study_acc": "GCST004563",
+        "cohorts": [
+          "AFR",
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "brain attribute",
+        "disease_trait": "Whole brain restricted isotropic diffusion (multivariate analysis)",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 13.221848749616356,
+        "pubmed": "35505052",
+        "author": "Fan CC",
+        "date": "2022-05-03",
+        "study_acc": "GCST90131904",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "balding measurement",
+        "disease_trait": "Male-pattern baldness",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.0224587,
+        "ci": "[0.016-0.029] unit decrease",
+        "raf": 0.407109,
+        "mlogp": 12.397940008672036,
+        "pubmed": "30573740",
+        "author": "Yap CX",
+        "date": "2018-12-20",
+        "study_acc": "GCST007020",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "open-angle glaucoma",
+        "disease_trait": "Primary open angle glaucoma (PheCode 365.11)",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.07299,
+        "ci": "[0.052-0.094] unit increase",
+        "raf": 0.666,
+        "mlogp": 12.221848749616356,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90480066",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR",
+          "MVP"
+        ]
+      },
+      {
+        "mapped_trait": "lumbar spinal stenosis",
+        "disease_trait": "Spinal stenosis of lumbar region (PheCode 720.1)",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.05967,
+        "ci": "[0.042-0.077] unit increase",
+        "raf": 0.5917,
+        "mlogp": 12.154901959985745,
+        "pubmed": "39024449",
+        "author": "Verma A",
+        "date": "2024-07-19",
+        "study_acc": "GCST90476234",
+        "cohorts": [
+          "EUR",
+          "MVP"
+        ]
+      },
+      {
+        "mapped_trait": "dense area measurement",
+        "disease_trait": "Mammographic density (dense area)",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 6.772,
+        "ci": "z score decrease",
+        "raf": 0.369,
+        "mlogp": 11.0,
+        "pubmed": "35414113",
+        "author": "Chen H",
+        "date": "2022-04-12",
+        "study_acc": "GCST90128530",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "comparative body size at age 10, self-reported",
+        "disease_trait": "Body size at age 10",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.0095816,
+        "ci": "[0.0068-0.0124] unit increase",
+        "raf": 0.593282,
+        "mlogp": 10.69897000433602,
+        "pubmed": "32376654",
+        "author": "Richardson TG",
+        "date": "2020-05-06",
+        "study_acc": "GCST010989",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "mammographic density percentage",
+        "disease_trait": "Percent mammographic density",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.049,
+        "ci": "[0.035-0.063] unit decrease",
+        "raf": null,
+        "mlogp": 10.69897000433602,
+        "pubmed": "33037222",
+        "author": "Sieh W",
+        "date": "2020-10-09",
+        "study_acc": "GCST90011733",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "adolescent idiopathic scoliosis",
+        "disease_trait": "Adolescent idiopathic scoliosis",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "or_gt_1",
+        "or_beta": 1.17,
+        "ci": "[1.11-1.23]",
+        "raf": 0.21,
+        "mlogp": 9.69897000433602,
+        "pubmed": "31417091",
+        "author": "Kou I",
+        "date": "2019-08-15",
+        "study_acc": "GCST008789",
+        "cohorts": [
+          "EAS",
+          "EastAsian/BBJ"
+        ]
+      },
+      {
+        "mapped_trait": "appendicular lean mass",
+        "disease_trait": "Appendicular lean mass",
+        "risk_allele": "C",
+        "raw_dir": -1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.042792,
+        "ci": "[0.029-0.056] unit decrease",
+        "raf": 0.405619,
+        "mlogp": 9.522878745280336,
+        "pubmed": "31761296",
+        "author": "Hernandez Cordero AI",
+        "date": "2019-11-21",
+        "study_acc": "GCST009577",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "breast cancer, waist-hip ratio",
+        "disease_trait": "Waist-to-hip ratio or breast cancer (pleiotropy)",
+        "risk_allele": null,
+        "raw_dir": 0,
+        "dir_for_C_allele": 0,
+        "dir_basis": "non_snv_or_unknown",
+        "or_beta": null,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 9.522878745280336,
+        "pubmed": "40874817",
+        "author": "Wang S",
+        "date": "2025-07-01",
+        "study_acc": "GCST90693325",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "pulmonary artery diameter",
+        "disease_trait": "Proximal pulmonary artery diameter during systole (body surface area-indexed)",
+        "risk_allele": "T",
+        "raw_dir": 1,
+        "dir_for_C_allele": -1,
+        "dir_basis": "beta_increase",
+        "or_beta": 0.043,
+        "ci": "[0.029-0.057] unit increase",
+        "raf": 0.597,
+        "mlogp": 8.522878745280337,
+        "pubmed": "35697867",
+        "author": "Pirruccello JP",
+        "date": "2022-06-13",
+        "study_acc": "GCST90133347",
+        "cohorts": [
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "gluteofemoral adipose tissue measurement",
+        "disease_trait": "Gluteofemoral adipose tissue volumes (adjusted for BMI and height)",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "beta_decrease",
+        "or_beta": 0.039,
+        "ci": "[0.025-0.053] unit decrease",
+        "raf": 0.596,
+        "mlogp": 7.698970004336019,
+        "pubmed": "35773277",
+        "author": "Agrawal S",
+        "date": "2022-06-30",
+        "study_acc": "GCST90205205",
+        "cohorts": [
+          "AFR",
+          "EAS",
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "chronic obstructive pulmonary disease",
+        "disease_trait": "Chronic obstructive pulmonary disease",
+        "risk_allele": "C",
+        "raw_dir": 1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "or_gt_1",
+        "or_beta": 1.06,
+        "ci": "[1.03 -1.08]",
+        "raf": 0.4,
+        "mlogp": 7.096910013008056,
+        "pubmed": "33909500",
+        "author": "Moll M",
+        "date": "2021-04-28",
+        "study_acc": "GCST011766",
+        "cohorts": [
+          "AFR",
+          "AMR",
+          "EAS",
+          "EUR"
+        ]
+      },
+      {
+        "mapped_trait": "breast cancer",
+        "disease_trait": "Breast cancer",
+        "risk_allele": "T",
+        "raw_dir": -1,
+        "dir_for_C_allele": 1,
+        "dir_basis": "or_lt_1",
+        "or_beta": 0.9448,
+        "ci": "nan",
+        "raf": null,
+        "mlogp": 6.301029995663981,
+        "pubmed": "32887889",
+        "author": "Rashkin SR",
+        "date": "2020-09-04",
+        "study_acc": "GCST90011804",
+        "cohorts": [
+          "EUR"
+        ]
+      }
+    ]
+  },
+  "mtmr11_aortic_stenosis_uniqueness": {
+    "carpal tunnel syndrome": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      }
+    ],
+    "spinal stenosis": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      }
+    ],
+    "lumbar spinal stenosis": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs13107325",
+        "gene": "SLC39A8",
+        "rel": "OPP"
+      }
+    ],
+    "open-angle glaucoma": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs7137828",
+        "gene": "ATXN2",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs754458",
+        "gene": "LTBP2 - AREL1",
+        "rel": "OPP"
+      }
+    ],
+    "mammographic density measurement": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      }
+    ],
+    "pulmonary artery root diameter": [
+      {
+        "snp": "rs10770612",
+        "gene": "TCP1P3 - LINC02468",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs7543130",
+        "gene": "LINC01708",
+        "rel": "SAME"
+      },
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs12430162",
+        "gene": "CDK8 - WASF3",
+        "rel": "OPP"
+      }
+    ],
+    "breast carcinoma": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "SAME"
+      },
+      {
+        "snp": "rs11135046",
+        "gene": "EBF1",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs12332693",
+        "gene": "EBF1",
+        "rel": "OPP"
+      },
+      {
+        "snp": "rs4742903",
+        "gene": "SMC2",
+        "rel": "SAME"
+      }
+    ],
+    "adolescent idiopathic scoliosis": [
+      {
+        "snp": "rs11205303",
+        "gene": "MTMR11",
+        "rel": "SAME"
+      }
+    ]
+  },
+  "height_benchmark_vs_mtmr11": {
+    "aortic stenosis": {
+      "n_1mb_loci": 20,
+      "height_inc_raises_trait": 8,
+      "height_inc_lowers_trait": 12,
+      "binom_p": 0.5034446716308594,
+      "rs11205303_rel": "SAME"
+    },
+    "carpal tunnel syndrome": {
+      "n_1mb_loci": 11,
+      "height_inc_raises_trait": 1,
+      "height_inc_lowers_trait": 10,
+      "binom_p": 0.01171875,
+      "rs11205303_rel": "OPP"
+    },
+    "spinal stenosis": {
+      "n_1mb_loci": 3,
+      "height_inc_raises_trait": 0,
+      "height_inc_lowers_trait": 3,
+      "binom_p": 0.25,
+      "rs11205303_rel": null
+    },
+    "lumbar spinal stenosis": {
+      "n_1mb_loci": 3,
+      "height_inc_raises_trait": 2,
+      "height_inc_lowers_trait": 1,
+      "binom_p": 1.0,
+      "rs11205303_rel": "OPP"
+    },
+    "open-angle glaucoma": {
+      "n_1mb_loci": 21,
+      "height_inc_raises_trait": 9,
+      "height_inc_lowers_trait": 12,
+      "binom_p": 0.6636238098144531,
+      "rs11205303_rel": "OPP"
+    },
+    "mammographic density measurement": {
+      "n_1mb_loci": 1,
+      "height_inc_raises_trait": 0,
+      "height_inc_lowers_trait": 1,
+      "binom_p": 1.0,
+      "rs11205303_rel": "OPP"
+    },
+    "pulmonary artery root diameter": {
+      "n_1mb_loci": 3,
+      "height_inc_raises_trait": 2,
+      "height_inc_lowers_trait": 1,
+      "binom_p": 1.0,
+      "rs11205303_rel": "OPP"
+    },
+    "breast carcinoma": {
+      "n_1mb_loci": 12,
+      "height_inc_raises_trait": 9,
+      "height_inc_lowers_trait": 3,
+      "binom_p": 0.14599609375,
+      "rs11205303_rel": "SAME"
+    },
+    "adolescent idiopathic scoliosis": {
+      "n_1mb_loci": 2,
+      "height_inc_raises_trait": 2,
+      "height_inc_lowers_trait": 0,
+      "binom_p": 0.5,
+      "rs11205303_rel": "SAME"
+    },
+    "appendicular lean mass": {
+      "n_1mb_loci": 238,
+      "height_inc_raises_trait": 233,
+      "height_inc_lowers_trait": 5,
+      "binom_p": 2.822080869022706e-62,
+      "rs11205303_rel": "OPP"
+    },
+    "body fat percentage": {
+      "n_1mb_loci": 84,
+      "height_inc_raises_trait": 72,
+      "height_inc_lowers_trait": 12,
+      "binom_p": 1.3932285101509037e-11,
+      "rs11205303_rel": "SAME"
+    },
+    "atrial fibrillation": {
+      "n_1mb_loci": 50,
+      "height_inc_raises_trait": 43,
+      "height_inc_lowers_trait": 7,
+      "binom_p": 2.098677427397888e-07,
+      "rs11205303_rel": null
+    }
+  },
+  "catalog_wide_antagonistic_pairs": [
+    {
+      "disease_1": "Myopia",
+      "disease_2": "refractive error",
+      "n_loci": 21,
+      "antag": 21,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 4.76837158203125e-07,
+      "loci": [
+        {
+          "locus": "6:129Mb",
+          "snp": "rs12193446",
+          "gene": "LAMA2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:72Mb",
+          "snp": "rs7744813",
+          "gene": "KCNQ5",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "15:34Mb",
+          "snp": "rs634990",
+          "gene": "LINC02252 - GJD2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:55Mb",
+          "snp": "rs3138142",
+          "gene": "RDH5",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:232Mb",
+          "snp": "rs1550094",
+          "gene": "PRSS56",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:40Mb",
+          "snp": "rs11606250",
+          "gene": "LRRC4C",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:6Mb",
+          "snp": "rs5442",
+          "gene": "CDCA3, GNB3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:219Mb",
+          "snp": "rs12028838",
+          "gene": "LYPLAL1-AS1 - ZC3H11B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:200Mb",
+          "snp": "rs2790110",
+          "gene": "LINC00862",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:48Mb",
+          "snp": "rs1367023",
+          "gene": "FRMPD2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "9:74Mb",
+          "snp": "rs7042950",
+          "gene": "RORB",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:59Mb",
+          "snp": "rs10089517",
+          "gene": "TOX-DT - RNA5SP267",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "9:18Mb",
+          "snp": "rs1340044",
+          "gene": "ADAMTSL1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:40Mb",
+          "snp": "rs16890057",
+          "gene": "ZMAT4",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:58Mb",
+          "snp": "rs67362351",
+          "gene": "BICC1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "17:56Mb",
+          "snp": "rs1963456",
+          "gene": "NOG - C17orf67",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:77Mb",
+          "snp": "rs11002137",
+          "gene": "KCNMA1-AS3, KCNMA1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:41Mb",
+          "snp": "rs6680922",
+          "gene": "HIVEP3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:158Mb",
+          "snp": "rs34536198",
+          "gene": "KIRREL1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:8Mb",
+          "snp": "rs502410",
+          "gene": "LMCD1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "18:49Mb",
+          "snp": "rs12965607",
+          "gene": "MYO5B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "Myopia",
+      "disease_2": "hyperopia",
+      "n_loci": 12,
+      "antag": 12,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.000244140625,
+      "loci": [
+        {
+          "locus": "6:72Mb",
+          "snp": "rs7744813",
+          "gene": "KCNQ5",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:129Mb",
+          "snp": "rs12193446",
+          "gene": "LAMA2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:55Mb",
+          "snp": "rs3138142",
+          "gene": "RDH5",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "15:34Mb",
+          "snp": "rs634990",
+          "gene": "LINC02252 - GJD2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:40Mb",
+          "snp": "rs11606250",
+          "gene": "LRRC4C",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "13:100Mb",
+          "snp": "rs724154",
+          "gene": "LINC00554 - NDUFA12P1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:59Mb",
+          "snp": "rs10089517",
+          "gene": "TOX-DT - RNA5SP267",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:232Mb",
+          "snp": "rs1550094",
+          "gene": "PRSS56",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:58Mb",
+          "snp": "rs11594240",
+          "gene": "BICC1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "9:18Mb",
+          "snp": "rs1340044",
+          "gene": "ADAMTSL1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:6Mb",
+          "snp": "rs5442",
+          "gene": "CDCA3, GNB3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "17:56Mb",
+          "snp": "rs8075811",
+          "gene": "NOG - C17orf67",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "alopecia",
+      "disease_2": "androgenetic alopecia",
+      "n_loci": 27,
+      "antag": 22,
+      "conc": 5,
+      "antag_pct": 81.5,
+      "binom_p_one_sided": 0.0007568597793579102,
+      "loci": [
+        {
+          "locus": "X:67Mb",
+          "snp": "rs2497938",
+          "gene": "RNU6-394P - AR",
+          "rel": "CONC"
+        },
+        {
+          "locus": "7:18Mb",
+          "snp": "rs71530654",
+          "gene": "HDAC9",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:10Mb",
+          "snp": "rs7542354",
+          "gene": "CIROZ",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:22Mb",
+          "snp": "rs6047844",
+          "gene": "LINC01432",
+          "rel": "CONC"
+        },
+        {
+          "locus": "X:68Mb",
+          "snp": "rs7061504",
+          "gene": "OPHN1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:31Mb",
+          "snp": "rs13021718",
+          "gene": "DPY30, MEMO1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "18:45Mb",
+          "snp": "rs8085664",
+          "gene": "SLC14A2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:69Mb",
+          "snp": "rs4718886",
+          "gene": "RNU6-229P - Y_RNA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:76Mb",
+          "snp": "rs11593840",
+          "gene": "LRMDA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:139Mb",
+          "snp": "rs7642536",
+          "gene": "MRPS22",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "21:34Mb",
+          "snp": "rs68088846",
+          "gene": "RUNX1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:124Mb",
+          "snp": "rs3781452",
+          "gene": "FAM53B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:26Mb",
+          "snp": "rs7974900",
+          "gene": "SSPN-AS1, SSPN",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:218Mb",
+          "snp": "rs7349332",
+          "gene": "WNT10A",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:21Mb",
+          "snp": "rs2180439",
+          "gene": "RPL41P1 - LINC01432",
+          "rel": "CONC"
+        },
+        {
+          "locus": "15:69Mb",
+          "snp": "rs12902958",
+          "gene": "DRAIC",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:176Mb",
+          "snp": "rs71421546",
+          "gene": "HOXD-AS2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:105Mb",
+          "snp": "rs12214131",
+          "gene": "LINC02836 - RN7SKP211",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "X:8Mb",
+          "snp": "rs5934505",
+          "gene": "LINC03114 - NOLC1P1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:126Mb",
+          "snp": "rs35892873",
+          "gene": "KLF15",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:238Mb",
+          "snp": "rs9287638",
+          "gene": "LINC01937 - TWIST2",
+          "rel": "CONC"
+        },
+        {
+          "locus": "1:50Mb",
+          "snp": "rs10888690",
+          "gene": "FAF1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "17:45Mb",
+          "snp": "rs12373124",
+          "gene": "MAPT-AS1, SPPL2C",
+          "rel": "CONC"
+        },
+        {
+          "locus": "2:173Mb",
+          "snp": "rs13405699",
+          "gene": "PPIAP66 - RPL5P7",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:6Mb",
+          "snp": "rs6752754",
+          "gene": "LINC01247 - LINC01824",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:131Mb",
+          "snp": "rs9719620",
+          "gene": "MKLN1, MKLN1-AS",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "hypothyroidism",
+      "disease_2": "nodular goiter",
+      "n_loci": 13,
+      "antag": 12,
+      "conc": 1,
+      "antag_pct": 92.3,
+      "binom_p_one_sided": 0.001708984375,
+      "loci": [
+        {
+          "locus": "14:36Mb",
+          "snp": "rs116909374",
+          "gene": "LINC00609 - MBIP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:8Mb",
+          "snp": "rs11277366",
+          "gene": "LINC02950",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "14:104Mb",
+          "snp": "rs12889167",
+          "gene": "SIVA1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:14Mb",
+          "snp": "rs30233",
+          "gene": "MIR193BHG",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:22Mb",
+          "snp": "rs1203925",
+          "gene": "LNCNEF - LINC01747",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:216Mb",
+          "snp": "rs6754506",
+          "gene": "TESHL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "5:77Mb",
+          "snp": "rs6885099",
+          "gene": "PDE8B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:1Mb",
+          "snp": "rs11675342",
+          "gene": "TPO",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:194Mb",
+          "snp": "rs4578973",
+          "gene": "LINC00887",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:23Mb",
+          "snp": "rs56009477",
+          "gene": "ENTPD4-DT - SLC25A37",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:46Mb",
+          "snp": "rs700750",
+          "gene": "HMGN1P19 - EPS15P1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "9:97Mb",
+          "snp": "rs925489",
+          "gene": "PTCSC2",
+          "rel": "CONC"
+        },
+        {
+          "locus": "14:93Mb",
+          "snp": "rs35332045",
+          "gene": "ITPK1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "hypothyroidism",
+      "disease_2": "skin cancer",
+      "n_loci": 7,
+      "antag": 7,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.0078125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10425559",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706778",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "dilated cardiomyopathy",
+      "disease_2": "hypertrophic cardiomyopathy",
+      "n_loci": 7,
+      "antag": 7,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.0078125,
+      "loci": [
+        {
+          "locus": "10:119Mb",
+          "snp": "rs2234962",
+          "gene": "BAG3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:36Mb",
+          "snp": "rs3176326",
+          "gene": "CDKN1A",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "22:23Mb",
+          "snp": "rs2186370",
+          "gene": "SMARCB1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "21:29Mb",
+          "snp": "rs62222424",
+          "gene": "MAP3K7CL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:124Mb",
+          "snp": "rs7461129",
+          "gene": "LINC00964",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "17:66Mb",
+          "snp": "rs9892651",
+          "gene": "PRKCA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:29Mb",
+          "snp": "rs2182400",
+          "gene": "SVIL-AS1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "Hashimoto thyroiditis",
+      "disease_2": "skin cancer",
+      "n_loci": 6,
+      "antag": 6,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.015625,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10424978",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706778",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "corneal resistance factor",
+      "disease_2": "keratoconus",
+      "n_loci": 6,
+      "antag": 6,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.015625,
+      "loci": [
+        {
+          "locus": "21:45Mb",
+          "snp": "rs142493024",
+          "gene": "COL6A1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "17:19Mb",
+          "snp": "rs4646785",
+          "gene": "ALDH3A1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "9:134Mb",
+          "snp": "rs943423",
+          "gene": "RXRA - COL5A1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "13:40Mb",
+          "snp": "rs2721051",
+          "gene": "LINC00598 - FOXO1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:169Mb",
+          "snp": "rs1200108",
+          "gene": "LINC00970",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "12:51Mb",
+          "snp": "rs3782473",
+          "gene": "GALNT6",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "hypothyroidism",
+      "disease_2": "thyroid gland carcinoma",
+      "n_loci": 6,
+      "antag": 6,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.015625,
+      "loci": [
+        {
+          "locus": "9:97Mb",
+          "snp": "rs1588635",
+          "gene": "PTCSC2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:8Mb",
+          "snp": "rs11277366",
+          "gene": "LINC02950",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "14:36Mb",
+          "snp": "rs116909374",
+          "gene": "LINC00609 - MBIP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:107Mb",
+          "snp": "rs78495697",
+          "gene": "VAV3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:79Mb",
+          "snp": "rs73575083",
+          "gene": "LINC01229, MAFTRR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:19Mb",
+          "snp": "rs10917477",
+          "gene": "MICOS10",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "heart failure",
+      "disease_2": "hypertrophic cardiomyopathy",
+      "n_loci": 6,
+      "antag": 6,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.015625,
+      "loci": [
+        {
+          "locus": "6:36Mb",
+          "snp": "rs3176326",
+          "gene": "CDKN1A",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:73Mb",
+          "snp": "rs2177843",
+          "gene": "SYNPO2L, SYNPO2L-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:119Mb",
+          "snp": "rs17617337",
+          "gene": "BAG3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "22:23Mb",
+          "snp": "rs2186370",
+          "gene": "SMARCB1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "5:139Mb",
+          "snp": "rs11748963",
+          "gene": "PROB1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:236Mb",
+          "snp": "rs547048",
+          "gene": "HEATR1 - ACTN2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "cutaneous melanoma",
+      "disease_2": "hypothyroidism",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10424978",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "hypothyroidism",
+      "disease_2": "keratinocyte carcinoma",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10424978",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs6679677",
+          "gene": "PHTF1 - RSBN1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:64Mb",
+          "snp": "rs663743",
+          "gene": "CCDC88B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "hypothyroidism",
+      "disease_2": "skin neoplasm",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:64Mb",
+          "snp": "rs479777",
+          "gene": "PRDX5 - CCDC88B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10424978",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "Graves disease",
+      "disease_2": "skin cancer",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs6679677",
+          "gene": "PHTF1 - RSBN1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:4Mb",
+          "snp": "rs10425559",
+          "gene": "TICAM1 - PLIN3-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "rheumatoid arthritis",
+      "disease_2": "skin cancer",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "2:203Mb",
+          "snp": "rs3087243",
+          "gene": "CTLA4 - ICOS",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:6Mb",
+          "snp": "rs706778",
+          "gene": "IL2RA",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:95Mb",
+          "snp": "rs4409785",
+          "gene": "LNCRNA-IUR - FAM76B",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:90Mb",
+          "snp": "rs72928038",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "Hashimoto thyroiditis",
+      "disease_2": "nodular goiter",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "14:36Mb",
+          "snp": "rs116909374",
+          "gene": "LINC00609 - MBIP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:8Mb",
+          "snp": "rs2980769",
+          "gene": "LINC02950 - RN7SL178P",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "2:1Mb",
+          "snp": "rs11675342",
+          "gene": "TPO",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:19Mb",
+          "snp": "rs10799824",
+          "gene": "MICOS10",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "14:93Mb",
+          "snp": "rs35332045",
+          "gene": "ITPK1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "chronic rhinosinusitis with nasal polyps",
+      "disease_2": "nasal cavity polyp",
+      "n_loci": 5,
+      "antag": 5,
+      "conc": 0,
+      "antag_pct": 100.0,
+      "binom_p_one_sided": 0.03125,
+      "loci": [
+        {
+          "locus": "6:90Mb",
+          "snp": "rs62408224",
+          "gene": "BACH2",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "6:0Mb",
+          "snp": "rs1050979",
+          "gene": "IRF4",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:62Mb",
+          "snp": "rs10995258",
+          "gene": "LINC02929",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "22:19Mb",
+          "snp": "rs1978060",
+          "gene": "TBX1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "19:1Mb",
+          "snp": "rs4807542",
+          "gene": "GPX4",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "electrocardiography",
+      "disease_2": "hypertrophic cardiomyopathy",
+      "n_loci": 8,
+      "antag": 7,
+      "conc": 1,
+      "antag_pct": 87.5,
+      "binom_p_one_sided": 0.03515625,
+      "loci": [
+        {
+          "locus": "10:119Mb",
+          "snp": "rs2234962",
+          "gene": "BAG3",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "10:73Mb",
+          "snp": "rs2177843",
+          "gene": "SYNPO2L, SYNPO2L-AS1",
+          "rel": "CONC"
+        },
+        {
+          "locus": "12:114Mb",
+          "snp": "rs7301677",
+          "gene": "TBX3-AS1 - UBA52P7",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:2Mb",
+          "snp": "rs2503715",
+          "gene": "FAAP20",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "22:23Mb",
+          "snp": "rs2186370",
+          "gene": "SMARCB1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "5:139Mb",
+          "snp": "rs11748963",
+          "gene": "PROB1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:14Mb",
+          "snp": "rs4685090",
+          "gene": "LSM3 - LINC01267",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "3:172Mb",
+          "snp": "rs4894803",
+          "gene": "FNDC3B",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "actinic keratosis",
+      "disease_2": "vitiligo",
+      "n_loci": 6,
+      "antag": 5,
+      "conc": 1,
+      "antag_pct": 83.3,
+      "binom_p_one_sided": 0.109375,
+      "loci": [
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:89Mb",
+          "snp": "rs1126809",
+          "gene": "TYR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:89Mb",
+          "snp": "rs4268748",
+          "gene": "DEF8",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:34Mb",
+          "snp": "rs6059655",
+          "gene": "RALY",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs6679677",
+          "gene": "PHTF1 - RSBN1",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "seborrheic keratosis",
+      "disease_2": "vitiligo",
+      "n_loci": 6,
+      "antag": 5,
+      "conc": 1,
+      "antag_pct": 83.3,
+      "binom_p_one_sided": 0.109375,
+      "loci": [
+        {
+          "locus": "6:0Mb",
+          "snp": "rs12203592",
+          "gene": "IRF4",
+          "rel": "CONC"
+        },
+        {
+          "locus": "11:89Mb",
+          "snp": "rs1126809",
+          "gene": "TYR",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "16:89Mb",
+          "snp": "rs4268748",
+          "gene": "DEF8",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:34Mb",
+          "snp": "rs6059655",
+          "gene": "RALY",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "1:113Mb",
+          "snp": "rs2476601",
+          "gene": "PTPN22, AP4B1-AS1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "7:29Mb",
+          "snp": "rs117744081",
+          "gene": "CPVL",
+          "rel": "ANTAG"
+        }
+      ]
+    },
+    {
+      "disease_1": "kit ligand amount",
+      "disease_2": "metabolic syndrome",
+      "n_loci": 6,
+      "antag": 5,
+      "conc": 1,
+      "antag_pct": 83.3,
+      "binom_p_one_sided": 0.109375,
+      "loci": [
+        {
+          "locus": "16:56Mb",
+          "snp": "rs247617",
+          "gene": "HERPUD1 - CETP",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "8:125Mb",
+          "snp": "rs2980888",
+          "gene": "TRIB1AL",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "15:43Mb",
+          "snp": "rs139974673",
+          "gene": "CATSPER2P1, CATSPER2P1",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "20:44Mb",
+          "snp": "rs1800961",
+          "gene": "HNF4A",
+          "rel": "ANTAG"
+        },
+        {
+          "locus": "11:61Mb",
+          "snp": "rs174564",
+          "gene": "FADS2, FADS1",
+          "rel": "CONC"
+        },
+        {
+          "locus": "9:104Mb",
+          "snp": "rs11789603",
+          "gene": "ABCA1",
+          "rel": "ANTAG"
+        }
+      ]
+    }
+  ]
+}

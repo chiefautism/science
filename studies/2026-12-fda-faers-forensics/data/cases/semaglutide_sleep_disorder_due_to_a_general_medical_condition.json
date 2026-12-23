@@ -1,0 +1,122 @@
+{
+  "drug": "SEMAGLUTIDE",
+  "term": "SLEEP DISORDER DUE TO A GENERAL MEDICAL CONDITION",
+  "total_faers_cases": 109,
+  "sampled_cases": 100,
+  "yearly_trend": {
+    "2020": 10,
+    "2021": 19,
+    "2022": 19,
+    "2023": 30,
+    "2024": 13,
+    "2025": 2,
+    "2026": 16
+  },
+  "target_drug_role_in_sample": {
+    "Concomitant": 34,
+    "Primary_Suspect": 134
+  },
+  "sole_primary_suspect_cases": 0,
+  "sole_primary_suspect_pct": 0.0,
+  "seriousness": {
+    "serious_total": 98,
+    "seriousnesshospitalization": 19,
+    "seriousnessother": 98,
+    "seriousnessdeath": 1,
+    "seriousnesslifethreatening": 1
+  },
+  "reporter_qualification": {
+    "Other_HCP": 53,
+    "Physician": 19,
+    "Consumer": 27,
+    "Unknown": 1
+  },
+  "countries_top5": {
+    "CA": 91,
+    "Unknown": 5,
+    "US": 2,
+    "AU": 1,
+    "CN": 1
+  },
+  "sex_distribution": {
+    "Female": 83,
+    "Unknown": 8,
+    "Male": 9
+  },
+  "age_years": {
+    "n_with_age": 94,
+    "median": 51.0,
+    "min": 32.0,
+    "max": 74.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 130,
+    "Not_applicable": 1
+  },
+  "reaction_outcome": {
+    "Not_recovered": 60,
+    "Unknown": 39,
+    "Fatal": 1
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 100,
+    "WEIGHT": 1,
+    "PRODUCT USE IN UNAPPROVED INDICATION": 1,
+    "ECZEMA": 1
+  },
+  "top_co_suspect_drugs": {
+    "PREDNISONE": 285,
+    "MEPOLIZUMAB": 194,
+    "ALBUTEROL SULFATE": 182,
+    "ACETAMINOPHEN": 166,
+    "TIOTROPIUM BROMIDE": 141,
+    "PEDIAPRED": 129,
+    "MONTELUKAST SODIUM": 125,
+    "PREDNISOLONE SODIUM PHOSPHATE": 123,
+    "FLUOXETINE HYDROCHLORIDE": 121,
+    "FLUTICASONE PROPIONATE AND SALMETEROL XINAFOATE": 115
+  },
+  "top_concomitant_drugs": {
+    "FLUTICASONE PROPIONATE AND SALMETEROL XINAFOATE": 45,
+    "EPINEPHRINE": 26,
+    "ALBUTEROL SULFATE": 23,
+    "CETIRIZINE": 22,
+    "MONTELUKAST SODIUM": 19,
+    "CICLESONIDE": 18,
+    "AMLODIPINE": 18,
+    "FLUTICASONE FUROATE AND VILANTEROL TRIFENATATE": 17,
+    "QUETIAPINE FUMARATE": 12,
+    "DAPAGLIFLOZIN PROPANEDIOL\\METFORMIN HYDROCHLORIDE": 4
+  },
+  "top_co_reported_reactions": {
+    "Wheezing": 94,
+    "Dyspnoea": 94,
+    "Asthma": 92,
+    "Loss of personal independence in daily activities": 76,
+    "Productive cough": 52,
+    "Cough": 51,
+    "Nasopharyngitis": 51,
+    "Malaise": 51,
+    "Dyspnoea exertional": 51,
+    "Nasal congestion": 50,
+    "Stress": 49,
+    "Rales": 49
+  },
+  "sample_safetyreportids": [
+    "27168185",
+    "27009293",
+    "26973331",
+    "26929144",
+    "26930276",
+    "26798403",
+    "26797975",
+    "26522892",
+    "26461214",
+    "26386580",
+    "26346248",
+    "26340283",
+    "26326843",
+    "26327248",
+    "26312888"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "INTERCEPTED PRODUCT SELECTION ERROR",
+  "total_faers_cases": 606,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2022": 6,
+    "2024": 5,
+    "2025": 60,
+    "2026": 535
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 92,
+    "4": 5
+  },
+  "sole_primary_suspect_cases": 50,
+  "sole_primary_suspect_pct": 100.0,
+  "seriousness": {
+    "serious_total": 3,
+    "seriousnessother": 2,
+    "seriousnesshospitalization": 1
+  },
+  "reporter_qualification": {
+    "Consumer": 46,
+    "Other_HCP": 2,
+    "Physician": 1,
+    "Pharmacist": 1
+  },
+  "countries_top5": {
+    "US": 49,
+    "Unknown": 1
+  },
+  "sex_distribution": {
+    "Female": 31,
+    "Unknown": 11,
+    "Male": 8
+  },
+  "age_years": {
+    "n_with_age": 36,
+    "median": 52.0,
+    "min": 28.0,
+    "max": 75.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 91,
+    "Dose_not_changed": 2,
+    "Drug_withdrawn": 1,
+    "Dose_reduced": 3
+  },
+  "reaction_outcome": {
+    "Unknown": 50
+  },
+  "top_indications": {
+    "PRODUCT USED FOR UNKNOWN INDICATION": 34,
+    "WEIGHT CONTROL": 27,
+    "SLEEP APNOEA SYNDROME": 5,
+    "ESSENTIAL HYPERTENSION": 2,
+    "WEIGHT DECREASED": 1,
+    "BLOOD GLUCOSE INCREASED": 1
+  },
+  "top_co_suspect_drugs": {},
+  "top_concomitant_drugs": {
+    "SEMAGLUTIDE": 1,
+    "OMALIZUMAB": 1
+  },
+  "top_co_reported_reactions": {
+    "Nausea": 5,
+    "Diarrhoea": 3,
+    "Vomiting": 2,
+    "Dyspepsia": 1,
+    "Poor quality sleep": 1,
+    "Injection site pain": 1,
+    "Drug ineffective": 1,
+    "Off label use": 1,
+    "Suicide attempt": 1,
+    "Mental disorder": 1,
+    "Product dose omission issue": 1,
+    "Constipation": 1
+  },
+  "sample_safetyreportids": [
+    "27326287",
+    "27327740",
+    "27311213",
+    "27302837",
+    "27302941",
+    "27303250",
+    "27289030",
+    "27291318",
+    "27286621",
+    "27275761",
+    "27274527",
+    "27265509",
+    "27254686",
+    "27241071",
+    "27230960"
+  ]
+}

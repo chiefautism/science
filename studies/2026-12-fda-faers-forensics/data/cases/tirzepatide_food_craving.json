@@ -1,0 +1,110 @@
+{
+  "drug": "TIRZEPATIDE",
+  "term": "FOOD CRAVING",
+  "total_faers_cases": 794,
+  "sampled_cases": 50,
+  "yearly_trend": {
+    "2022": 4,
+    "2023": 66,
+    "2024": 96,
+    "2025": 215,
+    "2026": 413
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 126,
+    "Concomitant": 1
+  },
+  "sole_primary_suspect_cases": 49,
+  "sole_primary_suspect_pct": 98.0,
+  "seriousness": {
+    "serious_total": 6,
+    "seriousnesshospitalization": 2,
+    "seriousnessother": 4
+  },
+  "reporter_qualification": {
+    "Consumer": 48,
+    "Physician": 1,
+    "Other_HCP": 1
+  },
+  "countries_top5": {
+    "US": 47,
+    "GB": 1,
+    "Unknown": 1,
+    "AU": 1
+  },
+  "sex_distribution": {
+    "Female": 40,
+    "Unknown": 5,
+    "Male": 5
+  },
+  "age_years": {
+    "n_with_age": 20,
+    "median": 61.5,
+    "min": 41.0,
+    "max": 78.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 100,
+    "Dose_increased": 9,
+    "Dose_reduced": 5,
+    "Dose_not_changed": 12
+  },
+  "reaction_outcome": {
+    "Unknown": 44,
+    "Not_recovered": 4,
+    "Recovered": 1,
+    "Recovering": 1
+  },
+  "top_indications": {
+    "WEIGHT CONTROL": 53,
+    "PRODUCT USED FOR UNKNOWN INDICATION": 21,
+    "GLUCOSE TOLERANCE IMPAIRED": 6,
+    "DIABETES MELLITUS": 4,
+    "TYPE 2 DIABETES MELLITUS": 2,
+    "SLEEP APNOEA SYNDROME": 2,
+    "INFLAMMATION": 1,
+    "OBSTRUCTIVE SLEEP APNOEA SYNDROME": 1
+  },
+  "top_co_suspect_drugs": {
+    "KETOCONAZOLE": 6,
+    "CLOPIDOGREL": 1
+  },
+  "top_concomitant_drugs": {
+    "TERAZOSIN": 1,
+    "LISINOPRIL": 1,
+    "LABETALOL": 1,
+    "VALSARTAN": 1,
+    "CLONIDINE": 1
+  },
+  "top_co_reported_reactions": {
+    "Drug ineffective": 18,
+    "Weight increased": 11,
+    "Hunger": 11,
+    "Nausea": 6,
+    "Fatigue": 6,
+    "Incorrect dose administered": 5,
+    "Constipation": 5,
+    "Off label use": 4,
+    "Increased appetite": 3,
+    "Diarrhoea": 3,
+    "Abdominal pain upper": 3,
+    "Drug dose titration not performed": 2
+  },
+  "sample_safetyreportids": [
+    "27329656",
+    "27316270",
+    "27313123",
+    "27313215",
+    "27313362",
+    "27307682",
+    "27308559",
+    "27309547",
+    "27310587",
+    "27303084",
+    "27305657",
+    "27306083",
+    "27306421",
+    "27295874",
+    "27301116"
+  ]
+}

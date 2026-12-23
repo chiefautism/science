@@ -1,0 +1,280 @@
+{
+  "theorem_1_k_gonal_operad": {
+    "status": "PROVEN_TO_ALL_ORDERS",
+    "symbolic_cubic_A359984": "M**3*x**3 + 3*M**3*x**2 + 3*M**3*x + M**3 - 3*M**2*x**2 - 7*M**2*x - M**2 + 4*M*x - M + 1 = 0",
+    "combinatorial_brute_force_n1_to_5": [
+      {
+        "n": 1,
+        "all_covers_A324167": 1,
+        "no_singletons_A359984": 0,
+        "connected_covers_A113207": 1
+      },
+      {
+        "n": 2,
+        "all_covers_A324167": 2,
+        "no_singletons_A359984": 1,
+        "connected_covers_A113207": 1
+      },
+      {
+        "n": 3,
+        "all_covers_A324167": 9,
+        "no_singletons_A359984": 5,
+        "connected_covers_A113207": 5
+      },
+      {
+        "n": 4,
+        "all_covers_A324167": 67,
+        "no_singletons_A359984": 40,
+        "connected_covers_A113207": 38
+      },
+      {
+        "n": 5,
+        "all_covers_A324167": 633,
+        "no_singletons_A359984": 372,
+        "connected_covers_A113207": 347
+      }
+    ],
+    "terms_verified_exact": 55,
+    "oeis_verified_lengths": {
+      "A113207": 21,
+      "A324167": 22,
+      "A359984": 22,
+      "A324168": 22
+    },
+    "k_gonal_hierarchy": {
+      "3": {
+        "P_k_head": [
+          1,
+          3,
+          12,
+          55,
+          273,
+          1428,
+          7752,
+          43263,
+          246675,
+          1430715
+        ],
+        "M_k_c1_head": [
+          1,
+          1,
+          2,
+          7,
+          33,
+          181,
+          1083,
+          6854,
+          45111,
+          305629
+        ],
+        "M_k_c0_head": [
+          1,
+          0,
+          1,
+          3,
+          14,
+          70,
+          377,
+          2128,
+          12434,
+          74574
+        ],
+        "dominant_singularity_y0": "4/27",
+        "growth_rate_1_over_y0": 6.75
+      },
+      "4": {
+        "P_k_head": [
+          1,
+          4,
+          23,
+          156,
+          1162,
+          9192,
+          75819,
+          644908,
+          5616182,
+          49826712
+        ],
+        "M_k_c1_head": [
+          1,
+          1,
+          2,
+          8,
+          48,
+          352,
+          2880,
+          25216,
+          231168,
+          2190848
+        ],
+        "M_k_c0_head": [
+          1,
+          0,
+          1,
+          4,
+          25,
+          176,
+          1353,
+          11012,
+          93329,
+          815104
+        ],
+        "dominant_singularity_y0": "sqrt(3)/18",
+        "growth_rate_1_over_y0": 10.39230485
+      },
+      "5": {
+        "P_k_head": [
+          1,
+          5,
+          38,
+          347,
+          3507,
+          37788,
+          425490,
+          4947239,
+          58944743,
+          715930085
+        ],
+        "M_k_c1_head": [
+          1,
+          1,
+          2,
+          9,
+          67,
+          633,
+          6763,
+          77766,
+          938957,
+          11739033
+        ],
+        "M_k_c0_head": [
+          1,
+          0,
+          1,
+          5,
+          40,
+          372,
+          3815,
+          41652,
+          474980,
+          5591912
+        ],
+        "dominant_singularity_y0": "-20/243 + 14*sqrt(7)/243",
+        "growth_rate_1_over_y0": 14.26012959
+      },
+      "6": {
+        "P_k_head": [
+          1,
+          6,
+          57,
+          658,
+          8442,
+          115692,
+          1658505,
+          24565530,
+          372999198,
+          5774883348
+        ],
+        "M_k_c1_head": [
+          1,
+          1,
+          2,
+          10,
+          90,
+          1054,
+          14046,
+          201842,
+          3047922,
+          47674198
+        ],
+        "M_k_c0_head": [
+          1,
+          0,
+          1,
+          6,
+          59,
+          688,
+          8897,
+          122818,
+          1773239,
+          26451588
+        ],
+        "dominant_singularity_y0": "-35/216 + 13*sqrt(13)/216",
+        "growth_rate_1_over_y0": 18.1938148
+      },
+      "7": {
+        "P_k_head": [
+          1,
+          7,
+          80,
+          1119,
+          17437,
+          290532,
+          5066364,
+          91311055,
+          1687341227,
+          31797227631
+        ],
+        "M_k_c1_head": [
+          1,
+          1,
+          2,
+          11,
+          117,
+          1645,
+          26379,
+          456286,
+          8293923,
+          156156821
+        ],
+        "M_k_c0_head": [
+          1,
+          0,
+          1,
+          7,
+          82,
+          1154,
+          18069,
+          302432,
+          5297750,
+          95915362
+        ],
+        "dominant_singularity_y0": "-6/25 + 14*sqrt(21)/225",
+        "growth_rate_1_over_y0": 22.1542612
+      }
+    }
+  },
+  "theorem_2_fuss_catalan_collapse": {
+    "status": "PROVEN_TO_ALL_ORDERS",
+    "universal_y_of_g": "-(g - 1)*(c*g - c - g)/g**2",
+    "universal_discriminant": "-4*c*y + 1",
+    "terms_verified_exact": 55,
+    "a000260_55th_term_digits": 49,
+    "a022558_55th_term_digits": 45
+  },
+  "theorem_3_A220910_A393920": {
+    "status": "ALGEBRAIC_PROOF_OF_A220910_CUMULANTS_AND_21_OF_21_OEIS_MATCH_TO_A393920",
+    "exact_cubic": "F**3*y**2 + 11*F**2*y**2 + 2*F**2*y + 35*F*y**2 - 16*F*y + F + 25*y**2 - 2*y = 0",
+    "discriminant": "y**3*(y - 4)*(32*y - 3)**3",
+    "dominant_singularity": "3/32",
+    "exact_growth_rate": "32/3 = 10.6666666667...",
+    "asymptotic_formula": "(72*sqrt(5)/(125*sqrt(pi))) * (32/3)^n * n^(-5/2)",
+    "asymptotic_constant_float": 0.7266621663418061,
+    "exact_over_asymptotic_at_n50": 0.967084,
+    "oeis_terms_matched": 21,
+    "predicted_next_terms_n22_to_n25": [
+      12278716239573587904,
+      117577004805626759064,
+      1130917238194673677284,
+      10922552625181595474808
+    ]
+  },
+  "theorem_4_A275448_A159770": {
+    "status": "PROVEN_TO_ALL_ORDERS",
+    "oeis_terms_verified": 26
+  },
+  "theorem_5_A151483_A007054": {
+    "status": "PROVEN_TO_ALL_ORDERS",
+    "terms_verified_exact": 55
+  }
+}

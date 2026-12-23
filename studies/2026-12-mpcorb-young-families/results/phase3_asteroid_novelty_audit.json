@@ -1,0 +1,309 @@
+{
+  "audit_metadata": {
+    "role": "Red-Teamer 2 (Adversarial Planetary Science Referee)",
+    "date": "2026-12-23",
+    "source_file": "phase2_mpcorb_results.json",
+    "catalogs_exhaustively_checked": [
+      "Nesvorny, Vokrouhlicky, Broz & Roig (2025, arXiv:2508.00753, Icarus) - Discovery of 63 New Young Asteroid Families (all 40+ known + 63 new = 100+ young families; full LaTeX source parsed, 301 MPCORB asteroids cross-matched in 3D/5D)",
+      "Nesvorny (2026, arXiv:2602.20382) - A Census Before Rubin of Asteroid Families in the Main Belt (335 families; full LaTeX source parsed, 914 MPCORB asteroids cross-matched in 3D/5D)",
+      "Nesvorny, Roig, Vokrouhlicky & Broz (2024, arXiv:2407.18221, ApJS 274, 25) - Catalog of Proper Orbits for 1.25 Million Main-belt Asteroids and Discovery of 136 New Collisional Families (274 families; full LaTeX source parsed, 351 MPCORB asteroids cross-matched)",
+      "Fatka, Pravec & Vokrouhlicky (2020, arXiv:1911.11586) - Cascade disruptions in asteroid clusters (full LaTeX source parsed, 71 MPCORB asteroids cross-matched)",
+      "Pravec et al. (2019, arXiv:1901.05492) - Asteroid pairs: a complex picture (full LaTeX source parsed, 295 MPCORB asteroids cross-matched)",
+      "Pravec et al. (2018, Icarus 304, 110-126) - Asteroid clusters similar to asteroid pairs (web/ADS/arXiv search)",
+      "Novakovic et al. (2022, arXiv:2205.06340), Vokrouhlicky et al. (2024, arXiv:2310.17985), Rosaev & Plavalova (2017-2025), Johnston's Archive, NASA ADS, ASU CAS (web searches)"
+    ],
+    "methodological_note": "AstDyS-2 web UI returned an anti-bot challenge and was not queried. All 3D/5D orbital cross-matches against the 5 downloaded arXiv LaTeX catalogs were performed directly against local mpcorb_parsed.npz (1,602,935 objects, epoch K2669). Osculating Zappala dV benchmarks were computed against 12 known real young families in scan4_strict_5d_clusters.json, and narrow-(e,i) off-a control slices were used to test forced-element angular bias."
+  },
+  "summary_verdicts": {
+    "(373218) 2012 FK40": {
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_NEEDS_PROPER_ELEMENTS_AND_BIM",
+      "headline": "Zero hits in all 2018-2026 catalogs; completely flat local angular background (R_node_bg=0.018, R_varpi_bg=0.079); osculating dV (med 44.7 m/s, MST med 18.9 m/s) matches Datura/Adelaide/Hobson."
+    },
+    "(838882) 2014 OZ100": {
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_WITH_Z2_AND_FORCED_VARPI_CAVEAT",
+      "headline": "Zero hits in all 2018-2026 catalogs; strong positive corr(g,varpi)=+0.901 (T~0.18 Myr) and uniform background Omega (R_node_bg=0.052). Caveat: sits near z2 secular resonance (+0.83 \"/yr) and on top of forced varpi peak (R_varpi_bg=0.495-0.704 at 351.7 deg, inflating p_ang by 1.81x, still p<1e-20)."
+    },
+    "(305697) 2009 BR149 / (336152) 2008 QQ45": {
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "MODERATE_CANDIDATE_NEEDS_PROPER_ELEMENTS_AND_BIM",
+      "headline": "Zero hits in all 2018-2026 catalogs despite 5 long-numbered members; control narrow-(e,i) slice has 0/121 hits in angular box. Caveats: moderate local background angular bias (R_node_bg=0.406, R_varpi_bg=0.630), weak/inconsistent analytical secular slopes (+0.164, -0.214), and must explain why Nesvorny et al. (2025) did not detect it at d_cut=10 m/s."
+    },
+    "(82256) 2001 KM8": {
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_BINARY_PRIMARY_CLUSTER_NEEDS_BIM",
+      "headline": "Zero hits as a pair/cluster/family in all 2018-2026 catalogs. Primary (82256) 2001 KM8 is a KNOWN BINARY ASTEROID (Benishek & Pravec, Johnston's Archive 2024, D~3.9 km + moon), strongly supporting rotational-fission/cascade origin (analogous to Bascom and Maximiliana). Caveats: near 2g-g6-g5 (+0.85 \"/yr) and nu4 (-1.24 \"/yr), and analytical osculating corr(s,Node)=-0.942 requires proper-element N-body backward integration."
+    },
+    "(35055) 1984 RB": {
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "KILLED_DYNAMICAL_ARTIFACT_OR_FALSE_POSITIVE",
+      "headline": "Not previously published as a family/cluster (primary is a known fast-rotating P=2.48h Hungaria asteroid, Warner et al. 2010), BUT KILLED AS A YOUNG FAMILY ON PHYSICAL & DYNAMICAL GROUNDS: osculating dV=101-257 m/s (med 197.3 m/s, MST 64.6-101.1 m/s) is 12x-50x wider than real Hungaria young families (Wasserburg 3.9 m/s, 86419 16.0 m/s) and ~100x v_esc; zero 3D overdensity (15 vs 10.1 bg); severe Hungaria angular bias (R_node_bg=0.595, R_varpi_bg=0.599, 5.7x factor); marginal global LEE p=4.35e-4; wrong-sign secular slopes (-0.289, -0.592)."
+    }
+  },
+  "detailed_audits": [
+    {
+      "cluster_name": "(373218) 2012 FK40",
+      "region": "Inner Main Belt",
+      "n_members": 12,
+      "n_numbered": 5,
+      "orbital_center": {
+        "a_AU": 2.35092,
+        "e": 0.13183,
+        "i_deg": 4.7442,
+        "node_deg": 187.551,
+        "varpi_deg": 197.616
+      },
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_NEEDS_PROPER_ELEMENTS_AND_BIM",
+      "literature_hits": {
+        "exact_designation_hits_in_5_arxiv_catalogs": 0,
+        "nearest_known_family_in_orbital_space": "(141906) 2002 PJ73 (da=-0.0051, de=+0.0206, di=+0.142, dNode=13.8, dVarpi=116.6) - completely distinct",
+        "web_and_ads_hits": "None as a family, cluster, or pair. All 5 numbered members (373218, 865179, 816394, 819089, 823165) are unassociated in published catalogs.",
+        "why_missed_by_nesvorny_2025": "All 12 members are very faint (H=18.13-19.21), 4 of 5 numbered members have numbers >816,000 (numbered post-Feb 2024), and 2025 DX15 was discovered in 2025; proper dV may also slightly exceed d_cut=10 m/s."
+      },
+      "resonance_and_bias_audit": {
+        "nearest_mmr": "None within 0.015 AU (nearest low-order is J 10:3 at 2.332 AU, da=+0.019 AU)",
+        "nearest_secular_resonances_arcsec_yr": {
+          "z2": 3.479,
+          "z1": -5.181,
+          "nu6": 8.660
+        },
+        "local_3d_bg_angular_bias": {
+          "N_bg": 599,
+          "R_node_bg": 0.018,
+          "R_varpi_bg": 0.079
+        },
+        "narrow_ei_off_a_control": {
+          "N_ctrl": 344,
+          "R_node_ctrl": 0.065,
+          "R_varpi_ctrl": 0.094,
+          "hits_in_ang_box": 1,
+          "p_ang_ctrl": 0.002907,
+          "inflation_vs_reported": 1.55,
+          "recomputed_lambda_5d": 0.00942
+        }
+      },
+      "osculating_dv_benchmark": {
+        "dv_median_ms": 44.7,
+        "dv_max_ms": 92.2,
+        "mst_median_ms": 18.9,
+        "mst_max_ms": 37.2,
+        "comparison_to_real_families": "Consistent with real IMB/MMB young families in osculating elements (Datura med 33.6, Adelaide 36.4, Hobson 43.4 m/s)."
+      },
+      "caveats": "Analytical osculating secular slopes have opposite signs (corr_s_vs_node=+0.638 -> +0.154 Myr; corr_g_vs_varpi=-0.712 -> -0.322 Myr); synthetic proper elements and full backward numerical integration (BIM) are required to confirm exact age and membership."
+    },
+    {
+      "cluster_name": "(838882) 2014 OZ100",
+      "region": "Middle Main Belt",
+      "n_members": 9,
+      "n_numbered": 2,
+      "orbital_center": {
+        "a_AU": 2.57757,
+        "e": 0.21070,
+        "i_deg": 8.4476,
+        "node_deg": 143.093,
+        "varpi_deg": 351.380
+      },
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_WITH_Z2_AND_FORCED_VARPI_CAVEAT",
+      "literature_hits": {
+        "exact_designation_hits_in_5_arxiv_catalogs": 0,
+        "nearest_known_family_in_orbital_space": "(22766) 1999 AE7 (da=-0.0093, de=-0.0185, di=+0.879, dNode=7.7, dVarpi=40.3) and Pravec pair (180856)/(233401) (de=-0.016, di=-0.58, dNode=16.7) - completely distinct",
+        "web_and_ads_hits": "None as a family, cluster, or pair.",
+        "why_missed_by_nesvorny_2025": "Very faint (H=17.74-19.76); only 2 numbered (>801,000, numbered post-2024); 3 of 9 members are 2-opposition objects (2021-2026) likely absent from the Feb 2024 NRVB24 proper-element catalog."
+      },
+      "resonance_and_bias_audit": {
+        "nearest_mmr": "None within 0.015 AU",
+        "nearest_secular_resonances_arcsec_yr": {
+          "z2": 0.827,
+          "g-2g6+g5": -8.864,
+          "z1": -14.298
+        },
+        "local_3d_bg_angular_bias": {
+          "N_bg": 384,
+          "R_node_bg": 0.052,
+          "R_varpi_bg": 0.704,
+          "mean_varpi_bg_deg": 351.7
+        },
+        "narrow_ei_off_a_control": {
+          "N_ctrl": 150,
+          "R_node_ctrl": 0.284,
+          "R_varpi_ctrl": 0.495,
+          "mean_varpi_ctrl_deg": 354.1,
+          "hits_in_ang_box": 1,
+          "p_ang_ctrl": 0.006667,
+          "inflation_vs_reported": 1.81,
+          "recomputed_lambda_5d": 0.00369
+        }
+      },
+      "osculating_dv_benchmark": {
+        "dv_median_ms": 28.2,
+        "dv_max_ms": 55.9,
+        "mst_median_ms": 13.7,
+        "mst_max_ms": 23.6,
+        "comparison_to_real_families": "Tighter than Datura (33.6 m/s) and Hobson (43.4 m/s) in osculating dV."
+      },
+      "caveats": "Sits very close to the z2 secular resonance (+0.83 \"/yr) and directly on top of the local forced-varpi peak (mean_bg=351.7 deg vs cluster 351.4 deg, R_varpi_bg=0.704). However, background Omega is uniform (R_node_bg=0.052), 9 members cluster within 5.8 deg in Omega and 0.003 AU in a (recomputed lambda_5d=0.00369, p<1e-20), and both secular slopes are positive (corr_g_vs_varpi=+0.901 -> 0.178 Myr; corr_s_vs_node=+0.381 -> 0.059 Myr). Requires proper-element + BIM verification to rule out z2 libration."
+    },
+    {
+      "cluster_name": "(305697) 2009 BR149 / (336152) 2008 QQ45",
+      "region": "Middle Main Belt",
+      "n_members": 7,
+      "n_numbered": 5,
+      "orbital_center": {
+        "a_AU": 2.574665,
+        "e": 0.17526,
+        "i_deg": 9.4438,
+        "node_deg": 156.825,
+        "varpi_deg": 346.324
+      },
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "MODERATE_CANDIDATE_NEEDS_PROPER_ELEMENTS_AND_BIM",
+      "literature_hits": {
+        "exact_designation_hits_in_5_arxiv_catalogs": 0,
+        "nearest_known_family_in_orbital_space": "(22766) 1999 AE7 (da=-0.0064, de=+0.0169, di=-0.117, dNode=6.0, dVarpi=35.2) and (14) Irene (da=+0.0137, de=-0.0125, di=-0.315, dNode=70.8, dVarpi=162.0) - completely distinct",
+        "web_and_ads_hits": "None as a family, cluster, or pair for any of the 5 numbered members (305697, 336152, 327257, 411234, 700876).",
+        "why_missed_by_nesvorny_2025": "OPEN QUESTION FOR REFEREE: 4 of 7 members (305697, 336152, 327257, 411234) have been numbered for >10 years and were certainly in NRVB24. Their absence from Nesvorny et al. (2025, d_cut=10 m/s) suggests proper dV > 10 m/s or partial dispersion in proper elements."
+      },
+      "resonance_and_bias_audit": {
+        "nearest_mmr": "None within 0.015 AU",
+        "nearest_secular_resonances_arcsec_yr": {
+          "z2": 2.111,
+          "g-2g6+g5": -10.138,
+          "z1": -11.740
+        },
+        "local_3d_bg_angular_bias": {
+          "N_bg": 667,
+          "R_node_bg": 0.406,
+          "mean_node_bg_deg": 99.1,
+          "R_varpi_bg": 0.630,
+          "mean_varpi_bg_deg": 358.5
+        },
+        "narrow_ei_off_a_control": {
+          "N_ctrl": 121,
+          "R_node_ctrl": 0.199,
+          "R_varpi_ctrl": 0.348,
+          "hits_in_ang_box": 0,
+          "p_ang_ctrl": 0.0
+        }
+      },
+      "osculating_dv_benchmark": {
+        "dv_median_ms": 37.8,
+        "dv_max_ms": 58.7,
+        "mst_median_ms": 23.4,
+        "mst_max_ms": 34.0,
+        "comparison_to_real_families": "Consistent with real MMB young families (Hobson 43.4, Emilkowalski 37.9 m/s)."
+      },
+      "caveats": "Local 3D background shows substantial angular non-uniformity (R_node_bg=0.406, R_varpi_bg=0.630), analytical secular correlations are weak/mixed (corr_s_vs_node=+0.164, corr_g_vs_varpi=-0.214), and 4 long-numbered members were not flagged by Nesvorny et al. (2025). Needs synthetic proper elements + BIM to verify whether proper dV is tight and whether orbital angles truly converge."
+    },
+    {
+      "cluster_name": "(82256) 2001 KM8",
+      "region": "Phocaea",
+      "n_members": 6,
+      "n_numbered": 2,
+      "orbital_center": {
+        "a_AU": 2.312424,
+        "e": 0.25023,
+        "i_deg": 23.8392,
+        "node_deg": 64.716,
+        "varpi_deg": 21.704
+      },
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "STRONG_CANDIDATE_BINARY_PRIMARY_CLUSTER_NEEDS_BIM",
+      "literature_hits": {
+        "exact_designation_hits_in_5_arxiv_catalogs": 0,
+        "nearest_known_family_in_orbital_space": "(6084) Bascom (da=+0.0006, de=-0.0147, di=-0.842, dNode=82.4, dVarpi=24.3) - completely distinct Phocaea young family",
+        "web_and_ads_hits": "Primary (82256) 2001 KM8 is a KNOWN BINARY ASTEROID (D~3.91 km + satellite D~1+ km, discovered via lightcurve by V. Benishek & P. Pravec, Johnston's Archive Jan 2024), classified in the ancient Phocaea family. Neither (82256)+(431301) nor the 6-member cluster appears in any published asteroid pair, cluster, or young-family catalog.",
+        "why_missed_by_nesvorny_2025": "4 of 6 members are faint provisional objects (H=18.34-19.56, nopp=2-3, arcs 6-11 yr) and Phocaea has high inclination (23.8 deg) where osculating/proper perturbations and d_cut=10 m/s can miss faint 2-3 opp members."
+      },
+      "resonance_and_bias_audit": {
+        "nearest_mmr": "None within 0.015 AU (J 10:3 at 2.332 AU, da=-0.020 AU)",
+        "nearest_secular_resonances_arcsec_yr": {
+          "2g-g6-g5": 0.851,
+          "nu4": -1.239,
+          "g-s-g6+s6": -3.416
+        },
+        "local_3d_bg_angular_bias": {
+          "N_bg": 76,
+          "R_node_bg": 0.322,
+          "R_varpi_bg": 0.349
+        },
+        "narrow_ei_off_a_control": {
+          "N_ctrl": 38,
+          "R_node_ctrl": 0.371,
+          "R_varpi_ctrl": 0.091,
+          "hits_in_ang_box": 0,
+          "p_ang_ctrl": 0.0
+        }
+      },
+      "osculating_dv_benchmark": {
+        "dv_median_ms": 75.7,
+        "dv_max_ms": 98.2,
+        "mst_median_ms": 28.8,
+        "mst_max_ms": 42.6,
+        "comparison_to_real_families": "Consistent with real high-i / Phocaea young families in osculating elements ((70208) 1999 RX33 max 85.5 m/s; (9332) 1990 SB1 med 71.0, max 97.1 m/s)."
+      },
+      "caveats": "Near secular resonances 2g-g6-g5 (+0.85 \"/yr) and nu4 (-1.24 \"/yr). Analytical osculating corr(s,Node)=-0.942 (negative slope -0.077 Myr) is likely an artifact of using low-i secular perturbation theory at i=23.8 deg, but MUST be resolved via proper elements and full N-body backward integration. The known binary nature of (82256) 2001 KM8 is a major physical corroboration (cf. binary-primary young families Bascom and Maximiliana)."
+    },
+    {
+      "cluster_name": "(35055) 1984 RB",
+      "region": "Hungaria",
+      "n_members": 5,
+      "n_numbered": 4,
+      "orbital_center": {
+        "a_AU": 1.940916,
+        "e": 0.10136,
+        "i_deg": 23.2169,
+        "node_deg": 157.174,
+        "varpi_deg": 89.663
+      },
+      "novelty_verdict": "CONFIRMED_BRAND_NEW",
+      "dynamical_validity": "KILLED_DYNAMICAL_ARTIFACT_OR_FALSE_POSITIVE",
+      "literature_hits": {
+        "exact_designation_hits_in_5_arxiv_catalogs": 0,
+        "nearest_known_family_in_orbital_space": "(3022) Dobermann (da=-0.0099, de=+0.0023, di=+0.303, dNode=23.6, dVarpi=21.5) and (2001) Einstein (da=-0.0074, de=-0.0024, di=-0.541, dNode=160.1) - completely distinct",
+        "web_and_ads_hits": "Primary (35055) 1984 RB is a known fast-rotating (P=2.48 hr, D~1.5-3.5 km, high-albedo E-type) Hungaria asteroid studied by Warner et al. (2010, 'A tale of two asteroids: (35055) 1984 RB and (218144) 2002 RL66'). Not paired/clustered with 827242, 689188, 872405, or 2017 BG163 in any published catalog.",
+        "why_missed_by_nesvorny_2025": "Because its orbital velocity dispersion is 101-257 m/s (MST 64.6-101.1 m/s), 10x-25x larger than d_cut=10 m/s, and it is almost certainly NOT a real co-genetic young family!"
+      },
+      "resonance_and_bias_audit": {
+        "nearest_mmr": "None within 0.015 AU",
+        "nearest_secular_resonances_arcsec_yr": {
+          "nu14": -3.670,
+          "nu4": -4.009,
+          "z3": -4.499,
+          "nu16": 4.920
+        },
+        "local_3d_bg_angular_bias": {
+          "N_bg": 248,
+          "R_node_bg": 0.595,
+          "mean_node_bg_deg": 113.6,
+          "R_varpi_bg": 0.599,
+          "mean_varpi_bg_deg": 43.9
+        },
+        "narrow_ei_off_a_control": {
+          "N_ctrl": 265,
+          "R_node_ctrl": 0.630,
+          "R_varpi_ctrl": 0.538,
+          "hits_in_ang_box": 0,
+          "p_ang_ctrl": 0.0
+        }
+      },
+      "osculating_dv_benchmark": {
+        "dv_median_ms": 197.3,
+        "dv_max_ms": 256.9,
+        "mst_min_ms": 64.6,
+        "mst_median_ms": 72.2,
+        "mst_max_ms": 101.1,
+        "comparison_to_real_families": "FATAL MISMATCH: Real Hungaria young families in the exact same osculating MPCORB catalog have tiny dV: (4765) Wasserburg med=3.9 m/s, max=5.3 m/s (max_de=0.00016, max_di=0.003 deg); (86419) 2000 AL245 med=16.0 m/s, max=20.9 m/s (max_de=0.00025, max_di=0.041 deg). (35055) 1984 RB is 12x-50x more dispersed in (a,e,i) and ~100x v_esc (~2.05 m/s)."
+      },
+      "kill_reasons": [
+        "1. Physically unviable ejection velocity (101-257 m/s, ~100x escape speed of a ~3 km Hungaria parent; 12x-50x wider than real Hungaria young families Wasserburg and 86419).",
+        "2. Zero 3D overdensity: k_3d=15 vs exp_3d_bg=10.07 (only 1.5 sigma in (a,e,sini)).",
+        "3. Severe Hungaria background angular non-uniformity (R_node_bg=0.595-0.630, R_varpi_bg=0.538-0.599, 5.7x factor).",
+        "4. Marginal global LEE p-value (4.35e-4, ~3.3 sigma) before accounting for scanning over variable 5D box sizes.",
+        "5. Both secular convergence slopes have the WRONG sign (corr_s_vs_node=-0.289 -> -0.013 Myr; corr_g_vs_varpi=-0.592 -> -0.062 Myr, diverging into the past)."
+      ]
+    }
+  ]
+}

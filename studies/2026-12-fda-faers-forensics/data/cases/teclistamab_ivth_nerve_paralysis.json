@@ -1,0 +1,94 @@
+{
+  "drug": "TECLISTAMAB",
+  "term": "IVTH NERVE PARALYSIS",
+  "total_faers_cases": 30,
+  "sampled_cases": 30,
+  "yearly_trend": {
+    "2025": 21,
+    "2026": 9
+  },
+  "target_drug_role_in_sample": {
+    "Primary_Suspect": 129
+  },
+  "sole_primary_suspect_cases": 0,
+  "sole_primary_suspect_pct": 0.0,
+  "seriousness": {
+    "serious_total": 30,
+    "seriousnessother": 30
+  },
+  "reporter_qualification": {
+    "Other_HCP": 30
+  },
+  "countries_top5": {
+    "GB": 28,
+    "EU": 2
+  },
+  "sex_distribution": {
+    "Male": 27,
+    "Unknown": 3
+  },
+  "age_years": {
+    "n_with_age": 27,
+    "median": 79.0,
+    "min": 79.0,
+    "max": 79.0
+  },
+  "action_taken_with_drug": {
+    "Unknown": 90,
+    "Not_applicable": 39
+  },
+  "reaction_outcome": {
+    "Unknown": 31
+  },
+  "top_indications": {
+    "PLASMA CELL MYELOMA": 36,
+    "PLASMA CELL MYELOMA REFRACTORY": 1
+  },
+  "top_co_suspect_drugs": {
+    "THALIDOMIDE": 152,
+    "BORTEZOMIB": 132,
+    "DEXAMETHASONE": 113,
+    "ISATUXIMAB": 105,
+    "CYCLOPHOSPHAMIDE FOR INJECTION": 100,
+    "POMALIDOMIDE": 80,
+    "DECADRON (DEXAMETHASONE SODIUM PHOSPHATE)": 78,
+    "LENALIDOMIDE": 66,
+    "TECLISTAMAB-CQYV": 39,
+    "DEXAMETHASONE SODIUM PHOSPHATE": 30
+  },
+  "top_concomitant_drugs": {
+    "DOCUSATE": 249,
+    "BISACODYL": 227,
+    "APIXABAN": 225,
+    "ACYCLOVIR": 224,
+    "ATOVAQUONE": 206,
+    "ZOPICLONE": 148,
+    "EPOETIN BETA": 140,
+    "TAMSULOSIN": 105,
+    "FINASTERIDE": 79,
+    "BISOPROLOL FUMARATE": 74
+  },
+  "top_co_reported_reactions": {
+    "IgA nephropathy": 30,
+    "COVID-19": 30,
+    "Drug ineffective": 29,
+    "Suspected off label use": 1
+  },
+  "sample_safetyreportids": [
+    "27184317",
+    "27173085",
+    "27129382",
+    "26565935",
+    "26305843",
+    "26276325",
+    "26270476",
+    "26267574",
+    "26226915",
+    "26164980",
+    "26090359",
+    "25597109",
+    "25374095",
+    "25361032",
+    "25333976"
+  ]
+}
