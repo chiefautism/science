@@ -6,6 +6,10 @@ Every project runs through the same loop: **mine the full dataset → prove or s
 
 ---
 
+### Physics
+* **[Cometary Meteoroid Thermal Kinetics & Two New Southern Showers](physics/gmn-meteoroid-kinetics/)** — `SIMULATION CONFIRMED`  
+  Scanned 3.84M optical meteoroids (Global Meteor Network, 2018–2026). Proved an orbital-period shift in the perihelion thermal-hardening cliff $q_{\mathrm{crit}}(a)$ across pure retrograde & shower-purged cometary orbits ($\Delta\chi^2 = 235.7, >15\sigma$; $E_a \approx 126\text{–}134\text{ kJ/mol}$ via coupled Arrhenius + Hawkes–Jones ablation ODE, plus 84× quenching of $>115\text{ km}$ onset, $p = 7.5 \times 10^{-107}$) and uncovered **2 unpublished Southern Hemisphere meteor showers** confirmed coherent over 10 kyr in 8-planet `REBOUND` N-body simulations.
+
 ### Astronomy
 * **[New Young Asteroid Families](astronomy/mpcorb-young-families/)** — `N-BODY CONFIRMED`  
   Scanned 1.375M asteroids (IAU MPCORB) and found **3 unpublished young families** (`< 0.8 Myr`). Verified with 1-million-year backward 8-planet N-body simulations (`REBOUND`). Highlight: `(82256) 2001 KM8`, a binary asteroid whose family pinches tighter than Datura.
@@ -34,6 +38,9 @@ Every project runs through the same loop: **mine the full dataset → prove or s
 ---
 
 ### What We Killed (Red-Team Log)
+* **311,667 "Hyperbolic / Interstellar" Meteors** (*Physics*) — Velocity-error tail; 27.7% of strict $5\sigma$ survivors belong to known bound showers (`0/3.84M` survive ultra-strict 6-station cuts).
+* **7 Pilot Showers & Candidate `A3`** (*Physics*) — Killed as drifted wings of known IAU MDC showers (`NOO`, `HYD`, `SLY`, `EHY`, `AAN #110`) and diffuse Apex background.
+* **Unified Asteroidal+Cometary Arrhenius Curve & Kirkwood Gaps** (*Physics*) — Asteroidal baseline mismatch ($K_B \approx 7.61$ vs $7.07$) and flat MMR ratios (`1.00–1.04×`).
 * **Protein "99% Curl"** (*Biology*) — Debunked as a Kirchhoff 1D walk artifact.
 * **2 Asteroid Clusters** (*Astronomy*) — `(305697)` diverged in N-body simulation; `(35055)` failed dynamical velocity checks.
 * **Naive Free-ID Proof** (*Mathematics*) — Refuted by counterexample `M_{5,1}` and replaced with a rigorous Stieltjes–Perron proof.

@@ -1,0 +1,860 @@
+{
+  "aan_110_bridge_check": [
+    {
+      "sol_range": "310-315",
+      "n_total": 81,
+      "n_iau_aan": 68,
+      "n_unassoc": 13
+    },
+    {
+      "sol_range": "315-320",
+      "n_total": 77,
+      "n_iau_aan": 44,
+      "n_unassoc": 33
+    },
+    {
+      "sol_range": "320-325",
+      "n_total": 27,
+      "n_iau_aan": 0,
+      "n_unassoc": 27
+    },
+    {
+      "sol_range": "325-330",
+      "n_total": 28,
+      "n_iau_aan": 0,
+      "n_unassoc": 28
+    },
+    {
+      "sol_range": "330-335",
+      "n_total": 49,
+      "n_iau_aan": 0,
+      "n_unassoc": 49
+    },
+    {
+      "sol_range": "335-340",
+      "n_total": 51,
+      "n_iau_aan": 0,
+      "n_unassoc": 51
+    },
+    {
+      "sol_range": "340-345",
+      "n_total": 72,
+      "n_iau_aan": 0,
+      "n_unassoc": 72
+    },
+    {
+      "sol_range": "345-350",
+      "n_total": 70,
+      "n_iau_aan": 0,
+      "n_unassoc": 70
+    },
+    {
+      "sol_range": "350-355",
+      "n_total": 26,
+      "n_iau_aan": 0,
+      "n_unassoc": 26
+    }
+  ],
+  "candidates": [
+    {
+      "id": "A1",
+      "verdict": "CONFIRMED_NEW_SOUTHERN_SHOWER",
+      "n_core_extracted": 92,
+      "n_tight_dd005": 60,
+      "n_stat_ge3_count": 53,
+      "med_qc": 55.7,
+      "radiant_drift_deg_per_sol": {
+        "dRA_dSol": 0.284,
+        "dDEC_dSol": -0.241
+      },
+      "summary_orbit": {
+        "sol_lon": 262.5,
+        "ra_geo": 181.15,
+        "dec_geo": -38.21,
+        "v_geo": 58.98,
+        "q": 0.7135,
+        "e": 0.9476,
+        "incl": 112.6,
+        "peri": 294.89,
+        "node": 82.6,
+        "a": 12.186,
+        "tj": -0.022
+      },
+      "enrichment_offseason": 20.88,
+      "enrichment_annulus": 19.88,
+      "log10_p_conservative": -65.65,
+      "year_counts": {
+        "2021": 1,
+        "2022": 1,
+        "2023": 11,
+        "2024": 23,
+        "2025": 26,
+        "2026": 22
+      },
+      "closest_mdc_drifted_rad": {
+        "code": "RPU",
+        "iau_no": 512,
+        "name": "rho-Puppids",
+        "status": "1",
+        "sol_m": 228.02,
+        "sol_beg": 218.42,
+        "sol_end": 239.44,
+        "dsol_deg": 34.48,
+        "sep_prop_deg": 12.48,
+        "sep_sun_deg": 22.23,
+        "sep_raw_deg": 46.95,
+        "drift_mode": "mdc_drift",
+        "dv_kms": 0.98,
+        "dd": 0.4903,
+        "dsh": 1.3763,
+        "dh": 1.3584,
+        "score_rad": 3.433
+      },
+      "rebound_10kyr_history": [
+        {
+          "t_yr": 0.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.7144,
+          "med_e": 0.9563,
+          "med_i": 112.16,
+          "med_node": 82.13,
+          "med_dd": 0.0176
+        },
+        {
+          "t_yr": -500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.6778,
+          "med_e": 0.9577,
+          "med_i": 112.54,
+          "med_node": 81.17,
+          "med_dd": 0.0174
+        },
+        {
+          "t_yr": -1000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.6779,
+          "med_e": 0.9583,
+          "med_i": 112.46,
+          "med_node": 81.28,
+          "med_dd": 0.0239
+        },
+        {
+          "t_yr": -1500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.6604,
+          "med_e": 0.959,
+          "med_i": 112.97,
+          "med_node": 80.67,
+          "med_dd": 0.023
+        },
+        {
+          "t_yr": -2000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.6456,
+          "med_e": 0.9597,
+          "med_i": 113.25,
+          "med_node": 79.53,
+          "med_dd": 0.0423
+        },
+        {
+          "t_yr": -2500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.6065,
+          "med_e": 0.9614,
+          "med_i": 113.76,
+          "med_node": 78.69,
+          "med_dd": 0.0485
+        },
+        {
+          "t_yr": -3000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.5866,
+          "med_e": 0.9632,
+          "med_i": 113.88,
+          "med_node": 78.46,
+          "med_dd": 0.0473
+        },
+        {
+          "t_yr": -3500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.5522,
+          "med_e": 0.9674,
+          "med_i": 114.14,
+          "med_node": 78.3,
+          "med_dd": 0.0481
+        },
+        {
+          "t_yr": -4000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.5476,
+          "med_e": 0.9681,
+          "med_i": 114.75,
+          "med_node": 77.58,
+          "med_dd": 0.0569
+        },
+        {
+          "t_yr": -4500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.5227,
+          "med_e": 0.9691,
+          "med_i": 115.32,
+          "med_node": 75.96,
+          "med_dd": 0.0685
+        },
+        {
+          "t_yr": -5000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.496,
+          "med_e": 0.9712,
+          "med_i": 116.12,
+          "med_node": 75.25,
+          "med_dd": 0.0689
+        },
+        {
+          "t_yr": -5500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.459,
+          "med_e": 0.9732,
+          "med_i": 116.5,
+          "med_node": 74.73,
+          "med_dd": 0.0831
+        },
+        {
+          "t_yr": -6000.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.4676,
+          "med_e": 0.9747,
+          "med_i": 116.5,
+          "med_node": 75.07,
+          "med_dd": 0.0915
+        },
+        {
+          "t_yr": -6500.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.4484,
+          "med_e": 0.9753,
+          "med_i": 116.73,
+          "med_node": 74.86,
+          "med_dd": 0.0919
+        },
+        {
+          "t_yr": -7000.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.4336,
+          "med_e": 0.9769,
+          "med_i": 117.41,
+          "med_node": 73.32,
+          "med_dd": 0.1105
+        },
+        {
+          "t_yr": -7500.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.4113,
+          "med_e": 0.9781,
+          "med_i": 118.14,
+          "med_node": 72.08,
+          "med_dd": 0.1132
+        },
+        {
+          "t_yr": -8000.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.3758,
+          "med_e": 0.9802,
+          "med_i": 118.62,
+          "med_node": 70.92,
+          "med_dd": 0.1283
+        },
+        {
+          "t_yr": -8500.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.3684,
+          "med_e": 0.981,
+          "med_i": 118.43,
+          "med_node": 70.25,
+          "med_dd": 0.1472
+        },
+        {
+          "t_yr": -9000.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.351,
+          "med_e": 0.9812,
+          "med_i": 119.18,
+          "med_node": 69.52,
+          "med_dd": 0.1585
+        },
+        {
+          "t_yr": -9500.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.3513,
+          "med_e": 0.9815,
+          "med_i": 119.96,
+          "med_node": 68.62,
+          "med_dd": 0.1748
+        },
+        {
+          "t_yr": -10000.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.3275,
+          "med_e": 0.982,
+          "med_i": 120.93,
+          "med_node": 66.42,
+          "med_dd": 0.1865
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "verdict": "CONFIRMED_NEW_SOUTHERN_SHOWER",
+      "n_core_extracted": 104,
+      "n_tight_dd005": 97,
+      "n_stat_ge3_count": 54,
+      "med_qc": 57.7,
+      "radiant_drift_deg_per_sol": {
+        "dRA_dSol": 0.285,
+        "dDEC_dSol": 0.015
+      },
+      "summary_orbit": {
+        "sol_lon": 230.74,
+        "ra_geo": 76.27,
+        "dec_geo": -42.17,
+        "v_geo": 30.48,
+        "q": 0.8764,
+        "e": 0.8555,
+        "incl": 45.91,
+        "peri": 41.22,
+        "node": 50.9,
+        "a": 6.11,
+        "tj": 1.648
+      },
+      "enrichment_offseason": 6.56,
+      "enrichment_annulus": 8.48,
+      "log10_p_conservative": -29.51,
+      "year_counts": {
+        "2022": 2,
+        "2023": 14,
+        "2024": 10,
+        "2025": 30,
+        "2026": 17
+      },
+      "closest_mdc_drifted_rad": {
+        "code": "SPU",
+        "iau_no": 305,
+        "name": "sigma-Puppids",
+        "status": "0",
+        "sol_m": 253.7,
+        "sol_beg": null,
+        "sol_end": null,
+        "dsol_deg": -22.96,
+        "sep_prop_deg": 10.69,
+        "sep_sun_deg": 10.25,
+        "sep_raw_deg": 18.77,
+        "drift_mode": "mdc_drift",
+        "dv_kms": 5.52,
+        "dd": null,
+        "dsh": null,
+        "dh": null,
+        "score_rad": 3.505
+      },
+      "rebound_10kyr_history": [
+        {
+          "t_yr": 0.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.8815,
+          "med_e": 0.867,
+          "med_i": 44.89,
+          "med_node": 50.31,
+          "med_dd": 0.0103
+        },
+        {
+          "t_yr": -500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.9863,
+          "med_e": 0.8438,
+          "med_i": 48.31,
+          "med_node": 54.09,
+          "med_dd": 0.0181
+        },
+        {
+          "t_yr": -1000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.1479,
+          "med_e": 0.8139,
+          "med_i": 50.95,
+          "med_node": 57.29,
+          "med_dd": 0.0429
+        },
+        {
+          "t_yr": -1500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.3528,
+          "med_e": 0.7909,
+          "med_i": 53.59,
+          "med_node": 59.95,
+          "med_dd": 0.066
+        },
+        {
+          "t_yr": -2000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.5441,
+          "med_e": 0.7608,
+          "med_i": 55.08,
+          "med_node": 62.77,
+          "med_dd": 0.0853
+        },
+        {
+          "t_yr": -2500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.7543,
+          "med_e": 0.7363,
+          "med_i": 58.19,
+          "med_node": 65.04,
+          "med_dd": 0.0764
+        },
+        {
+          "t_yr": -3000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.9707,
+          "med_e": 0.7045,
+          "med_i": 59.0,
+          "med_node": 66.94,
+          "med_dd": 0.0576
+        },
+        {
+          "t_yr": -3500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 2.0915,
+          "med_e": 0.6792,
+          "med_i": 60.06,
+          "med_node": 68.85,
+          "med_dd": 0.0584
+        },
+        {
+          "t_yr": -4000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 2.1312,
+          "med_e": 0.6663,
+          "med_i": 60.5,
+          "med_node": 70.72,
+          "med_dd": 0.0475
+        },
+        {
+          "t_yr": -4500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 2.1068,
+          "med_e": 0.6627,
+          "med_i": 60.65,
+          "med_node": 72.72,
+          "med_dd": 0.0592
+        },
+        {
+          "t_yr": -5000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 2.0949,
+          "med_e": 0.6767,
+          "med_i": 59.9,
+          "med_node": 74.7,
+          "med_dd": 0.0599
+        },
+        {
+          "t_yr": -5500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.9929,
+          "med_e": 0.6868,
+          "med_i": 59.3,
+          "med_node": 76.54,
+          "med_dd": 0.072
+        },
+        {
+          "t_yr": -6000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.9352,
+          "med_e": 0.7001,
+          "med_i": 58.72,
+          "med_node": 78.43,
+          "med_dd": 0.0687
+        },
+        {
+          "t_yr": -6500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.9142,
+          "med_e": 0.714,
+          "med_i": 58.12,
+          "med_node": 80.11,
+          "med_dd": 0.0697
+        },
+        {
+          "t_yr": -7000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.8224,
+          "med_e": 0.7303,
+          "med_i": 58.23,
+          "med_node": 82.22,
+          "med_dd": 0.0914
+        },
+        {
+          "t_yr": -7500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.7927,
+          "med_e": 0.7302,
+          "med_i": 58.54,
+          "med_node": 84.41,
+          "med_dd": 0.1386
+        },
+        {
+          "t_yr": -8000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.7049,
+          "med_e": 0.7357,
+          "med_i": 58.65,
+          "med_node": 86.51,
+          "med_dd": 0.1365
+        },
+        {
+          "t_yr": -8500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.6158,
+          "med_e": 0.7475,
+          "med_i": 58.08,
+          "med_node": 88.8,
+          "med_dd": 0.1485
+        },
+        {
+          "t_yr": -9000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.5677,
+          "med_e": 0.7426,
+          "med_i": 57.84,
+          "med_node": 90.97,
+          "med_dd": 0.1756
+        },
+        {
+          "t_yr": -9500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.6399,
+          "med_e": 0.7555,
+          "med_i": 57.11,
+          "med_node": 93.54,
+          "med_dd": 0.163
+        },
+        {
+          "t_yr": -10000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 1.6167,
+          "med_e": 0.7673,
+          "med_i": 56.62,
+          "med_node": 95.9,
+          "med_dd": 0.1762
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "verdict": "KILLED_LATE_EXTENSION_OF_AAN_110",
+      "n_core_extracted": 121,
+      "n_tight_dd005": 53,
+      "n_stat_ge3_count": 57,
+      "med_qc": 46.5,
+      "radiant_drift_deg_per_sol": {
+        "dRA_dSol": 0.351,
+        "dDEC_dSol": -0.181
+      },
+      "summary_orbit": {
+        "sol_lon": 345.68,
+        "ra_geo": 182.29,
+        "dec_geo": -21.38,
+        "v_geo": 42.36,
+        "q": 0.2023,
+        "e": 0.9691,
+        "incl": 45.9,
+        "peri": 128.3,
+        "node": 165.51,
+        "a": 6.777,
+        "tj": 1.17
+      },
+      "enrichment_offseason": 5.62,
+      "enrichment_annulus": 7.2,
+      "log10_p_conservative": -27.94,
+      "year_counts": {
+        "2019": 1,
+        "2022": 1,
+        "2023": 5,
+        "2024": 16,
+        "2025": 31,
+        "2026": 23
+      },
+      "closest_mdc_drifted_rad": {
+        "code": "AAN",
+        "iau_no": 110,
+        "name": "alpha-Antliids",
+        "status": "1",
+        "sol_m": 313.2,
+        "sol_beg": 300.0,
+        "sol_end": 330.0,
+        "dsol_deg": 32.48,
+        "sep_prop_deg": 0.88,
+        "sep_sun_deg": 6.05,
+        "sep_raw_deg": 25.25,
+        "drift_mode": "mdc_drift",
+        "dv_kms": 1.94,
+        "dd": 0.2465,
+        "dsh": 0.5328,
+        "dh": 0.5586,
+        "score_rad": 1.529
+      },
+      "rebound_10kyr_history": [
+        {
+          "t_yr": 0.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.207,
+          "med_e": 0.9813,
+          "med_i": 46.55,
+          "med_node": 166.52,
+          "med_dd": 0.0241
+        },
+        {
+          "t_yr": -500.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.1814,
+          "med_e": 0.9834,
+          "med_i": 43.64,
+          "med_node": 170.82,
+          "med_dd": 0.0383
+        },
+        {
+          "t_yr": -1000.0,
+          "n_bound": 15,
+          "n_total": 15,
+          "med_q": 0.1657,
+          "med_e": 0.986,
+          "med_i": 41.3,
+          "med_node": 177.21,
+          "med_dd": 0.0367
+        },
+        {
+          "t_yr": -1500.0,
+          "n_bound": 14,
+          "n_total": 15,
+          "med_q": 0.1605,
+          "med_e": 0.9869,
+          "med_i": 39.34,
+          "med_node": 184.07,
+          "med_dd": 0.0368
+        },
+        {
+          "t_yr": -2000.0,
+          "n_bound": 13,
+          "n_total": 15,
+          "med_q": 0.1586,
+          "med_e": 0.9879,
+          "med_i": 38.11,
+          "med_node": 189.28,
+          "med_dd": 0.047
+        },
+        {
+          "t_yr": -2500.0,
+          "n_bound": 12,
+          "n_total": 15,
+          "med_q": 0.1549,
+          "med_e": 0.9876,
+          "med_i": 37.53,
+          "med_node": 196.1,
+          "med_dd": 0.0761
+        },
+        {
+          "t_yr": -3000.0,
+          "n_bound": 12,
+          "n_total": 15,
+          "med_q": 0.1454,
+          "med_e": 0.9883,
+          "med_i": 36.32,
+          "med_node": 203.4,
+          "med_dd": 0.0764
+        },
+        {
+          "t_yr": -3500.0,
+          "n_bound": 12,
+          "n_total": 15,
+          "med_q": 0.139,
+          "med_e": 0.9926,
+          "med_i": 36.03,
+          "med_node": 207.63,
+          "med_dd": 0.1145
+        },
+        {
+          "t_yr": -4000.0,
+          "n_bound": 11,
+          "n_total": 15,
+          "med_q": 0.141,
+          "med_e": 0.9928,
+          "med_i": 35.71,
+          "med_node": 217.91,
+          "med_dd": 0.0887
+        },
+        {
+          "t_yr": -4500.0,
+          "n_bound": 11,
+          "n_total": 15,
+          "med_q": 0.1866,
+          "med_e": 0.9937,
+          "med_i": 36.24,
+          "med_node": 218.06,
+          "med_dd": 0.1587
+        },
+        {
+          "t_yr": -5000.0,
+          "n_bound": 10,
+          "n_total": 15,
+          "med_q": 0.2012,
+          "med_e": 0.9945,
+          "med_i": 37.96,
+          "med_node": 209.34,
+          "med_dd": 0.1963
+        },
+        {
+          "t_yr": -5500.0,
+          "n_bound": 10,
+          "n_total": 15,
+          "med_q": 0.1499,
+          "med_e": 0.9949,
+          "med_i": 39.71,
+          "med_node": 210.87,
+          "med_dd": 0.181
+        },
+        {
+          "t_yr": -6000.0,
+          "n_bound": 9,
+          "n_total": 15,
+          "med_q": 0.14,
+          "med_e": 0.9949,
+          "med_i": 39.7,
+          "med_node": 245.22,
+          "med_dd": 0.2769
+        },
+        {
+          "t_yr": -6500.0,
+          "n_bound": 10,
+          "n_total": 15,
+          "med_q": 0.1628,
+          "med_e": 0.995,
+          "med_i": 41.33,
+          "med_node": 251.96,
+          "med_dd": 0.2503
+        },
+        {
+          "t_yr": -7000.0,
+          "n_bound": 10,
+          "n_total": 15,
+          "med_q": 0.198,
+          "med_e": 0.9949,
+          "med_i": 37.18,
+          "med_node": 237.01,
+          "med_dd": 0.1787
+        },
+        {
+          "t_yr": -7500.0,
+          "n_bound": 9,
+          "n_total": 15,
+          "med_q": 0.2118,
+          "med_e": 0.9947,
+          "med_i": 39.74,
+          "med_node": 228.4,
+          "med_dd": 0.1993
+        },
+        {
+          "t_yr": -8000.0,
+          "n_bound": 8,
+          "n_total": 15,
+          "med_q": 0.2183,
+          "med_e": 0.9946,
+          "med_i": 52.17,
+          "med_node": 218.83,
+          "med_dd": 0.2744
+        },
+        {
+          "t_yr": -8500.0,
+          "n_bound": 7,
+          "n_total": 15,
+          "med_q": 0.1907,
+          "med_e": 0.994,
+          "med_i": 51.95,
+          "med_node": 253.73,
+          "med_dd": 0.2875
+        },
+        {
+          "t_yr": -9000.0,
+          "n_bound": 8,
+          "n_total": 15,
+          "med_q": 0.196,
+          "med_e": 0.9946,
+          "med_i": 46.19,
+          "med_node": 263.06,
+          "med_dd": 0.2989
+        },
+        {
+          "t_yr": -9500.0,
+          "n_bound": 8,
+          "n_total": 15,
+          "med_q": 0.2791,
+          "med_e": 0.9942,
+          "med_i": 41.57,
+          "med_node": 247.19,
+          "med_dd": 0.2855
+        },
+        {
+          "t_yr": -10000.0,
+          "n_bound": 8,
+          "n_total": 15,
+          "med_q": 0.3138,
+          "med_e": 0.9941,
+          "med_i": 41.72,
+          "med_node": 226.65,
+          "med_dd": 0.3014
+        }
+      ]
+    }
+  ]
+}
